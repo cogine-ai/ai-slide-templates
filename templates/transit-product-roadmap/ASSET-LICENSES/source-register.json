@@ -1,0 +1,81 @@
+{
+  "template": "transit-product-roadmap",
+  "source": "https://ppt.lanshuagent.com/29-metro.html",
+  "source_name": "产品路线图 · Transit Map · 岚叔 HTML PPT 模板",
+  "capture": "2026-12-14",
+  "source_artifact": "29-metro.html",
+  "source_sha256": "ffd86279a8785dd8a6261c1ebcc16d60646f6f38e4c067c8051f3a87bd14d6da",
+  "pages": 11,
+  "fonts": [
+    {
+      "family": "Manrope",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "7deb50ed990dcd080844804fc3171c4cdc44f33d4cb8e5360021261de34ef38b",
+      "glyph_mappings": 103,
+      "source": "https://ppt.lanshuagent.com/29-metro.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Manrope",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "7deb50ed990dcd080844804fc3171c4cdc44f33d4cb8e5360021261de34ef38b",
+      "glyph_mappings": 103,
+      "source": "https://ppt.lanshuagent.com/29-metro.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Manrope",
+      "weight": "800",
+      "style": "normal",
+      "sha256": "7deb50ed990dcd080844804fc3171c4cdc44f33d4cb8e5360021261de34ef38b",
+      "glyph_mappings": 103,
+      "source": "https://ppt.lanshuagent.com/29-metro.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "d78c157163eb630f71b5a77e3ac8bd1b9b9728da52681fc1873435844901b28f",
+      "glyph_mappings": 654,
+      "source": "https://ppt.lanshuagent.com/29-metro.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "d78c157163eb630f71b5a77e3ac8bd1b9b9728da52681fc1873435844901b28f",
+      "glyph_mappings": 654,
+      "source": "https://ppt.lanshuagent.com/29-metro.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC Extended",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "45e44c12f126721be34e407047125490ae6179c5ca9b14349759eb521b070193",
+      "glyph_mappings": 8811,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "source_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "conversion": "WOFF2 subset of common Simplified and Traditional Chinese characters supported by the upstream family."
+    }
+  ],
+  "font_notices": [
+    {
+      "family": "Manrope",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "family": "Noto Sans SC",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    }
+  ],
+  "images": [],
+  "scope": "Source and transformation records. No redistribution grant is asserted.",
+  "upstream_notice": "https://github.com/cclank/lanshu-html-ppt-templates/blob/main/NOTICE.md"
+}

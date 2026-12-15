@@ -1,0 +1,65 @@
+{
+  "template": "kiln-developer-launch",
+  "source": "https://slides.com/official-templates/kiln",
+  "source_name": "Kiln · Slides Official Templates",
+  "capture": "2026-12-14",
+  "source_artifact": "kiln.html",
+  "source_sha256": "45a429baa51d897f2b253a070ee024184525362ab61fccfa06974ff9e1cf8e0c",
+  "pages": 14,
+  "fonts": [
+    {
+      "family": "Lato",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "f2572c28af0d26fa8fd6f910aa383c558fe7826b6d00a18f7c443dc5e92fb0a1",
+      "glyph_mappings": 280,
+      "source": "https://static.slid.es/fonts/v3/lato/lato-bold.woff"
+    },
+    {
+      "family": "Lato",
+      "weight": "400",
+      "style": "italic",
+      "sha256": "9cd77ffc8685adf99a098da45f5643ff272e96c86cbf0e544cffa887db220cb2",
+      "glyph_mappings": 280,
+      "source": "https://static.slid.es/fonts/v3/lato/lato-italic.woff"
+    },
+    {
+      "family": "Lato",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "4eb4d20e282eec10fdcec23122b17d71ba1da00ed8408d9f993654fc8d01a1de",
+      "glyph_mappings": 280,
+      "source": "https://static.slid.es/fonts/v3/lato/lato-regular.woff"
+    },
+    {
+      "family": "News Cycle",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "738ef6e77ece8f1332e271ca22ede59aedc02605979c18ad9a1c527198854a1b",
+      "glyph_mappings": 722,
+      "source": "https://static.slid.es/fonts/v3/newscycle/newscycle-bold.woff"
+    },
+    {
+      "family": "News Cycle",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "08082932e62c89f2e66fd5957b89d6657fded9e8eb0861f18d0a615693a7bcf5",
+      "glyph_mappings": 1573,
+      "source": "https://static.slid.es/fonts/v3/newscycle/newscycle-regular.woff"
+    }
+  ],
+  "font_notices": [
+    {
+      "family": "News Cycle",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/newscycle/OFL.txt",
+      "sha256": "7729f005b7a087368e2cf61fc4b65cdc85988e47d0e6e38c93a72de345e86b41"
+    },
+    {
+      "family": "Lato",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/OFL.txt",
+      "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+    }
+  ],
+  "images": [],
+  "scope": "Source and transformation records. No redistribution grant is asserted."
+}

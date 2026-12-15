@@ -1,0 +1,565 @@
+{
+  "slug": "kiln-developer-launch",
+  "name": "Kiln",
+  "tagline": "A developer talk styled as a code editor with tabs, line numbers, change markers and syntax highlighting.",
+  "mood": [
+    "focused",
+    "energetic",
+    "playful"
+  ],
+  "tone": [
+    "technical",
+    "direct",
+    "conversational"
+  ],
+  "occasion": [
+    "developer conference",
+    "technical walkthrough",
+    "open source release"
+  ],
+  "formality": "medium",
+  "density": "medium",
+  "scheme": "mixed",
+  "palette": {
+    "description": "Charcoal editor surfaces, warm off-white, lilac bars, coral markers and yellow dividers.",
+    "background": "#1E1C2B",
+    "ink": "#F2EDE3",
+    "accent": "#B9A6FF",
+    "secondary": "#FF7F6E",
+    "highlight": "#FFC65C"
+  },
+  "typography": {
+    "display": "News Cycle",
+    "body": "Lato",
+    "style": "News Cycle headlines, Lato body text, Menlo with Consolas and DejaVu Sans Mono fallbacks for editor labels, and Courier for code. Keep the original tab and line-number spacing."
+  },
+  "best_for": "Tool launches, build process comparisons, short code snippets, speed metrics and changelogs.",
+  "avoid_for": "Board papers, long code listings, and photo-led campaigns.",
+  "slide_count": 14,
+  "features": {
+    "format": "single-file-html",
+    "navigation": true,
+    "keyboard_navigation": true,
+    "touch_navigation": true,
+    "progress_bar": true,
+    "slide_counter": true,
+    "aspect_ratio": "16:9",
+    "embedded_fonts": true,
+    "native_svg": true,
+    "editable_text": true,
+    "offline": true,
+    "source_order_preserved": true,
+    "asset_source_register": true,
+    "code_blocks": true
+  },
+  "layouts": [
+    "editor-cover",
+    "numbered-agenda",
+    "diff-statement",
+    "problem-explanation",
+    "section-break",
+    "three-files",
+    "configuration-code",
+    "before-after-code",
+    "three-statistics",
+    "version-timeline",
+    "changelog",
+    "comment-quote",
+    "maintainers",
+    "terminal-close"
+  ],
+  "layout_slots": {
+    "editor-cover": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “kiln.config.js” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “README.md” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “build.log” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “1 2 3 4 5 6 7 8 9” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "kicker",
+        "type": "text",
+        "description": "Replace “// an open-source build cache” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Replace “Kiln” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "subtitle",
+        "type": "text",
+        "description": "Replace “Builds that only ever run once” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “Presented by Slide Templates” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “main · Ln 3, Col 5 · UTF-8” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "numbered-agenda": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “What we’ll cover” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “01” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Why your builds keep repeating” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “02” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “How Kiln caches a build” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-3",
+        "type": "text",
+        "description": "Replace “03” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Moving a pipeline over” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-4",
+        "type": "text",
+        "description": "Replace “04” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Numbers from real teams” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-5",
+        "type": "text",
+        "description": "Replace “05” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “What comes next” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "diff-statement": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “@@ THE PROBLEM @@” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Your CI rebuilds the same code forty times a day.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “−” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Kiln builds it once and shares the result with everyone.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-3",
+        "type": "text",
+        "description": "Replace “+” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "problem-explanation": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Why builds are slow” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Every pull request starts from a clean machine. It downloads the same packages, compil…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Nothing changed, but you still wait.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “build.log” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "section-break": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “{” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “}” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “// PART TWO” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-3",
+        "type": "text",
+        "description": "Replace “How Kiln works” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "three-files": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Three ideas behind Kiln” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “hash.ts” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “Hash every input” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Source, lockfiles and flags become one fingerprint.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “01” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “store.ts” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-3",
+        "type": "text",
+        "description": "Replace “Share one cache” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Laptops and CI read from the same remote store.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “02” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “run.ts” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-4",
+        "type": "text",
+        "description": "Replace “Run what changed” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Only steps with a new fingerprint actually run.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-3",
+        "type": "text",
+        "description": "Replace “03” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "configuration-code": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Configure it in one file” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Point Kiln at your inputs and outputs. It handles hashing, storage and restore.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "snippet",
+        "type": "code",
+        "description": "Replace code lines inside this block and retain the syntax spans and line-number column where present."
+      }
+    ],
+    "before-after-code": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “− before · 14 min” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “+ after · 40 sec” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "snippet",
+        "type": "code",
+        "description": "Replace code lines inside this block and retain the syntax spans and line-number column where present."
+      },
+      {
+        "name": "snippet-2",
+        "type": "code",
+        "description": "Replace code lines inside this block and retain the syntax spans and line-number column where present."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Same pipeline, a fraction of the wait” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "three-statistics": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “// BY THE NUMBERS” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “40×” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “faster warm builds on the average pipeline” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “92%” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “of CI steps restored straight from cache” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-3",
+        "type": "text",
+        "description": "Replace “3M” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “builds skipped by teams last month” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "version-timeline": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Where Kiln is heading” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “v0.1” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “A weekend hack that cached one monorepo” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “v1.0” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Remote cache shared across laptops and CI” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “v2.0” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “Builds split across machines automatically” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “next” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “Editor plugins and a live cache dashboard” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "changelog": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “New in Kiln 2” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “CHANGELOG.md” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "item",
+        "type": "text",
+        "description": "Replace “One remote cache for every CI provider” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "item-2",
+        "type": "text",
+        "description": "Replace “Builds split across machines automatically” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "item-3",
+        "type": "text",
+        "description": "Replace “A dashboard for every hit and miss” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "item-4",
+        "type": "text",
+        "description": "Replace “Plugins for the editors you already use” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "comment-quote": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace ““We stopped watching progress bars. Kiln gave every engineer back an hour a day.”” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Ines MarlowPlatform lead, Fernhill Labs” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "maintainers": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “The maintainers” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “ML” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Maya LindqvistCore and hashing” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-3",
+        "type": "text",
+        "description": "Replace “JO” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Jonah OkoroRemote storage” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-4",
+        "type": "text",
+        "description": "Replace “PS” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Priya SethiCI integrations” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-5",
+        "type": "text",
+        "description": "Replace “TA” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Tomás AlvesDocs and community” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "terminal-close": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Give it a spin.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “kiln.examplehello@kiln.example” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "snippet",
+        "type": "code",
+        "description": "Replace code lines inside this block and retain the syntax spans and line-number column where present."
+      }
+    ]
+  },
+  "content_limits": {
+    "max_title_chars": 6,
+    "max_subtitle_chars": 38,
+    "max_body_chars_per_slide": 245,
+    "max_bullets": 4,
+    "max_cards": 3,
+    "recommended_slide_count_min": 7,
+    "recommended_slide_count_max": 20
+  },
+  "source_inspiration": {
+    "name": "Kiln · Slides Official Templates",
+    "url": "https://slides.com/official-templates/kiln",
+    "notes": "All 14 pages in source order. Editable reconstruction of the original frames and typography with a local player. See SOURCE-NOTICES.md for attribution and reuse limits."
+  }
+}

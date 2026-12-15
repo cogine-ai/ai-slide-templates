@@ -28,7 +28,7 @@ npx skills add https://github.com/cogine-ai/cogine-dev-skillset --skill ai-slide
 
 ## Template Gallery
 
-Browse 87 browser-openable HTML slide templates across business, research, training, creative, education, nonprofit, real estate, travel, brand, and executive presentation styles.
+Browse 93 browser-openable HTML slide templates with 1,424 demo pages across business, research, training, creative, education, nonprofit, real estate, travel, brand, and executive presentation styles.
 
 ![AI Slide Templates gallery 1](docs/assets/readme/template-gallery-01.png)
 
@@ -53,6 +53,10 @@ Browse 87 browser-openable HTML slide templates across business, research, train
 ![Chrome Trend Report historical completion](docs/assets/readme/template-gallery-11.png)
 
 ![November 17 complete templates](docs/assets/readme/template-gallery-12.png)
+
+![December 15 complete templates](docs/assets/readme/template-gallery-13.png)
+
+The [December 15 implementation notes](docs/template-implementation-2026-12-15.md) cover all 90 pages of Transit Map, Oriental, Kiln, Live Model, Risograph and Design Pitch Deck. Each HTML file works offline. The Chinese templates retain their original interactions and include extra glyphs for replacement text. Check the source notices before redistributing any third-party material.
 
 The [November 17 implementation notes](docs/template-implementation-2026-11-17.md) cover six complete templates (151 pages): Lattice, Billiard, Andrea Jelić’s Brand Style Guide, Bakken & Bæck’s Case Study, Lumenfield and Plotwise. All source pages and distinct font systems are preserved in standalone HTML, bringing the library to 87 templates and 1,334 demo pages. Fonts, images and original video posters are embedded. Billiard and Case Study link to online video playback; Lattice links to its source page because its video stream requires a current source signature. Source/font provenance records remain separate from clearance manifests.
 
@@ -144,9 +148,11 @@ The folder name must match `template.json.slug`.
 | `indie-publishing-editorial` | Editorial, restrained, cultural | Publishing, creative studio stories, photographic research, editorial narratives |
 | `interactive-portfolio` | Visual, playful, curated | Portfolio reviews, agency credentials, creative case studies |
 | `interior-design-editorial` | Architectural, refined, photographic | Interior proposals, studio credentials, project concepts, schedules, and fee breakdowns |
+| `kiln-developer-launch` | Technical, direct, playful | Developer talks, highlighted code, build comparisons, changelogs and performance metrics |
 | `lattice-tech` | Technical, restrained, precise | Technical products, data platforms, engineering narratives, quantitative updates and milestones |
 | `law-justice` | Measured, legal, traditional | Legal briefings, justice policy updates, public institution presentations, and law education decks |
 | `linear-qbr` | Restrained, linear, formal | Quarterly business reviews, board updates, operating cadence, portfolio reviews |
+| `live-investment-model` | Analytical, precise, interactive | Investment reviews, linked scenarios, payback sensitivity, store rollout and funding |
 | `lumen-keynote` | Minimal, bold, restrained | Product launches, software keynotes, leadership talks, founder narratives, metrics, and roadmaps |
 | `lumenfield-festival` | Bold, cultural, energetic | Festivals, exhibitions, visitor routes, programmes and cultural partners |
 | `matisse-collage` | Artistic, soft, gallery-like | Creative workshops, art education, museum talks, community programs |
@@ -163,6 +169,7 @@ The folder name must match `template.json.slug`.
 | `newsroom-evidence` | Journalistic, measured, documentary | Evidence-led reports, methods, data interpretation and limitations |
 | `nineties-memphis-pitch` | Retro, handmade, playful | 90s-style pitch decks, youth campaigns, music or culture concepts, and casual creative proposals |
 | `nonprofit-sponsorship` | Inviting, clear, mission-led | Nonprofit event sponsorship decks, community partnership proposals, fundraising packages, and sponsor benefit explainers |
+| `oriental-scroll-exhibition` | Literary, traditional, contemplative | Exhibition proposals, vertical Chinese text, handscrolls, gallery routes and cultural programmes |
 | `outcome-case-study` | Confident, human, evidence-led | Customer outcome stories, interventions and before/after proof |
 | `pastel-research` | Scholarly, gentle, polished | Academic talks, medical science updates, conference presentations |
 | `personal-branding-playful` | Expressive, quirky, personable | Personal brand introductions, creative services, testimonials, and independent portfolios |
@@ -178,12 +185,15 @@ The folder name must match `template.json.slug`.
 | `real-estate-listing` | Sales-led, direct, polished | Property listing decks, real-estate agency profiles, service/product pages, and neighborhood market summaries |
 | `research-readout-pastel` | Warm, systematic, evidence-led | Research readouts, participant findings, opportunity maps, recommendations, and alignment sessions |
 | `retro-analog-brutalist` | Brutalist, high-contrast, experimental | Creative tech launches, digital marketing pitches, bold product stories |
+| `risograph-book-fair` | Tactile, expressive, playful | Book fairs, halftone illustrations, exhibition zones, event timetables and ticket options |
 | `sage-creative-agency` | Airy, refined, expressive | Creative agency credentials, brand proposals, team profiles, services, and project pricing |
 | `smart-business-report` | Friendly, clear, businesslike | Marketing status reports, SaaS reviews, quarterly business updates |
 | `software-launch-blue` | Clear, confident, product-led | Software launches, device demos, feature mosaics, pricing |
 | `sports-partnership-proposal` | Energetic, bold, competitive | Sports partnerships, sponsorship proposals, audience and reach, collaboration plans |
 | `survey-results-infographics` | Clear, statistical, infographic | Survey results, research summaries, customer feedback reports, and workshop readouts |
 | `sustainability-report` | Clear, operational, report-like | Sustainability strategies, ESG reports, operating plans, impact reviews |
+| `syne-design-pitch` | Bold, polished, photographic | Brand audits, art direction, project timelines, budgets and agency case studies |
+| `transit-product-roadmap` | Strategic, bilingual, structured | Multi-team roadmaps, release timetables, milestone dependencies and delivery risk |
 | `traveling-keynote-modern` | Modern, cinematic, warm | Travel keynotes, destination stories, tour concepts, wellness travel presentations |
 | `ux-strategy-workshop` | Human, precise, collaborative | UX strategy, research, roadmaps, evidence tables, workshops |
 | `vacanza-postcard` | Nostalgic, editorial, warm | Cultural and travel stories, city guides, lifestyle presentations |
@@ -222,7 +232,7 @@ node scripts/validate-assets.mjs
 node scripts/validate-assets.mjs --template press-kit-editorial
 ```
 
-This command checks actual image payload hashes, including CSS backgrounds and images nested in SVGs, against `ASSET-LICENSES/manifest.json`. It also checks recorded creators, license/source URLs, positive review status and Pexels photo/download ID consistency. It validates record coverage, not legal ownership. A template declaring `features.asset_license_manifest` must have its register; explicitly selected templates must also have one. By default, legacy templates without a register are reported as unassessed. The six November 1 templates are covered; the other 81 templates are outside this asset review. The six November 7 and six November 17 templates carry separate provenance registers, not clearance manifests.
+This command checks actual image payload hashes, including CSS backgrounds and images nested in SVGs, against `ASSET-LICENSES/manifest.json`. It also checks recorded creators, license/source URLs, positive review status and Pexels photo/download ID consistency. It validates record coverage, not legal ownership. A template declaring `features.asset_license_manifest` must have its register; explicitly selected templates must also have one. By default, legacy templates without a register are reported as unassessed. The November 1 batch accounts for the six assessed templates. The other 87 are outside this asset review. The November 7, November 17 and December 15 batches have separate source registers that document provenance only.
 
 Optional heavier visual/runtime validation is separate so the structural validator stays fast:
 

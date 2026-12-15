@@ -1,0 +1,955 @@
+{
+  "slug": "risograph-book-fair",
+  "name": "纸上漫游 · Risograph",
+  "tagline": "A printed programme with independent ink plates, halftone illustrations and a fresh registration on every visit.",
+  "mood": [
+    "playful",
+    "tactile",
+    "expressive"
+  ],
+  "tone": [
+    "independent",
+    "editorial",
+    "inviting"
+  ],
+  "occasion": [
+    "book fair",
+    "creative festival",
+    "cultural event",
+    "arts sponsorship"
+  ],
+  "formality": "medium-low",
+  "density": "medium-high",
+  "scheme": "light",
+  "palette": {
+    "description": "Blue and fluorescent pink multiply on uncoated paper with occasional yellow overprints.",
+    "background": "#F3EEE3",
+    "ink": "#0078BF",
+    "accent": "#FF48B0",
+    "secondary": "#FFE800"
+  },
+  "typography": {
+    "display": "Noto Sans SC",
+    "body": "Noto Serif SC",
+    "style": "Heavy Noto Sans SC poster lettering and Noto Serif SC prose share the paper with Bricolage Grotesque display text and DM Mono labels."
+  },
+  "best_for": "Printed culture, editorial proposals, floor plans, timetables, ticket types and audience breakdowns.",
+  "avoid_for": "Conservative reporting, precise alignment across overprinted colors, and long paragraphs without visual breaks.",
+  "slide_count": 10,
+  "features": {
+    "format": "single-file-html",
+    "navigation": true,
+    "keyboard_navigation": true,
+    "touch_navigation": true,
+    "progress_bar": true,
+    "slide_counter": true,
+    "aspect_ratio": "16:9",
+    "embedded_fonts": true,
+    "native_svg": true,
+    "editable_text": true,
+    "offline": true,
+    "source_order_preserved": true,
+    "asset_source_register": true,
+    "generative_halftones": true,
+    "ink_registration": true,
+    "speaker_notes": true
+  },
+  "layouts": [
+    "overprint-cover",
+    "curatorial-concept",
+    "why-paper",
+    "venue-zones",
+    "exhibitor-origins",
+    "print-workshop",
+    "four-day-programme",
+    "audience-overlap",
+    "ticket-stubs",
+    "colophon"
+  ],
+  "layout_slots": {
+    "overprint-cover": [
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “纸上 漫游”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “WANDERING ON PAPER” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “展期 DATES” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “2027.05.20 — 05.23” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “地点 VENUE” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “上海 · 西岸艺术中心 B 馆” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “规模 SCALE” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “200 家出版社 · 18 个国家和地区” in its existing frame."
+      },
+      {
+        "name": "subtitle",
+        "type": "text",
+        "description": "Replace “2027 上海艺术书展” in its existing frame."
+      },
+      {
+        "name": "kicker",
+        "type": "text",
+        "description": "Replace “策展提案 · Curatorial Proposal” in its existing frame."
+      }
+    ],
+    "curatorial-concept": [
+      {
+        "name": "diagram-label",
+        "type": "text",
+        "description": "Replace “— 17 —” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “01 · 理念 Concept” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “纸，是最慢的 社交网络。”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “一本书从写作、编辑、设计到印刷，要经过几十双手和好几个月。正因为慢，它被认真地制作，也被认真地传递。我们要做的不是一场卖书的市集，而是一次在…” in its existing frame."
+      },
+      {
+        "name": "t3",
+        "type": "text",
+        "description": "Replace “看见” in its existing frame."
+      },
+      {
+        "name": "sm",
+        "type": "text",
+        "description": "Replace “200 家出版社的完整书架，按主题而非国别陈列。” in its existing frame."
+      },
+      {
+        "name": "t3-2",
+        "type": "text",
+        "description": "Replace “触摸” in its existing frame."
+      },
+      {
+        "name": "sm-2",
+        "type": "text",
+        "description": "Replace “每个展位设「可翻阅样书」，鼓励拿起来、翻开来。” in its existing frame."
+      },
+      {
+        "name": "t3-3",
+        "type": "text",
+        "description": "Replace “交换” in its existing frame."
+      },
+      {
+        "name": "sm-3",
+        "type": "text",
+        "description": "Replace “小誌角以物易物：带一本自己的 Zine，换一本别人的。” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “01” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “02” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “03” in its existing frame."
+      }
+    ],
+    "why-paper": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “02 · 为什么是纸 Why Paper” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “为什么是纸， 为什么是现在？”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “当阅读几乎全部发生在屏幕上，纸反而成了一种主动的选择。三组数字告诉我们：这不是怀旧，而是一股正在上升的力量。” in its existing frame."
+      },
+      {
+        "name": "t3",
+        "type": "text",
+        "description": "Replace “年轻读者仍在买纸” in its existing frame."
+      },
+      {
+        "name": "sm",
+        "type": "text",
+        "description": "Replace “18–35 岁受访者中，68% 在过去一年买过至少一本独立出版物。” in its existing frame."
+      },
+      {
+        "name": "t3-2",
+        "type": "text",
+        "description": "Replace “独立出版在增长” in its existing frame."
+      },
+      {
+        "name": "sm-2",
+        "type": "text",
+        "description": "Replace “独立出版物年销售额 2021–2026 年增长 2.3 倍，其中线下书展贡献 46%。” in its existing frame."
+      },
+      {
+        "name": "t3-3",
+        "type": "text",
+        "description": "Replace “印刷回到了街头” in its existing frame."
+      },
+      {
+        "name": "sm-3",
+        "type": "text",
+        "description": "Replace “全国 Riso 印刷工作室从 2021 年的 31 家增至 140 家。” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “来源：SABF 2026 观众调研（n = 3,200）；《中国独立出版年度报告 2026》；好印 Riso 工作室名录。” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “68”."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “%” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “2.3”."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “×” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “140”."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “家” in its existing frame."
+      }
+    ],
+    "venue-zones": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “03 · 展区规划 Floor Plan” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “四个展区， 一条漫游路线”."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “漫游大厅” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “120 个展位 · 按主题分 8 条\"街\" · 2,600 m²” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “印刷现场” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “4 台 Riso 印刷机 · 每天 6 场工作坊 · 680 m²” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “小誌角” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “80 张桌位 · 新人与学生优先 · 520 m²” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “讲座剧场” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “300 座 · 24 场对谈与新书首发 · 1,000 m²” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “西岸艺术中心 B 馆 · 总面积 4,800 m² · 动线全长约 420 m” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “A” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “C” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “D” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “B” in its existing frame."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “A” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “B” in its existing frame."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “C” in its existing frame."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “D” in its existing frame."
+      },
+      {
+        "name": "copy-12",
+        "type": "text",
+        "description": "Replace “↑ 入口 IN” in its existing frame."
+      },
+      {
+        "name": "copy-13",
+        "type": "text",
+        "description": "Replace “出口 OUT ↓” in its existing frame."
+      }
+    ],
+    "exhibitor-origins": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “04 · 参展机构 Exhibitors” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “200 家出版社， 来自 18 个国家和地区”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “参展出版社与工作室” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “国家和地区” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “种出版物” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “场讲座、工作坊与首发” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “展商来源 · 单位：家” in its existing frame."
+      },
+      {
+        "name": "exhibitors",
+        "type": "data",
+        "description": "Edit the exhibitor data BAR in the rendering script. Keep the generated markup intact."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “200” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “18” in its existing frame."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “1,600” in its existing frame."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “42” in its existing frame."
+      }
+    ],
+    "print-workshop": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “05 · 特别项目 Special Project” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “特别项目： 把印刷机搬进展厅”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “B 区设 4 台 Riso 印刷机，观众可预约 40 分钟的工作坊：亲手分色、制版、上墨，带走一张自己印的双色海报。” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “C1 · Blue 版” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “= 叠印 Overprint” in its existing frame."
+      },
+      {
+        "name": "t3",
+        "type": "text",
+        "description": "Replace “分色” in its existing frame."
+      },
+      {
+        "name": "sm",
+        "type": "text",
+        "description": "Replace “把画面拆成每种油墨一张灰度稿，粉一张、蓝一张。” in its existing frame."
+      },
+      {
+        "name": "t3-2",
+        "type": "text",
+        "description": "Replace “制版” in its existing frame."
+      },
+      {
+        "name": "sm-2",
+        "type": "text",
+        "description": "Replace “热敏头在蜡纸上烧出成千上万个网点小孔。” in its existing frame."
+      },
+      {
+        "name": "t3-3",
+        "type": "text",
+        "description": "Replace “上墨” in its existing frame."
+      },
+      {
+        "name": "sm-3",
+        "type": "text",
+        "description": "Replace “油墨从滚筒穿过网孔落在纸上，一色走一遍纸。” in its existing frame."
+      },
+      {
+        "name": "t3-4",
+        "type": "text",
+        "description": "Replace “叠印” in its existing frame."
+      },
+      {
+        "name": "sm-4",
+        "type": "text",
+        "description": "Replace “第二色叠上第一色，对不准的那一点偏差，就是它的性格。” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “台 Riso SF 印刷机” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “场工作坊 / 天 · 每场 20 人” in its existing frame."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “人四天亲手参与” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “张现场印制的海报” in its existing frame."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “C2 · Pink 版” in its existing frame."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “01” in its existing frame."
+      },
+      {
+        "name": "copy-12",
+        "type": "text",
+        "description": "Replace “02” in its existing frame."
+      },
+      {
+        "name": "copy-13",
+        "type": "text",
+        "description": "Replace “03” in its existing frame."
+      },
+      {
+        "name": "copy-14",
+        "type": "text",
+        "description": "Replace “04” in its existing frame."
+      },
+      {
+        "name": "copy-15",
+        "type": "text",
+        "description": "Replace “4” in its existing frame."
+      },
+      {
+        "name": "copy-16",
+        "type": "text",
+        "description": "Replace “6” in its existing frame."
+      },
+      {
+        "name": "copy-17",
+        "type": "text",
+        "description": "Replace “480” in its existing frame."
+      },
+      {
+        "name": "copy-18",
+        "type": "text",
+        "description": "Replace “9,600” in its existing frame."
+      }
+    ],
+    "four-day-programme": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “06 · 活动日程 Programme” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “四天，42 场活动” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “以下为每日精选，粉色底为重点场次；完整日程见 sabf.art/2027” in its existing frame."
+      },
+      {
+        "name": "sm",
+        "type": "text",
+        "description": "Replace “5 月 · 周四” in its existing frame."
+      },
+      {
+        "name": "t3",
+        "type": "text",
+        "description": "Replace “预展与媒体日” in its existing frame."
+      },
+      {
+        "name": "sm-2",
+        "type": "text",
+        "description": "Replace “5 月 · 周五” in its existing frame."
+      },
+      {
+        "name": "t3-2",
+        "type": "text",
+        "description": "Replace “公众开放日” in its existing frame."
+      },
+      {
+        "name": "sm-3",
+        "type": "text",
+        "description": "Replace “5 月 · 周六” in its existing frame."
+      },
+      {
+        "name": "t3-3",
+        "type": "text",
+        "description": "Replace “公众开放日” in its existing frame."
+      },
+      {
+        "name": "sm-4",
+        "type": "text",
+        "description": "Replace “5 月 · 周日” in its existing frame."
+      },
+      {
+        "name": "t3-4",
+        "type": "text",
+        "description": "Replace “闭幕日” in its existing frame."
+      },
+      {
+        "name": "schedule",
+        "type": "data",
+        "description": "Edit the four-day event array E in the rendering script. Keep the generated markup intact."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “20” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “21” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “22” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “23” in its existing frame."
+      }
+    ],
+    "audience-overlap": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “07 · 观众画像 Audience” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “预计 4.2 万人次， 他们是谁？”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “18–35 岁” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “设计 / 艺术 / 出版从业者” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “两者都是” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “其他观众” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “人均消费（图书 + 周边）” in its existing frame."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “平均停留时长” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “外地观众占比” in its existing frame."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “新观众（首次参加书展）” in its existing frame."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “72%” in its existing frame."
+      },
+      {
+        "name": "copy-12",
+        "type": "text",
+        "description": "Replace “41%” in its existing frame."
+      },
+      {
+        "name": "copy-13",
+        "type": "text",
+        "description": "Replace “36%” in its existing frame."
+      },
+      {
+        "name": "copy-14",
+        "type": "text",
+        "description": "Replace “23%” in its existing frame."
+      },
+      {
+        "name": "copy-15",
+        "type": "text",
+        "description": "Replace “¥268” in its existing frame."
+      },
+      {
+        "name": "copy-16",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “2.6”."
+      },
+      {
+        "name": "copy-17",
+        "type": "text",
+        "description": "Replace “小时” in its existing frame."
+      },
+      {
+        "name": "copy-18",
+        "type": "text",
+        "description": "Replace “37%” in its existing frame."
+      },
+      {
+        "name": "copy-19",
+        "type": "text",
+        "description": "Replace “44%” in its existing frame."
+      },
+      {
+        "name": "copy-20",
+        "type": "text",
+        "description": "Replace “注：紫色不是第三种油墨，而是粉与蓝叠印出来的颜色。” in its existing frame."
+      }
+    ],
+    "ticket-stubs": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “08 · 票务与合作 Tickets & Partners” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “票务与合作” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “门票本身也是一件 Riso 印刷品——每张编号，每张的套色偏差都不一样。” in its existing frame."
+      },
+      {
+        "name": "tickets",
+        "type": "data",
+        "description": "Edit the ticket array TK for both plates in the rendering script. Keep the generated markup intact."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “合作伙伴 Partners” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “上海艺术书展组委会” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “西岸艺术中心” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “理想纸业” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “好印 Riso 工作室” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “一页书店联盟” in its existing frame."
+      },
+      {
+        "name": "emphasis-6",
+        "type": "text",
+        "description": "Replace “东京 Zine 协会” in its existing frame."
+      },
+      {
+        "name": "emphasis-7",
+        "type": "text",
+        "description": "Replace “首尔独立出版联盟” in its existing frame."
+      },
+      {
+        "name": "emphasis-8",
+        "type": "text",
+        "description": "Replace “《字与纸》杂志” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “主办 Host” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “场地 Venue” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “纸张 Paper” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “印刷 Print” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “书店 Bookstores” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “国际 International” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “国际 International” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “媒体 Media” in its existing frame."
+      }
+    ],
+    "colophon": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “09 · 结语 Colophon” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “下次见， 在纸上。”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “这份提案的每一页都会在你翻到它时\"重新印刷\"一次——套准偏差不会重复，就像每一张真正的 Riso 印刷品。” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “THANK YOU · 谢谢” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “curate@sabf.art · sabf.art/2027” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “主办” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “上海艺术书展组委会” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “策展” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “纸上漫游策展小组” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “印刷” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “Riso SF9450 · 荧光粉 + 中蓝（封面与封底另加黄）” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “纸张” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “再生道林纸 100 g/m²” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “字体” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “思源黑体 · 思源宋体 · Bricolage Grotesque” in its existing frame."
+      }
+    ]
+  },
+  "content_limits": {
+    "max_title_chars": 4,
+    "max_subtitle_chars": 24,
+    "max_body_chars_per_slide": 300,
+    "max_bullets": 4,
+    "max_cards": 4,
+    "recommended_slide_count_min": 7,
+    "recommended_slide_count_max": 15
+  },
+  "source_inspiration": {
+    "name": "纸上漫游 · Risograph · 岚叔 HTML PPT 模板",
+    "url": "https://ppt.lanshuagent.com/18-riso.html",
+    "notes": "All 10 pages in source order. Local adaptation of the original HTML, vector artwork, notes and presentation logic. See SOURCE-NOTICES.md for attribution and reuse limits."
+  }
+}

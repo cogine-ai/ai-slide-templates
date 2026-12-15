@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline Chrome on macOS at 1280x720. Extra size checks at 390x844. Touch events are synthetic. The geometric comparison is in original canvas pixels.",
+  "libraryTemplates": 93,
+  "libraryDemoPages": 1424,
+  "newPages": 90,
+  "newSlots": 1315,
+  "fontFaces": 46,
+  "templateResults": [
+    {
+      "slug": "transit-product-roadmap",
+      "pages": 11,
+      "slots": 268,
+      "fontsDeclared": 6,
+      "fontsLoaded": 6,
+      "glyphProbes": 4,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "stations": [
+          "1\n1 号线 · 平台线\n澄光云 3.0\n\nCloud 3.0\n\n时间\n2026 Q2\n负责\n平台工程部\n状态\n已通车\n\n多租户架构重构上线，可用性达到 99.95%。",
+          "客流统计\n2026 Q1\n数值\n月活 820 万\n说明\n实际 · 同比 +46%"
+        ],
+        "printPages": 11,
+        "preview": true,
+        "errors": []
+      },
+      "htmlSha256": "8e2ae90d132340a96694f080071bd1061ef07f41b54cb3755dfe946593c01ffd",
+      "metadataSha256": "e94265ca37b56aec7fec7a86d75fa19857d5261ef9629111e626ceeb41d2b820",
+      "registerSha256": "7fc4d71861aeb0fdb7400d0163205ccfc6b906a50b77466788849d863c13cbf2",
+      "speakerNotes": 11,
+      "originalFacesPreserved": 5,
+      "maxThumbnailChannelMAE": 0.034
+    },
+    {
+      "slug": "oriental-scroll-exhibition",
+      "pages": 12,
+      "slots": 324,
+      "fontsDeclared": 13,
+      "fontsLoaded": 13,
+      "glyphProbes": 6,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "vertical": true,
+        "printPages": 12,
+        "preview": true,
+        "errors": []
+      },
+      "htmlSha256": "19f3ad7c3d6c5d54e203400ba3ed9fc827d754db643e2cf03c2be4f396b7ca94",
+      "metadataSha256": "2e50de4d397853db5ff6fe8ecda9bb063a0d4954375e5852bfa424b588de4407",
+      "registerSha256": "abb80d75d3967d2a42cf111a2c6e7577c7b96568fc19474db8f08b701b1fee4f",
+      "speakerNotes": 12,
+      "originalFacesPreserved": 11,
+      "maxThumbnailChannelMAE": 0.078
+    },
+    {
+      "slug": "kiln-developer-launch",
+      "pages": 14,
+      "slots": 90,
+      "fontsDeclared": 5,
+      "fontsLoaded": 5,
+      "glyphProbes": 4,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "printPages": 14,
+        "preview": true,
+        "errors": []
+      },
+      "htmlSha256": "3c1f75e71b9137fb076748ec6cd944f712d8ff7aed33bfeb9ff7eb0fe6363f1a",
+      "metadataSha256": "08421648644be6f052023a3f5a4c22e14986351b0b081dc58a216b27910b6c1c",
+      "registerSha256": "a05759addec20f7ac8fd619d035f1d60ec4d64aa4db077bc17153d44f69f51ea",
+      "sourceGeometry": {
+        "frame": {
+          "count": 162,
+          "maxErrorPx": 0
+        },
+        "text": {
+          "count": 150,
+          "maxErrorPx": 0.047
+        },
+        "crop": {
+          "count": 0,
+          "maxErrorPx": 0
+        }
+      }
+    },
+    {
+      "slug": "live-investment-model",
+      "pages": 11,
+      "slots": 166,
+      "fontsDeclared": 11,
+      "fontsLoaded": 11,
+      "glyphProbes": 6,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "model": {
+          "base": [
+            420,
+            16.5,
+            "¥41,908",
+            "19"
+          ],
+          "bear": [
+            360,
+            15.5,
+            "¥12,422",
+            "71"
+          ],
+          "bull": [
+            470,
+            17,
+            "¥56,758",
+            "15"
+          ],
+          "adjusted": [
+            430,
+            16.5,
+            "¥44,859",
+            "18"
+          ],
+          "heat": [
+            540,
+            17,
+            "¥82,138",
+            "11"
+          ],
+          "risk": [
+            350,
+            16.5,
+            "¥21,257",
+            "37"
+          ],
+          "reset": true
+        },
+        "printPages": 11,
+        "preview": true,
+        "errors": []
+      },
+      "htmlSha256": "83ef306cff4a67e4ed03dcf594bdf55e69f1c09092bff26fd7b4e3461c3c8fc7",
+      "metadataSha256": "5d51a61c9ebbcf6dbc1056f49505090d96c12f7b5ef0b5a5f258ba545eb7bfe1",
+      "registerSha256": "70cc5a02842039f53936033259bab05376a3ee573f127d30a698027607b1a48b",
+      "speakerNotes": 11,
+      "originalFacesPreserved": 10,
+      "maxThumbnailChannelMAE": 0.004
+    },
+    {
+      "slug": "risograph-book-fair",
+      "pages": 10,
+      "slots": 170,
+      "fontsDeclared": 10,
+      "fontsLoaded": 10,
+      "glyphProbes": 8,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "reprint": [
+          "印次 NO.0383",
+          "印次 NO.0385"
+        ],
+        "printPages": 10,
+        "preview": true,
+        "errors": []
+      },
+      "htmlSha256": "bf801f94d00a2ad81f7ae1d6ac2e33077e17a54b3e0b846fe6db51cadf0afa71",
+      "metadataSha256": "73d4c4a350068a4d20a3fd24cf8d392341cacf31c0b4159b5e02548b146609c3",
+      "registerSha256": "8f2102a6bdfa12bddef1da237699f59d534a49503bc6526d4fbe7fa92f65b925",
+      "speakerNotes": 10,
+      "originalFacesPreserved": 8,
+      "maxPixelChangePercentFixedSeed": 0.0011574074074074073
+    },
+    {
+      "slug": "syne-design-pitch",
+      "pages": 32,
+      "slots": 297,
+      "fontsDeclared": 1,
+      "fontsLoaded": 1,
+      "glyphProbes": 2,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 35,
+      "imagesDecoded": 42,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "printPages": 32,
+        "preview": true,
+        "errors": []
+      },
+      "htmlSha256": "0ed631a54a2222181381996a664ae56a471b76071e5cac8a97849d53fd6f6942",
+      "metadataSha256": "2742e87d16f6e6e52b38053313272293bd28a220eb923fb861d607fb7393d4bb",
+      "registerSha256": "da440e9c8b92d70d7364e3b0afb826173ea6eaae0c659492e329a0be179957cb",
+      "sourceGeometry": {
+        "frame": {
+          "count": 305,
+          "maxErrorPx": 0.016
+        },
+        "text": {
+          "count": 254,
+          "maxErrorPx": 0.094
+        },
+        "crop": {
+          "count": 42,
+          "maxErrorPx": 0.016
+        }
+      }
+    }
+  ]
+}

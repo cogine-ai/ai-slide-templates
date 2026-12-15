@@ -1,0 +1,1731 @@
+{
+  "slug": "oriental-scroll-exhibition",
+  "name": "千里江山 · Oriental",
+  "tagline": "A Chinese exhibition proposal composed as a painted handscroll with vertical typesetting and vermilion seals.",
+  "mood": [
+    "contemplative",
+    "traditional",
+    "poetic"
+  ],
+  "tone": [
+    "curatorial",
+    "literary",
+    "formal"
+  ],
+  "occasion": [
+    "museum exhibition",
+    "cultural programme",
+    "art history",
+    "gallery guide"
+  ],
+  "formality": "high",
+  "density": "medium",
+  "scheme": "light",
+  "palette": {
+    "description": "Light silk, mineral blue and green, muted gold, dark ink and red seals.",
+    "background": "#F1EADB",
+    "ink": "#1E1E1C",
+    "accent": "#1F5E6E",
+    "secondary": "#4F8C78",
+    "highlight": "#B8342A"
+  },
+  "typography": {
+    "display": "Ma Shan Zheng",
+    "body": "Noto Serif SC",
+    "style": "Brush titles and vertical Noto Serif SC columns pair with Cormorant Garamond captions. Keep the short title and right-to-left column sequence."
+  },
+  "best_for": "Curatorial stories with a central work, chronological reading, material samples, gallery plans and visitor programmes.",
+  "avoid_for": "Dashboards, lengthy horizontal titles, dense quantitative reporting or corporate sales pitches.",
+  "slide_count": 12,
+  "features": {
+    "format": "single-file-html",
+    "navigation": true,
+    "keyboard_navigation": true,
+    "touch_navigation": true,
+    "progress_bar": true,
+    "slide_counter": true,
+    "aspect_ratio": "16:9",
+    "embedded_fonts": true,
+    "native_svg": true,
+    "editable_text": true,
+    "offline": true,
+    "source_order_preserved": true,
+    "asset_source_register": true,
+    "vertical_writing": true,
+    "speaker_notes": true
+  },
+  "layouts": [
+    "scroll-cover",
+    "signed-preface",
+    "exhibition-rationale",
+    "painting-and-artist",
+    "four-hanging-scrolls",
+    "six-part-panorama",
+    "mineral-pigments",
+    "gallery-route",
+    "digital-installations",
+    "education-and-shop",
+    "production-calendar",
+    "ink-farewell"
+  ],
+  "layout_slots": {
+    "scroll-cover": [
+      {
+        "name": "kicker",
+        "type": "text",
+        "description": "Replace “临安美术馆 · 二〇二七年度大展” in its existing frame."
+      },
+      {
+        "name": "cv-kind",
+        "type": "text",
+        "description": "Replace “策展方案” in its existing frame."
+      },
+      {
+        "name": "cv-en",
+        "type": "text",
+        "description": "Replace “A Thousand Li of Rivers and Mountains” in its existing frame."
+      },
+      {
+        "name": "cv-en2",
+        "type": "text",
+        "description": "Replace “Blue-and-Green Landscapes of the Song Dynasty” in its existing frame."
+      },
+      {
+        "name": "cv-date",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “2027.04.18 — 07.20”."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “一号展厅” in its existing frame."
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Replace “千里江山” in its existing frame."
+      },
+      {
+        "name": "subtitle",
+        "type": "text",
+        "description": "Replace “宋代青绿山水特展” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “青” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “綠” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “山” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “水” in its existing frame."
+      }
+    ],
+    "signed-preface": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “贰 · 序言” in its existing frame."
+      },
+      {
+        "name": "cap",
+        "type": "text",
+        "description": "Replace “《千里江山图》意象 · 局部” in its existing frame."
+      },
+      {
+        "name": "pf-big",
+        "type": "text",
+        "description": "Replace “序” in its existing frame."
+      },
+      {
+        "name": "pf-en",
+        "type": "text",
+        "description": "Replace “Preface” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “北宋政和三年，十八岁的画院生徒王希孟，以不足半年之功，绘成一卷纵约半米、横近十二米的青绿山水。九百余年过去，石青石绿依然莹润如新；层峦叠嶂、…” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “本次特展汇集海内外二十四家机构的六十八件（组）珍品，以 为序，自隋唐金碧溯源，至当代青绿回响，徐徐展开一部千年色彩史。我们邀”."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “「卷」” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “策展人　沈知白　谨识” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “二〇二七年　谷雨” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “知” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “白” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "exhibition-rationale": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “叁 · 展览缘起” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “为何是此刻”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Why now” in its existing frame."
+      },
+      {
+        "name": "no",
+        "type": "text",
+        "description": "Replace “壹” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Replace “十年之约” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “二〇一七年，《千里江山图》上一次全卷公开展出，观众排队逾六小时。十年之后，我们以一比一高精度数字复原卷，让全卷再次完整呈现。” in its existing frame."
+      },
+      {
+        "name": "no-2",
+        "type": "text",
+        "description": "Replace “贰” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Replace “科技之新” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “新一代多光谱与显微成像，首次清晰揭示「赭石打底、石绿铺染、石青提醒」的三层设色结构，为观看提供前所未有的视角。” in its existing frame."
+      },
+      {
+        "name": "no-3",
+        "type": "text",
+        "description": "Replace “叁” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Replace “公众之需” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “从舞蹈诗剧《只此青绿》到当代时尚设计，青绿美学持续升温，相关话题年曝光逾三十亿次，公众期待一次系统而深入的展览。” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “68” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “件（组）展品” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “24” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “家海内外借展机构” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “4” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “大主题展区” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “94” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “天展期” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “45”."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “预计观众人次” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "painting-and-artist": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “肆 · 画与画家” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “十八岁，一卷千里”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Wang Ximeng, 1113” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “政和三年闰四月一日赐。希孟年十八岁，昔在画学为生徒，召入禁中文书库，数以画献，未甚工。上知其性可教，遂诲谕之，亲授其法。不逾半岁，乃以此图进…” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “京” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “印” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “蔡” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “氏” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “千里江山” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “画心　51.5 × 1191.5 cm” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “作者” in its existing frame."
+      },
+      {
+        "name": "value",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “王希孟”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “北宋 · 约 1096 — ?” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “年代” in its existing frame."
+      },
+      {
+        "name": "value-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “政和三年”."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “公元 1113 年” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “质地” in its existing frame."
+      },
+      {
+        "name": "value-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “绢本设色”."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “石青 · 石绿 · 赭石” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Replace “现藏” in its existing frame."
+      },
+      {
+        "name": "value-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “故宫博物院”."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “本展以数字复原卷呈现” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “「上知其性可教，遂诲谕之，亲授其法。不逾半岁，乃以此图进。」”."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “—— 蔡京 · 卷后题跋” in its existing frame."
+      },
+      {
+        "name": "label-11",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "four-hanging-scrolls": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “伍 · 展区规划” in its existing frame."
+      },
+      {
+        "name": "jv-ttl",
+        "type": "text",
+        "description": "Replace “以卷为序” in its existing frame."
+      },
+      {
+        "name": "jv-intro",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “四卷相续，自源而流。 由 、 、 至 ， 完成一次完整的青绿之旅。”."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “起源” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “巅峰” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “哲思” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “回响” in its existing frame."
+      },
+      {
+        "name": "no",
+        "type": "text",
+        "description": "Replace “第一卷” in its existing frame."
+      },
+      {
+        "name": "nm",
+        "type": "text",
+        "description": "Replace “溯源” in its existing frame."
+      },
+      {
+        "name": "ds",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “青绿之始 隋唐金碧至北宋院体”."
+      },
+      {
+        "name": "ct",
+        "type": "text",
+        "description": "Replace “展品十四件” in its existing frame."
+      },
+      {
+        "name": "no-2",
+        "type": "text",
+        "description": "Replace “第二卷” in its existing frame."
+      },
+      {
+        "name": "nm-2",
+        "type": "text",
+        "description": "Replace “千里” in its existing frame."
+      },
+      {
+        "name": "ds-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “一卷江山 全卷数字复原与宋人摹本”."
+      },
+      {
+        "name": "ct-2",
+        "type": "text",
+        "description": "Replace “展品十件” in its existing frame."
+      },
+      {
+        "name": "no-3",
+        "type": "text",
+        "description": "Replace “第三卷” in its existing frame."
+      },
+      {
+        "name": "nm-3",
+        "type": "text",
+        "description": "Replace “林泉” in its existing frame."
+      },
+      {
+        "name": "ds-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “可游可居 郭熙、王诜、赵伯驹诸家”."
+      },
+      {
+        "name": "ct-3",
+        "type": "text",
+        "description": "Replace “展品二十二件” in its existing frame."
+      },
+      {
+        "name": "no-4",
+        "type": "text",
+        "description": "Replace “第四卷” in its existing frame."
+      },
+      {
+        "name": "nm-4",
+        "type": "text",
+        "description": "Replace “余响” in its existing frame."
+      },
+      {
+        "name": "ds-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “青绿千年 元明清至当代的传承”."
+      },
+      {
+        "name": "ct-4",
+        "type": "text",
+        "description": "Replace “展品二十二件” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "six-part-panorama": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “陆 · 卷二精读” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “画中六段”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Reading the scroll” in its existing frame."
+      },
+      {
+        "name": "seg-note",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “依手卷观看之序，自右向左徐徐展开”."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “六” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “收卷”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “平沙远渚” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “群山渐低，归于平远，余韵悠长。” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “五” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “主峰”."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “楼阁隐现” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “全卷最高峰，气势最盛，殿宇隐于山坳。” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “四” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “渔浦”."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “泊舟待渡” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “江面骤开，舟楫往来，节奏由紧转舒。” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “三” in its existing frame."
+      },
+      {
+        "name": "subheading-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “飞瀑”."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “高山深壑” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “群峰陡起，瀑布层叠，山径盘旋其间。” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “二” in its existing frame."
+      },
+      {
+        "name": "subheading-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “长桥”."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “水村人家” in its existing frame."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “长桥横卧水面，桥心亭榭，为全卷名笔。” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “一” in its existing frame."
+      },
+      {
+        "name": "subheading-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “开卷”."
+      },
+      {
+        "name": "copy-12",
+        "type": "text",
+        "description": "Replace “远岫初起” in its existing frame."
+      },
+      {
+        "name": "copy-13",
+        "type": "text",
+        "description": "Replace “平远起势，渔舟数点，引观者入画。” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "mineral-pigments": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “柒 · 色与矿” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Replace “九百年不褪的颜色” in its existing frame."
+      },
+      {
+        "name": "co-p",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “《千里江山图》以天然矿物入色。石青、石绿须经研磨、水飞、分级，同一矿石可得头青、二青、三青——颗粒愈粗，色愈沉厚。画家以 ，”."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “赭石打底、石绿铺染、石青提醒” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “设色剖面示意”."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “Cross-section” in its existing frame."
+      },
+      {
+        "name": "diagram-label",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “石青”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “表层 · 提醒” in its existing frame."
+      },
+      {
+        "name": "diagram-label-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “石绿”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “中层 · 铺染” in its existing frame."
+      },
+      {
+        "name": "diagram-label-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “赭石”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “底层 · 打底” in its existing frame."
+      },
+      {
+        "name": "diagram-label-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “墨线”."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “勾勒轮廓” in its existing frame."
+      },
+      {
+        "name": "diagram-label-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “绢”."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “画底 · 绢本” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “石青”."
+      },
+      {
+        "name": "index",
+        "type": "text",
+        "description": "Replace “Azurite” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “蓝铜矿 · Cu₃(CO₃)₂(OH)₂” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “#1F5E6E” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “石绿”."
+      },
+      {
+        "name": "index-2",
+        "type": "text",
+        "description": "Replace “Malachite” in its existing frame."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “孔雀石 · Cu₂CO₃(OH)₂” in its existing frame."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “#4F8C78” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “赭石”."
+      },
+      {
+        "name": "index-3",
+        "type": "text",
+        "description": "Replace “Ochre” in its existing frame."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Replace “赤铁矿 · Fe₂O₃” in its existing frame."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “#9A5B3A” in its existing frame."
+      },
+      {
+        "name": "subheading-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “朱砂”."
+      },
+      {
+        "name": "index-4",
+        "type": "text",
+        "description": "Replace “Cinnabar” in its existing frame."
+      },
+      {
+        "name": "copy-12",
+        "type": "text",
+        "description": "Replace “辰砂 · HgS” in its existing frame."
+      },
+      {
+        "name": "copy-13",
+        "type": "text",
+        "description": "Replace “#B8342A” in its existing frame."
+      },
+      {
+        "name": "subheading-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “泥金”."
+      },
+      {
+        "name": "index-5",
+        "type": "text",
+        "description": "Replace “Gold” in its existing frame."
+      },
+      {
+        "name": "copy-14",
+        "type": "text",
+        "description": "Replace “金箔研泥 · Au” in its existing frame."
+      },
+      {
+        "name": "copy-15",
+        "type": "text",
+        "description": "Replace “#B8935A” in its existing frame."
+      },
+      {
+        "name": "subheading-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “松烟”."
+      },
+      {
+        "name": "index-6",
+        "type": "text",
+        "description": "Replace “Ink” in its existing frame."
+      },
+      {
+        "name": "copy-16",
+        "type": "text",
+        "description": "Replace “松烟墨 · C” in its existing frame."
+      },
+      {
+        "name": "copy-17",
+        "type": "text",
+        "description": "Replace “#1E1E1C” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "gallery-route": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “捌 · 观展动线” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Replace “一条路线，四段旅程” in its existing frame."
+      },
+      {
+        "name": "zs",
+        "type": "text",
+        "description": "Replace “数字长卷墙 · 60 m” in its existing frame."
+      },
+      {
+        "name": "zn",
+        "type": "text",
+        "description": "Replace “序厅” in its existing frame."
+      },
+      {
+        "name": "zs-2",
+        "type": "text",
+        "description": "Replace “开篇影像” in its existing frame."
+      },
+      {
+        "name": "zn-2",
+        "type": "text",
+        "description": "Replace “卷一 · 溯源” in its existing frame."
+      },
+      {
+        "name": "zs-3",
+        "type": "text",
+        "description": "Replace “隋唐金碧 → 北宋院体” in its existing frame."
+      },
+      {
+        "name": "zn-3",
+        "type": "text",
+        "description": "Replace “卷二 · 千里” in its existing frame."
+      },
+      {
+        "name": "zs-4",
+        "type": "text",
+        "description": "Replace “全卷复原 · 宋人摹本” in its existing frame."
+      },
+      {
+        "name": "zn-4",
+        "type": "text",
+        "description": "Replace “卷三 · 林泉” in its existing frame."
+      },
+      {
+        "name": "zs-5",
+        "type": "text",
+        "description": "Replace “宋人山水 22 件” in its existing frame."
+      },
+      {
+        "name": "zn-5",
+        "type": "text",
+        "description": "Replace “卷四 · 余响” in its existing frame."
+      },
+      {
+        "name": "zs-6",
+        "type": "text",
+        "description": "Replace “元明清至当代” in its existing frame."
+      },
+      {
+        "name": "zn-6",
+        "type": "text",
+        "description": "Replace “入画 · 沉浸厅” in its existing frame."
+      },
+      {
+        "name": "zs-7",
+        "type": "text",
+        "description": "Replace “环幕 16K 动态长卷” in its existing frame."
+      },
+      {
+        "name": "zn-7",
+        "type": "text",
+        "description": "Replace “文创” in its existing frame."
+      },
+      {
+        "name": "zs-8",
+        "type": "text",
+        "description": "Replace “青绿系列” in its existing frame."
+      },
+      {
+        "name": "diagram-label",
+        "type": "text",
+        "description": "Replace “1” in its existing frame."
+      },
+      {
+        "name": "diagram-label-2",
+        "type": "text",
+        "description": "Replace “2” in its existing frame."
+      },
+      {
+        "name": "diagram-label-3",
+        "type": "text",
+        "description": "Replace “3” in its existing frame."
+      },
+      {
+        "name": "diagram-label-4",
+        "type": "text",
+        "description": "Replace “4” in its existing frame."
+      },
+      {
+        "name": "diagram-label-5",
+        "type": "text",
+        "description": "Replace “5” in its existing frame."
+      },
+      {
+        "name": "diagram-label-6",
+        "type": "text",
+        "description": "Replace “6” in its existing frame."
+      },
+      {
+        "name": "diagram-label-7",
+        "type": "text",
+        "description": "Replace “7” in its existing frame."
+      },
+      {
+        "name": "diagram-label-8",
+        "type": "text",
+        "description": "Replace “8” in its existing frame."
+      },
+      {
+        "name": "diagram-label-9",
+        "type": "text",
+        "description": "Replace “入口” in its existing frame."
+      },
+      {
+        "name": "diagram-label-10",
+        "type": "text",
+        "description": "Replace “出口” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “参观节点 · 建议时长” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “序厅”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “开篇影像” in its existing frame."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “5′” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “卷一 · 溯源” in its existing frame."
+      },
+      {
+        "name": "caption-2",
+        "type": "text",
+        "description": "Replace “15′” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “卷二 · 数字长卷” in its existing frame."
+      },
+      {
+        "name": "caption-3",
+        "type": "text",
+        "description": "Replace “20′” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “卷二 · 宋人摹本” in its existing frame."
+      },
+      {
+        "name": "caption-4",
+        "type": "text",
+        "description": "Replace “10′” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “卷三 · 林泉” in its existing frame."
+      },
+      {
+        "name": "caption-5",
+        "type": "text",
+        "description": "Replace “20′” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “卷四 · 余响” in its existing frame."
+      },
+      {
+        "name": "caption-6",
+        "type": "text",
+        "description": "Replace “10′” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “入画 · 沉浸厅” in its existing frame."
+      },
+      {
+        "name": "caption-7",
+        "type": "text",
+        "description": "Replace “8′” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “文创 · 出口” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “90”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “分钟” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Replace “建议参观时长” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “3,200”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “㎡” in its existing frame."
+      },
+      {
+        "name": "label-11",
+        "type": "text",
+        "description": "Replace “展陈面积” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “300”."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “人” in its existing frame."
+      },
+      {
+        "name": "label-12",
+        "type": "text",
+        "description": "Replace “每半小时预约” in its existing frame."
+      },
+      {
+        "name": "label-13",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "digital-installations": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “玖 · 数字体验” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Replace “让古画「可游可居」” in its existing frame."
+      },
+      {
+        "name": "dq",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “山水有可行者，有可望者，有可游者，有可居者。”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “—— 郭熙《林泉高致》” in its existing frame."
+      },
+      {
+        "name": "tag",
+        "type": "text",
+        "description": "Replace “60 m · 16K” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “入画”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Immersive Scroll” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “六十米弧形环幕，以 16K 分辨率动态呈现全卷；观众行走其间，云气随步而动。” in its existing frame."
+      },
+      {
+        "name": "tag-2",
+        "type": "text",
+        "description": "Replace “研 · 漂 · 分 · 胶” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “研色”."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Pigment Studio” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “触控研磨台还原矿物颜料的研、漂、分、胶四道工序，生成属于自己的青绿色卡。” in its existing frame."
+      },
+      {
+        "name": "tag-3",
+        "type": "text",
+        "description": "Replace “LAYER 2 / 3 · 石绿” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “寻迹”."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “AR Layers” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “手机对准展品，即可叠加多光谱图层，逐层查看画家起稿、铺色与提醒的过程。” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "education-and-shop": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “拾 · 公教与文创” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Replace “从展厅，到日常” in its existing frame."
+      },
+      {
+        "name": "sec-h",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “公共教育”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Public Programs” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “「宋画十讲」名家讲座” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “高校与博物馆学者联合主讲” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “场” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “青绿临摹工作坊” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “真实矿物颜料 · 小班制” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “场” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “「夜游千里」夜场导览” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “每月第二、四个周五” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “场” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “「小小画院生」亲子研学” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “面向 6–12 岁儿童” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “场” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “无障碍触摸导览” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “浮雕复制品与语音描述” in its existing frame."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “每周” in its existing frame."
+      },
+      {
+        "name": "sec-h-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “文创系列”."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “Museum Editions” in its existing frame."
+      },
+      {
+        "name": "emphasis-6",
+        "type": "text",
+        "description": "Replace “青绿 · 真丝方巾” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “90 × 90 cm”."
+      },
+      {
+        "name": "caption-2",
+        "type": "text",
+        "description": "Replace “¥680” in its existing frame."
+      },
+      {
+        "name": "emphasis-7",
+        "type": "text",
+        "description": "Replace “石色 · 矿物笔记本” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “六色内页”."
+      },
+      {
+        "name": "caption-3",
+        "type": "text",
+        "description": "Replace “¥128” in its existing frame."
+      },
+      {
+        "name": "emphasis-8",
+        "type": "text",
+        "description": "Replace “千里 · 长卷书签” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “六段一套”."
+      },
+      {
+        "name": "caption-4",
+        "type": "text",
+        "description": "Replace “¥88” in its existing frame."
+      },
+      {
+        "name": "emphasis-9",
+        "type": "text",
+        "description": "Replace “远岫 · 青瓷茶器” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “一壶两杯”."
+      },
+      {
+        "name": "caption-5",
+        "type": "text",
+        "description": "Replace “¥460” in its existing frame."
+      },
+      {
+        "name": "emphasis-10",
+        "type": "text",
+        "description": "Replace “泥金 · 铜制香插” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “手工錾刻”."
+      },
+      {
+        "name": "caption-6",
+        "type": "text",
+        "description": "Replace “¥220” in its existing frame."
+      },
+      {
+        "name": "emphasis-11",
+        "type": "text",
+        "description": "Replace “希孟 · 帆布袋” in its existing frame."
+      },
+      {
+        "name": "label-11",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “印章系列”."
+      },
+      {
+        "name": "caption-7",
+        "type": "text",
+        "description": "Replace “¥98” in its existing frame."
+      },
+      {
+        "name": "shop-note",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “预计文创销售 ·　公教覆盖 人次”."
+      },
+      {
+        "name": "emphasis-12",
+        "type": "text",
+        "description": "Replace “1,200 万元” in its existing frame."
+      },
+      {
+        "name": "emphasis-13",
+        "type": "text",
+        "description": "Replace “3.6 万” in its existing frame."
+      },
+      {
+        "name": "label-12",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "production-calendar": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “拾壹 · 工作排期” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Replace “十个月，自筹备至闭幕” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “展期 · 九十四天” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “2026.10” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Replace “借展洽谈” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “与二十四家机构 签署借展协议”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “2026.12” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Replace “学术研究” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “多光谱成像 图录与研讨会筹备”."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “2027.02” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Replace “空间设计” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “展陈深化 数字内容制作”."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “2027.03” in its existing frame."
+      },
+      {
+        "name": "subheading-4",
+        "type": "text",
+        "description": "Replace “运输布展” in its existing frame."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “文物入馆、点交 恒温恒湿调试”."
+      },
+      {
+        "name": "copy-9",
+        "type": "text",
+        "description": "Replace “04.15” in its existing frame."
+      },
+      {
+        "name": "subheading-5",
+        "type": "text",
+        "description": "Replace “媒体预览” in its existing frame."
+      },
+      {
+        "name": "copy-10",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “学术研讨会 媒体与会员专场”."
+      },
+      {
+        "name": "copy-11",
+        "type": "text",
+        "description": "Replace “04.18” in its existing frame."
+      },
+      {
+        "name": "subheading-6",
+        "type": "text",
+        "description": "Replace “正式开幕” in its existing frame."
+      },
+      {
+        "name": "copy-12",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “谷雨前二日 首日限流一万人”."
+      },
+      {
+        "name": "copy-13",
+        "type": "text",
+        "description": "Replace “07.20” in its existing frame."
+      },
+      {
+        "name": "subheading-7",
+        "type": "text",
+        "description": "Replace “闭幕” in its existing frame."
+      },
+      {
+        "name": "copy-14",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “撤展归还 筹备巡展”."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “谷” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “雨” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “开” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “幕” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “千里江山 · 宋代青绿山水特展”."
+      }
+    ],
+    "ink-farewell": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “期待与您” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “画中相见” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “江” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “山” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “如” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “画” in its existing frame."
+      },
+      {
+        "name": "cl-thx",
+        "type": "text",
+        "description": "Replace “谢谢垂阅” in its existing frame."
+      },
+      {
+        "name": "cl-en",
+        "type": "text",
+        "description": "Replace “Thank you” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “策展” in its existing frame."
+      },
+      {
+        "name": "value",
+        "type": "text",
+        "description": "Replace “沈知白 · 临安美术馆研究部” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “联络” in its existing frame."
+      },
+      {
+        "name": "value-2",
+        "type": "text",
+        "description": "Replace “curator@linan-art.org” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “开幕” in its existing frame."
+      },
+      {
+        "name": "value-3",
+        "type": "text",
+        "description": "Replace “二〇二七年四月十八日 · 一号展厅” in its existing frame."
+      }
+    ]
+  },
+  "content_limits": {
+    "max_title_chars": 4,
+    "max_subtitle_chars": 10,
+    "max_body_chars_per_slide": 320,
+    "max_bullets": 6,
+    "max_cards": 4,
+    "recommended_slide_count_min": 8,
+    "recommended_slide_count_max": 16
+  },
+  "source_inspiration": {
+    "name": "千里江山 · Oriental · 岚叔 HTML PPT 模板",
+    "url": "https://ppt.lanshuagent.com/08-oriental.html",
+    "notes": "All 12 pages in source order. Local adaptation of the original HTML, vector artwork, notes and presentation logic. See SOURCE-NOTICES.md for attribution and reuse limits."
+  }
+}

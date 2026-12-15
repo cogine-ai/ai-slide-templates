@@ -1,0 +1,1654 @@
+{
+  "slug": "syne-design-pitch",
+  "name": "Design Pitch Deck",
+  "tagline": "A monochrome design proposal built around oversized Syne, editorial product photography, a project plan and a cost table.",
+  "mood": [
+    "confident",
+    "minimal",
+    "photographic"
+  ],
+  "tone": [
+    "bold",
+    "editorial",
+    "polished"
+  ],
+  "occasion": [
+    "design proposal",
+    "agency pitch",
+    "brand audit",
+    "portfolio case study"
+  ],
+  "formality": "medium-high",
+  "density": "medium-low",
+  "scheme": "mixed",
+  "palette": {
+    "description": "Off-white and black spreads with subtle rules, product photography and warm neutral swatches.",
+    "background": "#FBFBFB",
+    "ink": "#000000",
+    "accent": "#FFFFFF"
+  },
+  "typography": {
+    "display": "Syne",
+    "body": "Syne",
+    "style": "Syne 700 with tight tracking for the oversized display lines and Syne 400 for labels, page folios, captions and body copy."
+  },
+  "best_for": "Agency introductions, brand refreshes, art direction, product concepts, deliverables, costs, team portraits and client work.",
+  "avoid_for": "Text-heavy operating reviews, long headings, or portfolios without enough photography.",
+  "slide_count": 32,
+  "features": {
+    "format": "single-file-html",
+    "navigation": true,
+    "keyboard_navigation": true,
+    "touch_navigation": true,
+    "progress_bar": true,
+    "slide_counter": true,
+    "aspect_ratio": "16:9",
+    "embedded_fonts": true,
+    "native_svg": true,
+    "editable_text": true,
+    "offline": true,
+    "source_order_preserved": true,
+    "asset_source_register": true,
+    "embedded_images": true,
+    "editable_table": true
+  },
+  "layouts": [
+    "photographic-cover",
+    "wordmark-cover",
+    "agenda",
+    "introduction-divider",
+    "agency-statement",
+    "audit-divider",
+    "brand-diagnosis",
+    "design-quote",
+    "proposal-divider",
+    "proposal-story",
+    "moodboard",
+    "editorial-pair",
+    "image-study",
+    "product-pair",
+    "color-palette",
+    "logo-evolution",
+    "product-shots",
+    "full-bleed-study",
+    "image-comparison",
+    "delivery-schedule",
+    "estimate-table",
+    "case-study-divider",
+    "project-brief",
+    "challenge-and-result",
+    "case-gallery",
+    "detail-spread",
+    "studio-divider",
+    "leadership",
+    "brand-belief",
+    "creative-principles",
+    "clients",
+    "contact"
+  ],
+  "layout_slots": {
+    "photographic-cover": [
+      {
+        "name": "studio-line",
+        "type": "text",
+        "description": "Replace “Olaf” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "studio-line-2",
+        "type": "text",
+        "description": "Replace “& björn” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 63e92345-8ba7-4288-83d7-8e189b3aef3a in the source register."
+      },
+      {
+        "name": "title-line",
+        "type": "text",
+        "description": "Replace “Design” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "title-line-2",
+        "type": "text",
+        "description": "Replace “Pitch Deck” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “01” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "wordmark-cover": [
+      {
+        "name": "wordmark",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “01” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Design” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “Pitch Deck” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-3",
+        "type": "text",
+        "description": "Replace “Olaf” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-4",
+        "type": "text",
+        "description": "Replace “& björn” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "agenda": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “02” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “01” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-3",
+        "type": "text",
+        "description": "Replace “02” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-4",
+        "type": "text",
+        "description": "Replace “03” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-5",
+        "type": "text",
+        "description": "Replace “04” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-6",
+        "type": "text",
+        "description": "Replace “05” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Agenda” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Introduction” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Brand audit” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “OUR proposal” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Design proposal” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “Timeline” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “Budget” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “Case study” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “About us” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "introduction-divider": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “03” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “01” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “intro” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “duction” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "agency-statement": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Olaf & Björn is a design agency established in 2002 in Brooklyn, New York.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “We build human brands that people love.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset e73d7611-4a39-4dc6-a1b8-011d47c178cd in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “04” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Hello, we are Olaf” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “& Björn. nice to meet you.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "audit-divider": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “02” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Brand” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “audit” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “05” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "brand-diagnosis": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 882ffd48-45de-48bf-8044-31437be34404 in the source register."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “06” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Your branding is a tad dated, and as time passes, it's losing its relevance. Customers…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “How do you bring your style up to date while retaining what made people fall in love w…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Times have changed, and so have your customers.” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "design-quote": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “- Joel Spolsky -” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “07” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “\"Design adds value faster than it adds costs.\"” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "proposal-divider": [
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “08” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “03” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Our” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “Proposal” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "proposal-story": [
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “It's time to bring your brand firmly into the here and now. We propose to inject moder…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Don't worry, your loyal customers will still see elements of the company they know and…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “The proposal” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “09” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset b8557778-cbd8-42da-b769-752dbb69da93 in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "moodboard": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “10” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset a41657dc-f276-499c-be5f-81db0b852d8c in the source register."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 05dd08fe-796a-48df-b5f2-61a04ac50c83 in the source register."
+      },
+      {
+        "name": "photo-credit-2",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Moodboard” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit-3",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-3",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 6e634723-8247-4e41-86c5-da1ed3d9710b in the source register."
+      }
+    ],
+    "editorial-pair": [
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 0ef48a00-b7a3-48c6-b905-2eb31a15eb04 in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “11” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 65a35ef6-bb4c-40e7-b133-fedbb2943dde in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit-2",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "image-study": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “12” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 744db00f-a19e-4663-9d7e-8c52d899381e in the source register."
+      }
+    ],
+    "product-pair": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset dcd60a5b-0d84-48a2-83e5-c8bd44040cbf in the source register."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “Chair” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “EARbuds” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 5b8acb36-6362-400d-8054-8abbc3f5df2e in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “13” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "color-palette": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Color palette” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “#000000” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “#A3978B” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “#303030” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “#665747” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “14” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “#626262” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "logo-evolution": [
+      {
+        "name": "wordmark",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 4017789f-46a5-4a3d-a896-98d69bfd5ec5 in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “15” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "wordmark-2",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Logo update” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "product-shots": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “flying sneaker” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 20a9c396-1fa5-4503-89a4-160a25365b7b in the source register."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Product shots” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 9fad0853-f59b-4a05-b3d7-06cf9fb04bc7 in the source register."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “16” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "full-bleed-study": [
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “17” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset a97c2846-bb37-402d-9c16-e67e5135d7e7 in the source register."
+      }
+    ],
+    "image-comparison": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 3eaa74e6-38e2-4eac-bab3-a519cfe61416 in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit-2",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “18” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 73e8b952-8de3-4857-9393-0f9ee3d87bd8 in the source register."
+      }
+    ],
+    "delivery-schedule": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Development” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “October” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “November” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Web design” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Concept” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Timeline” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “August” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date-2",
+        "type": "text",
+        "description": "Replace “September” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “January” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “December” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Copy” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “Analysis” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “19” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "estimate-table": [
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “20” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "budget-cell",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “PHASE”."
+      },
+      {
+        "name": "budget-cell-2",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “EXPECTED HOURS”."
+      },
+      {
+        "name": "budget-cell-3",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “HOURLY RATE”."
+      },
+      {
+        "name": "budget-cell-4",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “ESTIMATED TOTAL”."
+      },
+      {
+        "name": "budget-cell-5",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “Design”."
+      },
+      {
+        "name": "budget-cell-6",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “240”."
+      },
+      {
+        "name": "budget-cell-7",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$60”."
+      },
+      {
+        "name": "budget-cell-8",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$14,400”."
+      },
+      {
+        "name": "budget-cell-9",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “Copywriting”."
+      },
+      {
+        "name": "budget-cell-10",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “160”."
+      },
+      {
+        "name": "budget-cell-11",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$60”."
+      },
+      {
+        "name": "budget-cell-12",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$9,600”."
+      },
+      {
+        "name": "budget-cell-13",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “Strategy”."
+      },
+      {
+        "name": "budget-cell-14",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “124”."
+      },
+      {
+        "name": "budget-cell-15",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$100”."
+      },
+      {
+        "name": "budget-cell-16",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$12,400”."
+      },
+      {
+        "name": "budget-cell-17",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “Project Management”."
+      },
+      {
+        "name": "budget-cell-18",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “160”."
+      },
+      {
+        "name": "budget-cell-19",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$85”."
+      },
+      {
+        "name": "budget-cell-20",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$13,600”."
+      },
+      {
+        "name": "budget-cell-21",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “Estimated Total”."
+      },
+      {
+        "name": "budget-cell-22",
+        "type": "text",
+        "description": "Estimate table cell. Preserve the empty spacer unless needed."
+      },
+      {
+        "name": "budget-cell-23",
+        "type": "text",
+        "description": "Estimate table cell. Preserve the empty spacer unless needed."
+      },
+      {
+        "name": "budget-cell-24",
+        "type": "text",
+        "description": "Estimate table cell. Current entry “$50,000”."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Budget” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "case-study-divider": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Case” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “study” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “04” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “21” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "project-brief": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Project name” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 232184f7-b115-4303-8859-7db741dfc213 in the source register."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “This is a recent project we undertook for a similar client.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “22” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Visual Identity” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Website” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “(2031)” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "challenge-and-result": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “23” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Challenge” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “We took the core elements of their brand and added a slight twist to make it feel fres…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Solution” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “A well-loved consumer brand was losing customers fast. The reason? They weren't appeal…” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset c0eaf6b6-2916-46ea-81b1-83928e7a8f0b in the source register."
+      }
+    ],
+    "case-gallery": [
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit-2",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 741e5e5e-7ab5-4b50-b0eb-acd5bd83161d in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 4b379bbe-1a81-491f-a4da-3766903d7195 in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “24” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "detail-spread": [
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset ee204b63-5eed-433c-8ddf-ea03ff798116 in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “25” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photo-credit",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 018e2ecf-a195-4703-b66f-46212f96c25f in the source register."
+      },
+      {
+        "name": "photo-credit-2",
+        "type": "text",
+        "description": "Replace “©Photo credits” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "studio-divider": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “About” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “us” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “05” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio-2",
+        "type": "text",
+        "description": "Replace “26” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "leadership": [
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset e72fd2b2-833f-405c-aecb-eeb8981906e8 in the source register."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “Executive Creative Director” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 7b193e2b-5d1d-4304-9622-8aee933fb162 in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “27” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “George Stone” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “Founder & CEO” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Björn” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Kutner” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-3",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 61c5de92-4d0e-4c60-ac13-c4a7fc416e4d in the source register."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “Account Director” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “Janet Cooper” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “Project Manager” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “We are Olaf & Björn, a design agency based in Brooklyn.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-4",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 6f8a936e-09d1-44c7-aa9e-fb35ce1821e9 in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “Janet” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “Williams” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-5",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset d842cdf2-8743-4674-b056-af827d9cce28 in the source register."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “Olaf Sterling” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “Design Lead” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "brand-belief": [
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “We build human brands that people love.” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “28” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "creative-principles": [
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “Spend 50% of your time writing your headline” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset f841a051-977d-43b0-a0f6-fe3966593176 in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “29” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-2",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 90acdce6-9614-4a92-9df8-7f150c65d427 in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “Create” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “Optimize” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “If it's good, make it better” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “Perform” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "photograph-3",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 6f34226c-5e66-4d02-9b5b-1fbde394dba9 in the source register."
+      },
+      {
+        "name": "photograph-4",
+        "type": "image",
+        "description": "Replace the embedded photograph while preserving the crop and scale. See asset 82acd945-db19-4783-a8af-13b7fd1e4605 in the source register."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “Think” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Our Principles” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “Make it simple, but significant” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “Success comes from standing out, not fitting in” in the existing frame. Keep any nested emphasis."
+      }
+    ],
+    "clients": [
+      {
+        "name": "wordmark",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "wordmark-2",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “our clients” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "wordmark-3",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “30” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "wordmark-4",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "wordmark-5",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      },
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "wordmark-6",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset 8d6df761-50ba-4fc5-8b6e-a824eb91601f in the source register."
+      }
+    ],
+    "contact": [
+      {
+        "name": "site",
+        "type": "text",
+        "description": "Replace “Www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “212 545 8914” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “hello@olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "site-2",
+        "type": "text",
+        "description": "Replace “www.olafandbjorn.com” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "wordmark",
+        "type": "image",
+        "description": "Replace the embedded wordmark while preserving the crop and scale. See asset d7745f89-626e-48ca-ae8d-c679ffe17556 in the source register."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “93 Madison Avenue” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “New York, NY 10011” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Replace “september | 2032” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "folio",
+        "type": "text",
+        "description": "Replace “31” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “CONTACT” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “Address” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “Thank” in the existing frame. Keep any nested emphasis."
+      },
+      {
+        "name": "heading-2",
+        "type": "text",
+        "description": "Replace “you” in the existing frame. Keep any nested emphasis."
+      }
+    ]
+  },
+  "content_limits": {
+    "max_title_chars": 17,
+    "max_subtitle_chars": 22,
+    "max_body_chars_per_slide": 330,
+    "max_bullets": 5,
+    "max_cards": 4,
+    "recommended_slide_count_min": 10,
+    "recommended_slide_count_max": 32
+  },
+  "source_inspiration": {
+    "name": "Design Pitch Deck · Pitch",
+    "url": "https://pitch.com/templates/Design-Pitch-Deck-0nSSgC0W3aUf5sukm42UkqPX",
+    "notes": "All 32 pages in source order. Editable reconstruction of the original frames and typography with a local player. See SOURCE-NOTICES.md for attribution and reuse limits."
+  }
+}
