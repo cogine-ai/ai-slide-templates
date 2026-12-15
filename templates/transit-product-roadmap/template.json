@@ -1,0 +1,1448 @@
+{
+  "slug": "transit-product-roadmap",
+  "name": "产品路线图 · Transit Map",
+  "tagline": "A seven-line network for releases, milestones, dependencies and delivery risk.",
+  "mood": [
+    "structured",
+    "optimistic",
+    "kinetic"
+  ],
+  "tone": [
+    "strategic",
+    "precise",
+    "bilingual"
+  ],
+  "occasion": [
+    "product roadmap",
+    "multi-team planning",
+    "quarterly review"
+  ],
+  "formality": "medium-high",
+  "density": "medium-high",
+  "scheme": "light",
+  "palette": {
+    "description": "Warm white signage with seven distinct route colors and black interchange rings.",
+    "background": "#F5F5F1",
+    "ink": "#16181D",
+    "accent": "#E63B2E",
+    "secondary": "#2255D4",
+    "highlight": "#0E9C5B"
+  },
+  "typography": {
+    "display": "Manrope",
+    "body": "Noto Sans SC",
+    "style": "Manrope sets Latin route signs and numerals. Noto Sans SC sets Chinese headlines, stations and tooltips. Retain the bilingual scales."
+  },
+  "best_for": "Parallel workstreams with dated milestones, transfers, status summaries and a shared dependency map.",
+  "avoid_for": "Linear prose, a single short announcement, or teams without stable dates or dependencies.",
+  "slide_count": 11,
+  "features": {
+    "format": "single-file-html",
+    "navigation": true,
+    "keyboard_navigation": true,
+    "touch_navigation": true,
+    "progress_bar": true,
+    "slide_counter": true,
+    "aspect_ratio": "16:9",
+    "embedded_fonts": true,
+    "native_svg": true,
+    "editable_text": true,
+    "offline": true,
+    "source_order_preserved": true,
+    "asset_source_register": true,
+    "hover_stations": true,
+    "animated_routes": true,
+    "speaker_notes": true
+  },
+  "layouts": [
+    "network-cover",
+    "system-map",
+    "platform-phases",
+    "hardware-milestones",
+    "global-regions",
+    "transfer-dependencies",
+    "release-timetable",
+    "ridership-metrics",
+    "construction-risks",
+    "planned-extensions",
+    "terminus"
+  ],
+  "layout_slots": {
+    "network-cover": [
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “澄光科技” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “CHENGGUANG TECH” in its existing frame."
+      },
+      {
+        "name": "kicker",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “· 2026 年 12 月 内部资料 · 第 4 版”."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “战略规划部” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “五线换乘 · Lines 1–5 Interchange” in its existing frame."
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Replace “产品路线图” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “2027” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “2028” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “2029” in its existing frame."
+      },
+      {
+        "name": "subtitle",
+        "type": "text",
+        "description": "Replace “Product Roadmap · Network Map Edition” in its existing frame."
+      },
+      {
+        "name": "chip",
+        "type": "text",
+        "description": "Replace “← 2026 已通车” in its existing frame."
+      },
+      {
+        "name": "chip-2",
+        "type": "text",
+        "description": "Replace “开往 2029 方向 →” in its existing frame."
+      },
+      {
+        "name": "route-cover-map",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #cover-map aligned with them."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “下一站 NEXT STOP” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “2027” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “R27.1 · 03.18 发车” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “本次列车” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “澄光 27–29 专线” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “运营线路” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “5 条 + 2 规划” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “途经车站” in its existing frame."
+      },
+      {
+        "name": "emphasis-6",
+        "type": "text",
+        "description": "Replace “28 座” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “换乘站” in its existing frame."
+      },
+      {
+        "name": "emphasis-7",
+        "type": "text",
+        "description": "Replace “5 座” in its existing frame."
+      },
+      {
+        "name": "foot",
+        "type": "text",
+        "description": "Replace “本线路图所有车站、线路与数据均为虚构示例 · For illustration only” in its existing frame."
+      }
+    ],
+    "system-map": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “线网总图” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Network Map · 2026 Q4 → 2029 Q4” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “5” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “运营线路” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “28” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “车站 · 里程碑” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “5” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “换乘站 · 协同” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “2” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “规划线路” in its existing frame."
+      },
+      {
+        "name": "route-net",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #net aligned with them."
+      },
+      {
+        "name": "you",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “您在这里”."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “You are here · 2026 Q4” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “图例 LEGEND” in its existing frame."
+      },
+      {
+        "name": "item",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “平台线”."
+      },
+      {
+        "name": "item-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “车站 · 里程碑”."
+      },
+      {
+        "name": "item-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “硬件线”."
+      },
+      {
+        "name": "item-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “换乘站 · 协同”."
+      },
+      {
+        "name": "item-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “国际线”."
+      },
+      {
+        "name": "item-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “规划线路”."
+      },
+      {
+        "name": "item-7",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “智能线”."
+      },
+      {
+        "name": "item-8",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “已通车车站”."
+      },
+      {
+        "name": "item-9",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “生态线”."
+      }
+    ],
+    "platform-phases": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “1 号线 · 平台线” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Line 1 · Platform — 全网骨干，承载账号、数据与开放能力” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “2026”."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “已通车区段” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “2027” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “2028” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “2029” in its existing frame."
+      },
+      {
+        "name": "route-m1",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #m1 aligned with them."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “本站 THIS STOP” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Replace “统一账号” in its existing frame."
+      },
+      {
+        "name": "en-2",
+        "type": "text",
+        "description": "Replace “Unified ID · 2026 Q4” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “82%” in its existing frame."
+      },
+      {
+        "name": "d",
+        "type": "text",
+        "description": "Replace “12 月 17 日全量切换，7 个产品共用一套账号” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “下一站 NEXT · 2027 Q2” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Replace “开放接口” in its existing frame."
+      },
+      {
+        "name": "en-3",
+        "type": "text",
+        "description": "Replace “Open API · 换乘 5 号线” in its existing frame."
+      },
+      {
+        "name": "d-2",
+        "type": "text",
+        "description": "Replace “首批开放 120 个接口与统一鉴权，生态线从这里接入” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “终点站 TERMINUS · 2029 Q4” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Replace “平台 5.0” in its existing frame."
+      },
+      {
+        "name": "en-4",
+        "type": "text",
+        "description": "Replace “Platform 5.0” in its existing frame."
+      },
+      {
+        "name": "d-3",
+        "type": "text",
+        "description": "Replace “全新架构，支撑 3,000 万月活与私有化部署” in its existing frame."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “线路概况 LINE FACTS” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “8” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “座车站” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “4” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “座换乘站” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “15” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “个季度全程” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “6” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “支负责团队” in its existing frame."
+      }
+    ],
+    "hardware-milestones": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “2 号线 · 硬件线” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Line 2 · Hardware — 从会议屏到 AR 眼镜” in its existing frame."
+      },
+      {
+        "name": "route-m2",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #m2 aligned with them."
+      },
+      {
+        "name": "chip",
+        "type": "text",
+        "description": "Replace “本站 THIS STOP · 2026 Q4” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Replace “墨水屏笔记本 E1” in its existing frame."
+      },
+      {
+        "name": "en-2",
+        "type": "text",
+        "description": "Replace “E-ink Notepad E1 · 硬件产品部” in its existing frame."
+      },
+      {
+        "name": "d",
+        "type": "text",
+        "description": "Replace “10.3 英寸墨水屏，手写笔记实时同步到澄光云。目前处于量产爬坡阶段，春节前完成首批交付。” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “70”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “%” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “量产爬坡进度” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “12.4”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “万台” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “首批订单” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “21”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “天” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “典型续航” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “下一站 · 2027 Q4 · 换乘 1 号线” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “多端同步 Device Sync” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “施工区间 · 2028 Q3 → 2029 Q1” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “端侧智能 → 澄光眼镜 G1” in its existing frame."
+      }
+    ],
+    "global-regions": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “3 号线 · 国际线” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Line 3 · Global — 从新加坡出发，一路向西” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “6” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “座海外城市” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “14” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “个时区跨度” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “5” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “种新增语言” in its existing frame."
+      },
+      {
+        "name": "route-m3",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #m3 aligned with them."
+      },
+      {
+        "name": "rg-k",
+        "type": "text",
+        "description": "Replace “2029 目标月活 · 按区域” in its existing frame."
+      },
+      {
+        "name": "big",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “260”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “东南亚” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “Southeast Asia · 3 城 新加坡 · 吉隆坡 · 雅加达”."
+      },
+      {
+        "name": "big-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “60”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “中东” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “Middle East · 1 城 迪拜 · 阿拉伯语与右到左排版”."
+      },
+      {
+        "name": "big-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “120”."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “欧洲 · 拉美” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “Europe & LatAm · 2 城 法兰克福 · 墨西哥城”."
+      }
+    ],
+    "transfer-dependencies": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “换乘站 · 协同节点” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Interchanges — 上游先到站，才能换乘开往下游” in its existing frame."
+      },
+      {
+        "name": "interchanges",
+        "type": "data",
+        "description": "Edit the interchange definitions and station data in the rendering script. Keep the generated markup intact."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “关键路径 CRITICAL PATH” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “① 统一数据层 28Q2” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “④ 端侧智能 28Q3” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “② 澄光眼镜 G1 29Q1” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “· 任一站晚点，下游顺延 1–2 个季度” in its existing frame."
+      }
+    ],
+    "release-timetable": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “时刻表 · 发布节奏” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Timetable — 每季度末月第三个周四发车” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “首班车” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “2027.03.18” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “末班车” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “2029.12.20” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “行车间隔” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Show the range of weeks between consecutive dates in R, currently “12–14 周”. Update the speaker notes if the schedule changes."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “小版本” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “每 4 周” in its existing frame."
+      },
+      {
+        "name": "timetable",
+        "type": "data",
+        "description": "Edit the release rows in R. Match the first and last departures, interval summary and speaker notes to the revised dates."
+      }
+    ],
+    "ridership-metrics": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “客流 · 用户增长” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Ridership — 进站 = 新增，在车 = 活跃，换乘 = 多产品使用” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “日均客流 DAU” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “386”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “同比 · 日活 / 月活 36%”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “月活 MAU · 2026 Q4” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Edit “1,080” before <small> in units of ten thousand. This sets V[3], the current MAU bar and the base of the target multiple. Update the DAU share, year-on-year label and speaker notes to match."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “同比 · 本站”."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “换乘率 MULTI-LINE” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “34”."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “%” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “使用 2 条及以上产品线 ·”."
+      },
+      {
+        "name": "index",
+        "type": "text",
+        "description": "Replace “+9 pp” in its existing frame."
+      },
+      {
+        "name": "copy-7",
+        "type": "text",
+        "description": "Replace “2029 Q4 目标 MAU” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Edit “2,880” before <small> in units of ten thousand. This sets V[15], the last bar, its tooltip and the target multiple in index-2. Update the target in the speaker notes as well."
+      },
+      {
+        "name": "copy-8",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “约为当前的”."
+      },
+      {
+        "name": "index-2",
+        "type": "text",
+        "description": "Calculated as V[15] divided by V[3], rounded to one decimal. Edit emphasis-4 and emphasis-2 to change the multiple."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “月活客流 MAU” and keep the unit. Edit the quarterly series in V. The current and target values come from emphasis-2 and emphasis-4. Keep the speaker notes in sync."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “万人 · 按季度” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “实际”."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “本站 26Q4”."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “预测”."
+      },
+      {
+        "name": "label-11",
+        "type": "text",
+        "description": "Replace “分时客流” and keep the unit. Edit the 24 hourly values in H. The two annotated values come from H[10] and H[15]."
+      },
+      {
+        "name": "label-12",
+        "type": "text",
+        "description": "Replace “工作日 · 万人” in its existing frame."
+      }
+    ],
+    "construction-risks": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “施工公告 · 风险与预案” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Service Notice — 可以晚点，不能停运” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “平台线” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “● 正常运营” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “硬件线” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “▲ 计划施工 · 28Q3 起” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “国际线” in its existing frame."
+      },
+      {
+        "name": "w",
+        "type": "text",
+        "description": "Replace “▲ 局部延误 · 待审批” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “智能线” in its existing frame."
+      },
+      {
+        "name": "w-2",
+        "type": "text",
+        "description": "Replace “● 关注 · 依赖数据层” in its existing frame."
+      },
+      {
+        "name": "emphasis-5",
+        "type": "text",
+        "description": "Replace “生态线” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “● 正常运营” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “施工公告 NOTICE” in its existing frame."
+      },
+      {
+        "name": "emphasis-6",
+        "type": "text",
+        "description": "Replace “No. 27-07” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Replace “2 号线 · 端侧智能 → 澄光眼镜 G1 区段” in its existing frame. When changing a line or station, also update the adjacent diagram’s data-seg=\"l2|端侧智能|澄光眼镜 G1\"."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “影响时间” in its existing frame."
+      },
+      {
+        "name": "value",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “· 预计延误 1 个季度”."
+      },
+      {
+        "name": "emphasis-7",
+        "type": "text",
+        "description": "Replace “2028 Q3 – 2029 Q1” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “原因” in its existing frame."
+      },
+      {
+        "name": "value-2",
+        "type": "text",
+        "description": "Replace “新一代端侧芯片供应商产能紧张，样片可能延后 8 周” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “接驳方案” in its existing frame."
+      },
+      {
+        "name": "value-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “G1 首发改用上一代芯片 + 云端推理，端侧版本 2029 Q2 补发”."
+      },
+      {
+        "name": "emphasis-8",
+        "type": "text",
+        "description": "Replace “双供应商并行验证；” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “负责” in its existing frame."
+      },
+      {
+        "name": "value-4",
+        "type": "text",
+        "description": "Replace “硬件产品部 · 供应链部” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Replace “复核” in its existing frame."
+      },
+      {
+        "name": "value-5",
+        "type": "text",
+        "description": "Replace “2028 Q2 评审芯片方案” in its existing frame."
+      },
+      {
+        "name": "sorry",
+        "type": "text",
+        "description": "Replace “给您的规划带来不便，敬请谅解 · We apologise for any inconvenience” in its existing frame."
+      },
+      {
+        "name": "label-11",
+        "type": "text",
+        "description": "Replace “施工公告 NOTICE” in its existing frame."
+      },
+      {
+        "name": "emphasis-9",
+        "type": "text",
+        "description": "Replace “No. 27-11” in its existing frame."
+      },
+      {
+        "name": "subheading-2",
+        "type": "text",
+        "description": "Replace “3 号线 · 多区域部署 → 法兰克福区段” in its existing frame. When changing a line or station, also update the adjacent diagram’s data-seg=\"l3|多区域部署|法兰克福\"."
+      },
+      {
+        "name": "label-12",
+        "type": "text",
+        "description": "Replace “影响时间” in its existing frame."
+      },
+      {
+        "name": "value-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “· 预计延误 0–1 个季度”."
+      },
+      {
+        "name": "emphasis-10",
+        "type": "text",
+        "description": "Replace “2028 Q4 – 2029 Q1” in its existing frame."
+      },
+      {
+        "name": "label-13",
+        "type": "text",
+        "description": "Replace “原因” in its existing frame."
+      },
+      {
+        "name": "value-7",
+        "type": "text",
+        "description": "Replace “欧洲数据合规认证周期 6–9 个月，审批节点不可控” in its existing frame."
+      },
+      {
+        "name": "label-14",
+        "type": "text",
+        "description": "Replace “接驳方案” in its existing frame."
+      },
+      {
+        "name": "value-8",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “先以本地伙伴托管模式试运营，认证通过后切换自营”."
+      },
+      {
+        "name": "emphasis-11",
+        "type": "text",
+        "description": "Replace “2028 Q2 提前启动认证；” in its existing frame."
+      },
+      {
+        "name": "label-15",
+        "type": "text",
+        "description": "Replace “负责” in its existing frame."
+      },
+      {
+        "name": "value-9",
+        "type": "text",
+        "description": "Replace “国际业务部 · 法务部” in its existing frame."
+      },
+      {
+        "name": "label-16",
+        "type": "text",
+        "description": "Replace “复核” in its existing frame."
+      },
+      {
+        "name": "value-10",
+        "type": "text",
+        "description": "Replace “认证进度每两周同步” in its existing frame."
+      },
+      {
+        "name": "sorry-2",
+        "type": "text",
+        "description": "Replace “给您的规划带来不便，敬请谅解 · We apologise for any inconvenience” in its existing frame."
+      },
+      {
+        "name": "label-17",
+        "type": "text",
+        "description": "Replace “施工公告 NOTICE” in its existing frame."
+      },
+      {
+        "name": "emphasis-12",
+        "type": "text",
+        "description": "Replace “No. 27-14” in its existing frame."
+      },
+      {
+        "name": "subheading-3",
+        "type": "text",
+        "description": "Replace “1 号线 ⇄ 4 号线 · 统一数据层换乘通道” in its existing frame. When changing a line or station, also update the adjacent diagram’s data-seg=\"l1|数据迁移|统一数据层|l4\"."
+      },
+      {
+        "name": "label-18",
+        "type": "text",
+        "description": "Replace “影响时间” in its existing frame."
+      },
+      {
+        "name": "value-11",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “· 风险可控，持续关注”."
+      },
+      {
+        "name": "emphasis-13",
+        "type": "text",
+        "description": "Replace “2028 Q1 – Q2” in its existing frame."
+      },
+      {
+        "name": "label-19",
+        "type": "text",
+        "description": "Replace “原因” in its existing frame."
+      },
+      {
+        "name": "value-12",
+        "type": "text",
+        "description": "Replace “7 个产品的数据模型需迁移，历史数据量约 4.6 PB” in its existing frame."
+      },
+      {
+        "name": "label-20",
+        "type": "text",
+        "description": "Replace “接驳方案” in its existing frame."
+      },
+      {
+        "name": "value-13",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “智能线先接入只读副本，旧接口保留 2 个季度”."
+      },
+      {
+        "name": "emphasis-14",
+        "type": "text",
+        "description": "Replace “分批迁移；” in its existing frame."
+      },
+      {
+        "name": "label-21",
+        "type": "text",
+        "description": "Replace “负责” in its existing frame."
+      },
+      {
+        "name": "value-14",
+        "type": "text",
+        "description": "Replace “数据平台部 · 智能实验室” in its existing frame."
+      },
+      {
+        "name": "label-22",
+        "type": "text",
+        "description": "Replace “复核” in its existing frame."
+      },
+      {
+        "name": "value-15",
+        "type": "text",
+        "description": "Replace “迁移批次逐周公示” in its existing frame."
+      },
+      {
+        "name": "sorry-3",
+        "type": "text",
+        "description": "Replace “给您的规划带来不便，敬请谅解 · We apologise for any inconvenience” in its existing frame."
+      }
+    ],
+    "planned-extensions": [
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "heading",
+        "type": "text",
+        "description": "Replace “远期规划 · 2030 愿景” in its existing frame."
+      },
+      {
+        "name": "en",
+        "type": "text",
+        "description": "Replace “Future Lines — 虚线为规划线路，以实际批复为准” in its existing frame."
+      },
+      {
+        "name": "chip",
+        "type": "text",
+        "description": "Replace “2030 愿景站 VISION” in its existing frame."
+      },
+      {
+        "name": "subheading",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “一张网，连接每一块屏、 每一种语言、每一个团队。”."
+      },
+      {
+        "name": "d",
+        "type": "text",
+        "description": "Replace “五条运营线延伸至 2030 愿景站，并预留 6 号线「空间计算」与 7 号线「行业云」两条新线。” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “4,000”."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “万” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “月活目标 MAU” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “20”."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “%” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “海外用户占比” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “300”."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “万台” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “在线终端” in its existing frame."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “1”."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “万+” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “生态应用” in its existing frame."
+      },
+      {
+        "name": "route-far",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #far aligned with them."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “运营线路 · 2029 前”."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “规划线路 · 2030”."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “预留车站”."
+      }
+    ],
+    "terminus": [
+      {
+        "name": "chip",
+        "type": "text",
+        "description": "Replace “终点站 TERMINUS” in its existing frame."
+      },
+      {
+        "name": "e-thx",
+        "type": "text",
+        "description": "Replace “感谢乘坐” in its existing frame."
+      },
+      {
+        "name": "e-en",
+        "type": "text",
+        "description": "Replace “Thank you for riding the 2027–2029 Line.” in its existing frame."
+      },
+      {
+        "name": "e-qa",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “请带好您的问题， 现在开始。 各线路站长将于下周发布详细时刻 · 战略规划部”."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “问答环节” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “NEXT STOP” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “下一站，” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “2027” in its existing frame."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “首班车 03.18 · 请做好准备” in its existing frame."
+      },
+      {
+        "name": "route-end-map",
+        "type": "diagram",
+        "description": "Edit the lines and the station records in L and S and keep the coordinates for #end-map aligned with them."
+      },
+      {
+        "name": "foot",
+        "type": "text",
+        "description": "Replace “澄光科技 · 产品路线图 2027—2029” in its existing frame."
+      },
+      {
+        "name": "foot2",
+        "type": "text",
+        "description": "Replace “本线路图所有车站、线路与数据均为虚构示例” in its existing frame."
+      }
+    ]
+  },
+  "content_limits": {
+    "max_title_chars": 6,
+    "max_subtitle_chars": 46,
+    "max_body_chars_per_slide": 360,
+    "max_bullets": 5,
+    "max_cards": 4,
+    "recommended_slide_count_min": 7,
+    "recommended_slide_count_max": 16
+  },
+  "source_inspiration": {
+    "name": "产品路线图 · Transit Map · 岚叔 HTML PPT 模板",
+    "url": "https://ppt.lanshuagent.com/29-metro.html",
+    "notes": "All 11 pages in source order. Local adaptation of the original HTML, vector artwork, notes and presentation logic. See SOURCE-NOTICES.md for attribution and reuse limits."
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "template": "live-investment-model",
+  "source": "https://ppt.lanshuagent.com/14-live-model.html",
+  "source_name": "门店扩张投资评审 · Live Model · 岚叔 HTML PPT 模板",
+  "capture": "2026-12-14",
+  "source_artifact": "14-live-model.html",
+  "source_sha256": "a86214002ef1541abc2282ea8ee046baea04a67532e1d2aabb59a621e7c72b47",
+  "pages": 11,
+  "fonts": [
+    {
+      "family": "DM Mono",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "b8c6646f98b417501fff6e9eb98f0838db9f8b3e96003858f6ed1393f10d13c7",
+      "glyph_mappings": 116,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "DM Mono",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "b38bbc6431962054ee66a9a513b5f00464d0df79d857c16013633ecc86c82f4d",
+      "glyph_mappings": 116,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Instrument Sans",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "d22af866e67c26a02e02a8ee15564fc399717233ab3dee1d8fa6d46b118eee55",
+      "glyph_mappings": 117,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Instrument Sans",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "d22af866e67c26a02e02a8ee15564fc399717233ab3dee1d8fa6d46b118eee55",
+      "glyph_mappings": 117,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Instrument Sans",
+      "weight": "600",
+      "style": "normal",
+      "sha256": "d22af866e67c26a02e02a8ee15564fc399717233ab3dee1d8fa6d46b118eee55",
+      "glyph_mappings": 117,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Instrument Sans",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "d22af866e67c26a02e02a8ee15564fc399717233ab3dee1d8fa6d46b118eee55",
+      "glyph_mappings": 117,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "dc225f19ba6d43f5ff6978f4305b8ff6fe5c4ba2eaecad4e9fcbb61aa192a700",
+      "glyph_mappings": 553,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "dc225f19ba6d43f5ff6978f4305b8ff6fe5c4ba2eaecad4e9fcbb61aa192a700",
+      "glyph_mappings": 553,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "dc225f19ba6d43f5ff6978f4305b8ff6fe5c4ba2eaecad4e9fcbb61aa192a700",
+      "glyph_mappings": 553,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "900",
+      "style": "normal",
+      "sha256": "dc225f19ba6d43f5ff6978f4305b8ff6fe5c4ba2eaecad4e9fcbb61aa192a700",
+      "glyph_mappings": 553,
+      "source": "https://ppt.lanshuagent.com/14-live-model.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC Extended",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "45e44c12f126721be34e407047125490ae6179c5ca9b14349759eb521b070193",
+      "glyph_mappings": 8811,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "source_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "conversion": "WOFF2 subset of common Simplified and Traditional Chinese characters supported by the upstream family."
+    }
+  ],
+  "font_notices": [
+    {
+      "family": "Instrument Sans",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt",
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966"
+    },
+    {
+      "family": "Noto Sans SC",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "family": "DM Mono",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmmono/OFL.txt",
+      "sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066"
+    }
+  ],
+  "images": [],
+  "scope": "Source and transformation records. No redistribution grant is asserted.",
+  "upstream_notice": "https://github.com/cclank/lanshu-html-ppt-templates/blob/main/NOTICE.md"
+}

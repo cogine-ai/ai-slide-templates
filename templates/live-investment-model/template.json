@@ -1,0 +1,939 @@
+{
+  "slug": "live-investment-model",
+  "name": "门店扩张投资评审 · Live Model",
+  "tagline": "A live store investment review driven by a single shared set of scenario assumptions.",
+  "mood": [
+    "analytical",
+    "deliberate",
+    "restrained"
+  ],
+  "tone": [
+    "financial",
+    "rigorous",
+    "decision-oriented"
+  ],
+  "occasion": [
+    "investment committee",
+    "operating plan",
+    "capital allocation",
+    "scenario review"
+  ],
+  "formality": "high",
+  "density": "high",
+  "scheme": "light",
+  "palette": {
+    "description": "Pale instrument panels with charcoal type, orange controls and red downside warnings.",
+    "background": "#EDEDE9",
+    "ink": "#141414",
+    "accent": "#FF5A00",
+    "secondary": "#F8F8F5",
+    "highlight": "#B42318"
+  },
+  "typography": {
+    "display": "Instrument Sans",
+    "body": "Noto Sans SC",
+    "style": "Instrument Sans and Noto Sans SC carry headings and explanations. DM Mono aligns the changing figures and model annotations."
+  },
+  "best_for": "Live scenario comparison, unit economics, break-even volume, payback sensitivity, expansion planning and funding decisions.",
+  "avoid_for": "Unrelated models without a formula review, static-only distribution of interactive results or broad brand stories.",
+  "slide_count": 11,
+  "features": {
+    "format": "single-file-html",
+    "navigation": true,
+    "keyboard_navigation": true,
+    "touch_navigation": true,
+    "progress_bar": true,
+    "slide_counter": true,
+    "aspect_ratio": "16:9",
+    "embedded_fonts": true,
+    "native_svg": true,
+    "editable_text": true,
+    "offline": true,
+    "source_order_preserved": true,
+    "asset_source_register": true,
+    "linked_financial_model": true,
+    "scenario_controls": true,
+    "speaker_notes": true
+  },
+  "layouts": [
+    "investment-cover",
+    "decision-gates",
+    "unit-economics",
+    "break-even-volume",
+    "payback-curve",
+    "sensitivity-matrix",
+    "store-rollout",
+    "funding-and-returns",
+    "what-if-scenarios",
+    "committee-resolution",
+    "assumption-appendix"
+  ],
+  "layout_slots": {
+    "investment-cover": [
+      {
+        "name": "kicker",
+        "type": "text",
+        "description": "Replace “Investment Committee · 投资委员会评审材料” in its existing frame."
+      },
+      {
+        "name": "brand",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “野原咖啡”."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “YEHARA COFFEE” in its existing frame."
+      },
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “2027 门店扩张 投资评审”."
+      },
+      {
+        "name": "subtitle",
+        "type": "text",
+        "description": "Replace “一份会动的财务模型。” in its existing frame."
+      },
+      {
+        "name": "cv-p",
+        "type": "text",
+        "description": "Replace “本演示里的每一个数字，都由同一个实时财务模型算出——任何假设，都可以在会上当场调整、当场看到结果。” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “汇报” in its existing frame."
+      },
+      {
+        "name": "value",
+        "type": "text",
+        "description": "Replace “战略投资部” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “日期” in its existing frame."
+      },
+      {
+        "name": "value-2",
+        "type": "text",
+        "description": "Replace “2026.11.20” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “模型” in its existing frame."
+      },
+      {
+        "name": "value-3",
+        "type": "text",
+        "description": "Replace “v3.2 · 60 个月” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “密级” in its existing frame."
+      },
+      {
+        "name": "value-4",
+        "type": "text",
+        "description": "Replace “内部 · 投委会” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “单店回本仪表 · Payback” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “个月 · 单店回本” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “单店月利润” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “项目 IRR” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Replace “峰值资金需求” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “亿” in its existing frame."
+      },
+      {
+        "name": "cv-hint",
+        "type": "text",
+        "description": "Replace “→ 试试右上角的「悲观 / 基准 / 乐观」，整份材料会一起改变” in its existing frame."
+      }
+    ],
+    "decision-gates": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “01 — 投资问题 · The Ask” in its existing frame."
+      },
+      {
+        "name": "model-heading-t2",
+        "type": "text",
+        "description": "Edit the heading function TT.t2 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “01” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “单店能赚钱吗？” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “单店模型 · 盈亏平衡” in its existing frame."
+      },
+      {
+        "name": "caption",
+        "type": "text",
+        "description": "Replace “P.03 – 04” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “02” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “多久回本，安全边际有多大？” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “回本测算 · 敏感性分析” in its existing frame."
+      },
+      {
+        "name": "caption-2",
+        "type": "text",
+        "description": "Replace “P.05 – 06” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “03” in its existing frame."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “扩张要投多少钱，回报多少？” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “扩张节奏 · 资金需求与回报” in its existing frame."
+      },
+      {
+        "name": "caption-3",
+        "type": "text",
+        "description": "Replace “P.07 – 08” in its existing frame."
+      },
+      {
+        "name": "fnote",
+        "type": "text",
+        "description": "Replace “所有结论来自同一个模型。切换情景，或在任何一页拖动假设，整份材料都会随之重算。” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “投委会门槛 · 实时校验” in its existing frame."
+      }
+    ],
+    "unit-economics": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “02 — 单店模型 · Unit Economics” in its existing frame."
+      },
+      {
+        "name": "model-heading-t3",
+        "type": "text",
+        "description": "Edit the heading function TT.t3 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “假设 · Assumptions” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “▼ 情景基准” in its existing frame."
+      },
+      {
+        "name": "assumption-cups",
+        "type": "parameter",
+        "description": "Update cups in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "assumption-price",
+        "type": "parameter",
+        "description": "Update price in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "assumption-cogs",
+        "type": "parameter",
+        "description": "Update cogs in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "assumption-rent",
+        "type": "parameter",
+        "description": "Update rent in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "assumption-staff",
+        "type": "parameter",
+        "description": "Update staff in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “标准店月度损益 · 稳态（爬坡期后）” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “单位：元 / 月” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “月营收” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “经营利润率” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “盈亏平衡杯量” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “杯/天” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “杯量安全边际” in its existing frame."
+      }
+    ],
+    "break-even-volume": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “02 — 盈亏平衡 · Break-even” in its existing frame."
+      },
+      {
+        "name": "model-heading-t4",
+        "type": "text",
+        "description": "Edit the heading function TT.t4 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “一杯 的去向”."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “元 / 杯” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “月经营利润 vs 日均杯量” in its existing frame."
+      },
+      {
+        "name": "assumption-cups",
+        "type": "parameter",
+        "description": "Update cups in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "assumption-price",
+        "type": "parameter",
+        "description": "Update price in SCEN and PDEF. The shared model drives the displayed values."
+      }
+    ],
+    "payback-curve": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “03 — 回本测算 · Payback” in its existing frame."
+      },
+      {
+        "name": "model-heading-t5",
+        "type": "text",
+        "description": "Edit the heading function TT.t5 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “假设 · Assumptions” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “▼ 情景基准” in its existing frame."
+      },
+      {
+        "name": "assumption-capex",
+        "type": "parameter",
+        "description": "Update capex in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "sl-l",
+        "type": "text",
+        "description": "Replace “爬坡期” in its existing frame."
+      },
+      {
+        "name": "assumption-ramp",
+        "type": "parameter",
+        "description": "Update ramp in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “3 个月” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “6 个月” in its existing frame."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “9 个月” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “新店首月营收约为稳态的 60%–70%，在爬坡期内线性升至 100%。” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “首月经营现金” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “稳态月经营现金” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “租约期” in its existing frame."
+      },
+      {
+        "name": "value",
+        "type": "text",
+        "description": "Replace “60 个月” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “单店投资含装修、设备与首批物料；按开业当月一次性投入计。” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “单店累计现金流 · 开业后” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “单位：万元” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “回本月数” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “个月” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “首年末累计现金” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Replace “5 年累计现金” in its existing frame."
+      },
+      {
+        "name": "label-11",
+        "type": "text",
+        "description": "Replace “5 年现金回报倍数” in its existing frame."
+      }
+    ],
+    "sensitivity-matrix": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “03 — 敏感性分析 · Sensitivity” in its existing frame."
+      },
+      {
+        "name": "model-heading-t6",
+        "type": "text",
+        "description": "Edit the heading function TT.t6 and keep the calculated values linked."
+      },
+      {
+        "name": "hyt",
+        "type": "text",
+        "description": "Replace “日均杯量 ↓” in its existing frame."
+      },
+      {
+        "name": "hxt",
+        "type": "text",
+        "description": "Replace “杯均价（元）→” in its existing frame."
+      },
+      {
+        "name": "sensitivity",
+        "type": "data",
+        "description": "Edit the sensitivity axes HP and HC in the rendering script. Keep the generated markup intact."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “单店回本月数 · 杯量 × 价格” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “其余假设不变” in its existing frame."
+      },
+      {
+        "name": "exp",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “每一格是一组「杯量 × 杯均价」下的单店回本月数， ；黑色圆点是当前假设。 ，整份模型会切换到该组合。”."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “粗线框内满足 24 个月门槛” in its existing frame."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “点击任一格子” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “当前回本” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “个月” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “门槛最低杯量” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “杯/天” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “杯量可下滑” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “价格可下调” in its existing frame."
+      }
+    ],
+    "store-rollout": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “04 — 扩张节奏 · Roll-out” in its existing frame."
+      },
+      {
+        "name": "model-heading-t7",
+        "type": "text",
+        "description": "Edit the heading function TT.t7 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “假设 · Assumptions” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “▼ 情景基准” in its existing frame."
+      },
+      {
+        "name": "assumption-pace",
+        "type": "parameter",
+        "description": "Update pace in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "assumption-fran",
+        "type": "parameter",
+        "description": "Update fran in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “2027 新开” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “2028 新开” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “2029 新开” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “三年新开自营投资” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “原计划 80 / 120 / 160 家。加盟店由加盟商出资；总部收取加盟费 10 万元、4% 特许经营费，并赚取供应链毛利。” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “期末门店数” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “家” in its existing frame."
+      },
+      {
+        "name": "label-9",
+        "type": "text",
+        "description": "Replace “年度总投入” in its existing frame."
+      },
+      {
+        "name": "label-10",
+        "type": "text",
+        "description": "Replace “亿元” in its existing frame."
+      }
+    ],
+    "funding-and-returns": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “04 — 资金需求与回报 · Funding & Returns” in its existing frame."
+      },
+      {
+        "name": "model-heading-t8",
+        "type": "text",
+        "description": "Edit the heading function TT.t8 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “集团累计现金流 · 2027–2031 · 增量口径” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “单位：亿元” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “回报 · Returns” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “▼ 情景基准” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Replace “项目 IRR · 5 年 + 终值” in its existing frame."
+      },
+      {
+        "name": "s",
+        "type": "text",
+        "description": "Replace “投委会门槛 ≥ 20%” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Replace “NPV @ 折现率” in its existing frame."
+      },
+      {
+        "name": "copy",
+        "type": "text",
+        "description": "Replace “亿” in its existing frame."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “峰值资金需求” in its existing frame."
+      },
+      {
+        "name": "copy-2",
+        "type": "text",
+        "description": "Replace “亿” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “累计现金回正” in its existing frame."
+      },
+      {
+        "name": "assumption-disc",
+        "type": "parameter",
+        "description": "Update disc in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "sl-l",
+        "type": "text",
+        "description": "Replace “终值倍数 · 2031 年现金流” in its existing frame."
+      },
+      {
+        "name": "assumption-mult",
+        "type": "parameter",
+        "description": "Update mult in SCEN and PDEF. The shared model drives the displayed values."
+      },
+      {
+        "name": "copy-3",
+        "type": "text",
+        "description": "Replace “2×” in its existing frame."
+      },
+      {
+        "name": "copy-4",
+        "type": "text",
+        "description": "Replace “3×” in its existing frame."
+      },
+      {
+        "name": "copy-5",
+        "type": "text",
+        "description": "Replace “4×” in its existing frame."
+      },
+      {
+        "name": "copy-6",
+        "type": "text",
+        "description": "Replace “5×” in its existing frame."
+      }
+    ],
+    "what-if-scenarios": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “05 — 风险情景 · What if” in its existing frame."
+      },
+      {
+        "name": "ttl",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “如果……会怎样？”."
+      },
+      {
+        "name": "ttl-s",
+        "type": "text",
+        "description": "Replace “点击问题卡片，模型会把假设动画调整到对应数值，并即时给出结论。” in its existing frame."
+      },
+      {
+        "name": "cases",
+        "type": "data",
+        "description": "Edit the scenario array QS in the rendering script. Keep the generated markup intact."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “当前假设 vs 情景基准”."
+      },
+      {
+        "name": "btn",
+        "type": "text",
+        "description": "Replace “复位” in its existing frame."
+      }
+    ],
+    "committee-resolution": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “06 — 决议建议 · Recommendation” in its existing frame."
+      },
+      {
+        "name": "model-heading-t10",
+        "type": "text",
+        "description": "Edit the heading function TT.t10 and keep the calculated values linked."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “投委会门槛 · 实时校验” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “下一步 · Next Steps” in its existing frame."
+      },
+      {
+        "name": "emphasis",
+        "type": "text",
+        "description": "Replace “2026.12” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “投委会批准 首批资金到位”."
+      },
+      {
+        "name": "emphasis-2",
+        "type": "text",
+        "description": "Replace “2027.01” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “首批 50 处 选址锁定”."
+      },
+      {
+        "name": "emphasis-3",
+        "type": "text",
+        "description": "Replace “2027.04” in its existing frame."
+      },
+      {
+        "name": "label-5",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “首批门店 集中开业”."
+      },
+      {
+        "name": "emphasis-4",
+        "type": "text",
+        "description": "Replace “2027.09” in its existing frame."
+      },
+      {
+        "name": "label-6",
+        "type": "text",
+        "description": "Retain child elements and replace the surrounding text “里程碑评估 决定第二批”."
+      },
+      {
+        "name": "label-7",
+        "type": "text",
+        "description": "Replace “批准条件 · Conditions” in its existing frame."
+      },
+      {
+        "name": "label-8",
+        "type": "text",
+        "description": "Replace “数字随模型实时更新” in its existing frame."
+      }
+    ],
+    "assumption-appendix": [
+      {
+        "name": "kick",
+        "type": "text",
+        "description": "Replace “附录 · Appendix” in its existing frame."
+      },
+      {
+        "name": "cl-t",
+        "type": "text",
+        "description": "Replace “谢谢” in its existing frame."
+      },
+      {
+        "name": "cl-s",
+        "type": "text",
+        "description": "Replace “所有数字，都可以现场追问。” in its existing frame."
+      },
+      {
+        "name": "cl-p",
+        "type": "text",
+        "description": "Replace “本模型包含 11 个可调假设、60 个月现金流与 64 组敏感性组合。右侧是此刻的全部假设；会后可提供模型文件与假设说明。” in its existing frame."
+      },
+      {
+        "name": "label",
+        "type": "text",
+        "description": "Replace “汇报” in its existing frame."
+      },
+      {
+        "name": "value",
+        "type": "text",
+        "description": "Replace “战略投资部” in its existing frame."
+      },
+      {
+        "name": "label-2",
+        "type": "text",
+        "description": "Replace “联系” in its existing frame."
+      },
+      {
+        "name": "value-2",
+        "type": "text",
+        "description": "Replace “invest@yehara.coffee” in its existing frame."
+      },
+      {
+        "name": "label-3",
+        "type": "text",
+        "description": "Replace “模型” in its existing frame."
+      },
+      {
+        "name": "value-3",
+        "type": "text",
+        "description": "Replace “v3.2” in its existing frame."
+      },
+      {
+        "name": "label-4",
+        "type": "text",
+        "description": "Replace “当前模型假设一览” in its existing frame."
+      },
+      {
+        "name": "btn",
+        "type": "text",
+        "description": "Replace “复位到情景基准” in its existing frame."
+      }
+    ]
+  },
+  "content_limits": {
+    "max_title_chars": 12,
+    "max_subtitle_chars": 24,
+    "max_body_chars_per_slide": 360,
+    "max_bullets": 5,
+    "max_cards": 5,
+    "recommended_slide_count_min": 7,
+    "recommended_slide_count_max": 14
+  },
+  "source_inspiration": {
+    "name": "门店扩张投资评审 · Live Model · 岚叔 HTML PPT 模板",
+    "url": "https://ppt.lanshuagent.com/14-live-model.html",
+    "notes": "All 11 pages in source order. Local adaptation of the original HTML, vector artwork, notes and presentation logic. See SOURCE-NOTICES.md for attribution and reuse limits."
+  }
+}

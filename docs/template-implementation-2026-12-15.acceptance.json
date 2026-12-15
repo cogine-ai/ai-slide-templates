@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-15",
+  "scope": "Offline Chrome on macOS at 1280x720. Chrome mobile emulation at 390x844 and 844x390 with synthetic touch input. No physical device tests. The geometric comparison is in original canvas pixels.",
+  "libraryTemplates": 93,
+  "libraryDemoPages": 1424,
+  "newPages": 90,
+  "newSlots": 1319,
+  "fontFaces": 46,
+  "templateResults": [
+    {
+      "slug": "transit-product-roadmap",
+      "pages": 11,
+      "slots": 268,
+      "fontsDeclared": 6,
+      "fontsLoaded": 6,
+      "glyphProbes": 4,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "stations": [
+          "1\n1 号线 · 平台线\n澄光云 3.0\n\nCloud 3.0\n\n时间\n2026 Q2\n负责\n平台工程部\n状态\n已通车\n\n多租户架构重构上线，可用性达到 99.95%。",
+          "客流统计\n2026 Q1\n数值\n月活 820 万\n说明\n实际 · 同比 +46%"
+        ],
+        "printPages": 11,
+        "preview": true,
+        "errors": [],
+        "presenter": {
+          "notesInSync": 11,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "chartChecksAfterSlideRemoval": 110,
+        "singleSlideRemovalVariants": 11,
+        "mobileEmulation": {
+          "390x844": {
+            "pages": 11,
+            "swipe": true,
+            "rotation": true
+          },
+          "844x390": {
+            "pages": 11,
+            "swipe": true,
+            "rotation": true
+          }
+        },
+        "releaseIntervalsWeeks": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          14,
+          13,
+          12,
+          14,
+          13,
+          13
+        ],
+        "monthlyAndHourlyDataVariants": 3,
+        "segmentEdits": 3
+      },
+      "htmlSha256": "0fc7a916dba107d29fe294958cf56575bb3112e04a94970f43b98aa6c01bd1eb",
+      "metadataSha256": "276139929b3ad7bb0e88ae083abe51e46f939143ec884ddc6a09c313b71c2fd4",
+      "registerSha256": "7fc4d71861aeb0fdb7400d0163205ccfc6b906a50b77466788849d863c13cbf2",
+      "speakerNotes": 11,
+      "originalFacesPreserved": 5,
+      "maxThumbnailChannelMAE": 0.689,
+      "renderComparison": {
+        "pages": 11,
+        "textNodes": 825,
+        "textMismatches": 1,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 59.5,
+        "svgElements": 459,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 9538,
+        "intentionalTextChange": {
+          "page": 7,
+          "original": "13 周",
+          "actual": "12–14 周",
+          "reason": "Match all 11 gaps in the schedule. Updated the same interval in the speaker notes."
+        },
+        "mostChangedPixelsOnOtherPages": 2
+      }
+    },
+    {
+      "slug": "oriental-scroll-exhibition",
+      "pages": 12,
+      "slots": 328,
+      "fontsDeclared": 13,
+      "fontsLoaded": 13,
+      "glyphProbes": 6,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "vertical": true,
+        "printPages": 12,
+        "preview": true,
+        "errors": [],
+        "presenter": {
+          "notesInSync": 12,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "singleSlideRemovalVariants": 12,
+        "mobileEmulation": {
+          "390x844": {
+            "pages": 12,
+            "swipe": true,
+            "rotation": true
+          },
+          "844x390": {
+            "pages": 12,
+            "swipe": true,
+            "rotation": true
+          }
+        },
+        "educationCountEdits": 4
+      },
+      "htmlSha256": "db659de9e44a43f966b35ce4d9e513ba22bf8769ae7115dc44788a7388f594f3",
+      "metadataSha256": "513c313835f0422ccb3f158b771dbc7722446ddd63c6456a2c4dc35165e80cb3",
+      "registerSha256": "abb80d75d3967d2a42cf111a2c6e7577c7b96568fc19474db8f08b701b1fee4f",
+      "speakerNotes": 12,
+      "originalFacesPreserved": 11,
+      "maxThumbnailChannelMAE": 0.074,
+      "renderComparison": {
+        "pages": 12,
+        "textNodes": 367,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 448,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 13
+      }
+    },
+    {
+      "slug": "kiln-developer-launch",
+      "pages": 14,
+      "slots": 90,
+      "fontsDeclared": 5,
+      "fontsLoaded": 5,
+      "glyphProbes": 4,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "printPages": 14,
+        "preview": true,
+        "errors": [],
+        "singleSlideRemovalVariants": 14,
+        "mobileEmulation": {
+          "390x844": {
+            "pages": 14,
+            "swipe": true,
+            "rotation": true
+          },
+          "844x390": {
+            "pages": 14,
+            "swipe": true,
+            "rotation": true
+          }
+        },
+        "touchControls": {
+          "touchOnLoad": true,
+          "autoHide": true,
+          "forwardSwipe": true,
+          "backSwipe": true,
+          "tapOverview": true
+        },
+        "twoLineEdits": 6
+      },
+      "htmlSha256": "e633878c563f0e226e0a9dfdccf6db94f633ffc700f619850b77951fca531b1f",
+      "metadataSha256": "53c011a5c0ff2e6e8a9983133399ffb54c461dc3121afa5b2d2e564b088be9e6",
+      "registerSha256": "a05759addec20f7ac8fd619d035f1d60ec4d64aa4db077bc17153d44f69f51ea",
+      "sourceGeometry": {
+        "frame": {
+          "count": 162,
+          "maxErrorPx": 0
+        },
+        "text": {
+          "count": 150,
+          "maxErrorPx": 0.047
+        },
+        "crop": {
+          "count": 0,
+          "maxErrorPx": 0
+        }
+      },
+      "renderComparison": {
+        "pages": 14,
+        "textNodes": 150,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0.047,
+        "svgElements": 58,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0
+      }
+    },
+    {
+      "slug": "live-investment-model",
+      "pages": 11,
+      "slots": 166,
+      "fontsDeclared": 11,
+      "fontsLoaded": 11,
+      "glyphProbes": 6,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "model": {
+          "base": [
+            420,
+            16.5,
+            "¥41,908",
+            "19"
+          ],
+          "bear": [
+            360,
+            15.5,
+            "¥12,422",
+            "71"
+          ],
+          "bull": [
+            470,
+            17,
+            "¥56,758",
+            "15"
+          ],
+          "adjusted": [
+            430,
+            16.5,
+            "¥44,859",
+            "18"
+          ],
+          "heat": [
+            540,
+            17,
+            "¥82,138",
+            "11"
+          ],
+          "risk": [
+            350,
+            16.5,
+            "¥21,257",
+            "37"
+          ],
+          "reset": true
+        },
+        "printPages": 11,
+        "preview": true,
+        "errors": [],
+        "presenter": {
+          "notesInSync": 11,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "overviewModelGuard": {
+          "untouched": [
+            6,
+            3,
+            9
+          ],
+          "cups": 420,
+          "price": 16.5,
+          "activeClick": true
+        },
+        "singleSlideRemovalVariants": 11,
+        "mobileEmulation": {
+          "390x844": {
+            "pages": 11,
+            "swipe": true,
+            "rotation": true
+          },
+          "844x390": {
+            "pages": 11,
+            "swipe": true,
+            "rotation": true
+          }
+        }
+      },
+      "htmlSha256": "fcfdb292808bfd50f17908625340b56af2aac0232e840bf9b6e794bfe7e18afa",
+      "metadataSha256": "5d51a61c9ebbcf6dbc1056f49505090d96c12f7b5ef0b5a5f258ba545eb7bfe1",
+      "registerSha256": "70cc5a02842039f53936033259bab05376a3ee573f127d30a698027607b1a48b",
+      "speakerNotes": 11,
+      "originalFacesPreserved": 10,
+      "maxThumbnailChannelMAE": 0.004,
+      "renderComparison": {
+        "pages": 11,
+        "textNodes": 933,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 301,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 0
+      }
+    },
+    {
+      "slug": "risograph-book-fair",
+      "pages": 10,
+      "slots": 170,
+      "fontsDeclared": 10,
+      "fontsLoaded": 10,
+      "glyphProbes": 8,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 0,
+      "imagesDecoded": 0,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "reprint": [
+          "印次 NO.0267",
+          "印次 NO.0269"
+        ],
+        "printPages": 10,
+        "preview": true,
+        "errors": [],
+        "presenter": {
+          "notesInSync": 10,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "chartDataVariants": 6,
+        "singleSlideRemovalVariants": 10,
+        "mobileEmulation": {
+          "390x844": {
+            "pages": 10,
+            "swipe": true,
+            "rotation": true
+          },
+          "844x390": {
+            "pages": 10,
+            "swipe": true,
+            "rotation": true
+          }
+        }
+      },
+      "htmlSha256": "8e9b50d0097bd902d76b6c10e314fc0ba97fabdef3382c5c6de019e2a65d7d7e",
+      "metadataSha256": "957f2b83d4a9cc42de2cac7e9cb9b54742c7502039e9607a76e1e3f62ec67d7b",
+      "registerSha256": "8f2102a6bdfa12bddef1da237699f59d534a49503bc6526d4fbe7fa92f65b925",
+      "speakerNotes": 10,
+      "originalFacesPreserved": 8,
+      "maxPixelChangePercentFixedSeed": 0.0014467592592592594,
+      "renderComparison": {
+        "pages": 10,
+        "textNodes": 328,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 761,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 233
+      }
+    },
+    {
+      "slug": "syne-design-pitch",
+      "pages": 32,
+      "slots": 297,
+      "fontsDeclared": 1,
+      "fontsLoaded": 1,
+      "glyphProbes": 2,
+      "glyphProbesWithSystemFallback": 0,
+      "distinctImageAssets": 35,
+      "imagesDecoded": 42,
+      "runtimeErrors": [],
+      "externalRequests": [],
+      "interaction": {
+        "keyboardHash": true,
+        "overview": true,
+        "syntheticSwipe": true,
+        "pointer": true,
+        "smallViewport": true,
+        "printPages": 32,
+        "preview": true,
+        "errors": [],
+        "coverTextVariants": 5,
+        "minGapBetweenCoverTextFramesPx": 12,
+        "singleSlideRemovalVariants": 32,
+        "mobileEmulation": {
+          "390x844": {
+            "pages": 32,
+            "swipe": true,
+            "rotation": true
+          },
+          "844x390": {
+            "pages": 32,
+            "swipe": true,
+            "rotation": true
+          }
+        },
+        "touchControls": {
+          "touchOnLoad": true,
+          "autoHide": true,
+          "forwardSwipe": true,
+          "backSwipe": true,
+          "tapOverview": true
+        }
+      },
+      "htmlSha256": "7e569478d6730df486f4640461afe0f36f4b6c826bef34b409cb6008f94c72d8",
+      "metadataSha256": "d4324fcdf07fdf584fe389b8d436c6f795ba2d39a43da9cfe4e344d3a8788e84",
+      "registerSha256": "da440e9c8b92d70d7364e3b0afb826173ea6eaae0c659492e329a0be179957cb",
+      "sourceGeometry": {
+        "frame": {
+          "count": 305,
+          "maxErrorPx": 0.016
+        },
+        "text": {
+          "count": 254,
+          "maxErrorPx": 0.094
+        },
+        "crop": {
+          "count": 42,
+          "maxErrorPx": 0.016
+        }
+      },
+      "renderComparison": {
+        "pages": 32,
+        "textNodes": 254,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0.093,
+        "svgElements": 125,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0.004
+      }
+    }
+  ],
+  "renderComparisonMethod": "Chrome on macOS on 2026-12-15. Compare active slides against the original players at 1920 by 1080 canvas coordinates, or 1280 by 720 for Kiln. Text counts include repeated headers and footers. Compare direct text, platform font names and glyph counts, SVG paint and bounds. Pixel counts cover Chinese slides with playback controls hidden, animations settled and randomness fixed. Oriental page 10 compares each count and its unit at the original em boundary. The revised Transit Map interval on page 7 is counted as one text mismatch. The typefaces match there, with more glyphs for the longer value."
+}

@@ -1,0 +1,128 @@
+{
+  "template": "risograph-book-fair",
+  "source": "https://ppt.lanshuagent.com/18-riso.html",
+  "source_name": "纸上漫游 · Risograph · 岚叔 HTML PPT 模板",
+  "capture": "2026-12-14",
+  "source_artifact": "18-riso.html",
+  "source_sha256": "be1097def647c1f887f665f1193cb46685a6252e8dab66755ee362d6abdfd1ff",
+  "pages": 10,
+  "fonts": [
+    {
+      "family": "Bricolage Grotesque",
+      "weight": "400 800",
+      "style": "normal",
+      "sha256": "0abd3436973ec8f50cc7553e4a35096b6b584adceae8099cb9decf5d78a98fa5",
+      "glyph_mappings": 121,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "DM Mono",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "85f89d2dea65388cfd30bf0edecd9cc67aff5b024564179a8c4de8b2b80dc3e2",
+      "glyph_mappings": 117,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "DM Mono",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "444b56e794750550e8c896d7a17353cdb32f89e155ef1d8f768713e265f45284",
+      "glyph_mappings": 117,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "11a15ba6b557c430917d4c70f84267a183aef522725bb0d7b1e94125a761770a",
+      "glyph_mappings": 609,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "11a15ba6b557c430917d4c70f84267a183aef522725bb0d7b1e94125a761770a",
+      "glyph_mappings": 609,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC",
+      "weight": "900",
+      "style": "normal",
+      "sha256": "11a15ba6b557c430917d4c70f84267a183aef522725bb0d7b1e94125a761770a",
+      "glyph_mappings": 609,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "600",
+      "style": "normal",
+      "sha256": "a018eae06e53efc72a2a7b4d71716512db390ee3df62e7220e307324101c346a",
+      "glyph_mappings": 609,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "900",
+      "style": "normal",
+      "sha256": "a018eae06e53efc72a2a7b4d71716512db390ee3df62e7220e307324101c346a",
+      "glyph_mappings": 609,
+      "source": "https://ppt.lanshuagent.com/18-riso.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Sans SC Extended",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "45e44c12f126721be34e407047125490ae6179c5ca9b14349759eb521b070193",
+      "glyph_mappings": 8811,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+      "source_sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "conversion": "WOFF2 subset of common Simplified and Traditional Chinese characters supported by the upstream family."
+    },
+    {
+      "family": "Noto Serif SC Extended",
+      "weight": "200 900",
+      "style": "normal",
+      "sha256": "ecbd8c55a6c01e59a0fb17f60813a12219897b0060a1a2f9a499305e7cedf861",
+      "glyph_mappings": 8811,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+      "source_sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+      "conversion": "WOFF2 subset of common Simplified and Traditional Chinese characters supported by the upstream family."
+    }
+  ],
+  "font_notices": [
+    {
+      "family": "Noto Sans SC",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "family": "Noto Serif SC",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/OFL.txt",
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    {
+      "family": "Bricolage Grotesque",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/OFL.txt",
+      "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+    },
+    {
+      "family": "DM Mono",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmmono/OFL.txt",
+      "sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066"
+    }
+  ],
+  "images": [],
+  "scope": "Source and transformation records. No redistribution grant is asserted.",
+  "upstream_notice": "https://github.com/cclank/lanshu-html-ppt-templates/blob/main/NOTICE.md"
+}

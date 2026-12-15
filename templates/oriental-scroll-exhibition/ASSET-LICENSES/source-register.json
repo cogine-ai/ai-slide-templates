@@ -1,0 +1,150 @@
+{
+  "template": "oriental-scroll-exhibition",
+  "source": "https://ppt.lanshuagent.com/08-oriental.html",
+  "source_name": "千里江山 · Oriental · 岚叔 HTML PPT 模板",
+  "capture": "2026-12-14",
+  "source_artifact": "08-oriental.html",
+  "source_sha256": "949753ae3b03a3ade25468a1b0eae2f89d4d3dbb1650bd093b5e5b712a638d54",
+  "pages": 12,
+  "fonts": [
+    {
+      "family": "Cormorant Garamond",
+      "weight": "400",
+      "style": "italic",
+      "sha256": "bbe08114646e7ef0f9adb620fbb250483735aee92bf64d9068e8af318ed443c2",
+      "glyph_mappings": 125,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Cormorant Garamond",
+      "weight": "500",
+      "style": "italic",
+      "sha256": "bbe08114646e7ef0f9adb620fbb250483735aee92bf64d9068e8af318ed443c2",
+      "glyph_mappings": 125,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Cormorant Garamond",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "9788a53110fd6f97ce568a197865704f81389afaf51e92f04ea3a8a5cf1220a5",
+      "glyph_mappings": 125,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Cormorant Garamond",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "9788a53110fd6f97ce568a197865704f81389afaf51e92f04ea3a8a5cf1220a5",
+      "glyph_mappings": 125,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Cormorant Garamond",
+      "weight": "600",
+      "style": "normal",
+      "sha256": "9788a53110fd6f97ce568a197865704f81389afaf51e92f04ea3a8a5cf1220a5",
+      "glyph_mappings": 125,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Ma Shan Zheng",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "045525f15989517cc4f03eaec34aca5a6a5057ab414fc642b85ce7c3620451c4",
+      "glyph_mappings": 726,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "f26c898eb7c06e20105fff2fe3939dc8687b6e7bb60b16097d7f2d4fa0a396ba",
+      "glyph_mappings": 743,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "500",
+      "style": "normal",
+      "sha256": "f26c898eb7c06e20105fff2fe3939dc8687b6e7bb60b16097d7f2d4fa0a396ba",
+      "glyph_mappings": 743,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "600",
+      "style": "normal",
+      "sha256": "f26c898eb7c06e20105fff2fe3939dc8687b6e7bb60b16097d7f2d4fa0a396ba",
+      "glyph_mappings": 743,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "700",
+      "style": "normal",
+      "sha256": "f26c898eb7c06e20105fff2fe3939dc8687b6e7bb60b16097d7f2d4fa0a396ba",
+      "glyph_mappings": 743,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC",
+      "weight": "900",
+      "style": "normal",
+      "sha256": "f26c898eb7c06e20105fff2fe3939dc8687b6e7bb60b16097d7f2d4fa0a396ba",
+      "glyph_mappings": 743,
+      "source": "https://ppt.lanshuagent.com/08-oriental.html",
+      "conversion": "Original embedded WOFF2 subset, byte-for-byte."
+    },
+    {
+      "family": "Noto Serif SC Extended",
+      "weight": "200 900",
+      "style": "normal",
+      "sha256": "ecbd8c55a6c01e59a0fb17f60813a12219897b0060a1a2f9a499305e7cedf861",
+      "glyph_mappings": 8811,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+      "source_sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9",
+      "conversion": "WOFF2 subset of common Simplified and Traditional Chinese characters supported by the upstream family."
+    },
+    {
+      "family": "Ma Shan Zheng Extended",
+      "weight": "400",
+      "style": "normal",
+      "sha256": "22072d2f1f8f08d6dc4f36c99afe2085746033b3da6d3a53d5438cacc3389771",
+      "glyph_mappings": 6797,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+      "source_sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+      "conversion": "WOFF2 subset of common Simplified and Traditional Chinese characters supported by the upstream family."
+    }
+  ],
+  "font_notices": [
+    {
+      "family": "Ma Shan Zheng",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/OFL.txt",
+      "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+    },
+    {
+      "family": "Noto Serif SC",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserifsc/OFL.txt",
+      "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    {
+      "family": "Cormorant Garamond",
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+    }
+  ],
+  "images": [],
+  "scope": "Source and transformation records. No redistribution grant is asserted.",
+  "upstream_notice": "https://github.com/cclank/lanshu-html-ppt-templates/blob/main/NOTICE.md"
+}
