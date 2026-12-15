@@ -1309,6 +1309,11 @@
         "description": "Replace “高校与博物馆学者联合主讲” in its existing frame."
       },
       {
+        "name": "lecture-count",
+        "type": "number",
+        "description": "Replace the session count “12”. The unit is in copy-2."
+      },
+      {
         "name": "copy-2",
         "type": "text",
         "description": "Replace “场” in its existing frame."
@@ -1322,6 +1327,11 @@
         "name": "label-2",
         "type": "text",
         "description": "Replace “真实矿物颜料 · 小班制” in its existing frame."
+      },
+      {
+        "name": "workshop-count",
+        "type": "number",
+        "description": "Replace the session count “36”. The unit is in copy-3."
       },
       {
         "name": "copy-3",
@@ -1339,6 +1349,11 @@
         "description": "Replace “每月第二、四个周五” in its existing frame."
       },
       {
+        "name": "tour-count",
+        "type": "number",
+        "description": "Replace the session count “8”. The unit is in copy-4."
+      },
+      {
         "name": "copy-4",
         "type": "text",
         "description": "Replace “场” in its existing frame."
@@ -1352,6 +1367,11 @@
         "name": "label-4",
         "type": "text",
         "description": "Replace “面向 6–12 岁儿童” in its existing frame."
+      },
+      {
+        "name": "family-count",
+        "type": "number",
+        "description": "Replace the session count “24”. The unit is in copy-5."
       },
       {
         "name": "copy-5",

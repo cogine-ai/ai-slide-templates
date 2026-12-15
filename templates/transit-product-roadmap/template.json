@@ -789,7 +789,7 @@
       {
         "name": "emphasis-3",
         "type": "text",
-        "description": "Replace “13 周” in its existing frame."
+        "description": "Show the range of weeks between consecutive dates in R, currently “12–14 周”. Update the speaker notes if the schedule changes."
       },
       {
         "name": "copy-4",
@@ -804,7 +804,7 @@
       {
         "name": "timetable",
         "type": "data",
-        "description": "Edit the timetable and milestone records in the rendering script. Keep the generated markup intact."
+        "description": "Edit the release rows in R. Match the first and last departures, interval summary and speaker notes to the revised dates."
       }
     ],
     "ridership-metrics": [
@@ -851,7 +851,7 @@
       {
         "name": "emphasis-2",
         "type": "text",
-        "description": "Retain child elements and replace the surrounding text “1,080”."
+        "description": "Edit “1,080” before <small> in units of ten thousand. This sets V[3], the current MAU bar and the base of the target multiple. Update the DAU share, year-on-year label and speaker notes to match."
       },
       {
         "name": "copy-4",
@@ -896,7 +896,7 @@
       {
         "name": "emphasis-4",
         "type": "text",
-        "description": "Retain child elements and replace the surrounding text “2,880”."
+        "description": "Edit “2,880” before <small> in units of ten thousand. This sets V[15], the last bar, its tooltip and the target multiple in index-2. Update the target in the speaker notes as well."
       },
       {
         "name": "copy-8",
@@ -911,12 +911,12 @@
       {
         "name": "index-2",
         "type": "text",
-        "description": "Replace “2.7 倍” in its existing frame."
+        "description": "Calculated as V[15] divided by V[3], rounded to one decimal. Edit emphasis-4 and emphasis-2 to change the multiple."
       },
       {
         "name": "label-6",
         "type": "text",
-        "description": "Retain child elements and replace the surrounding text “月活客流 MAU”."
+        "description": "Replace “月活客流 MAU” and keep the unit. Edit the quarterly series in V. The current and target values come from emphasis-2 and emphasis-4. Keep the speaker notes in sync."
       },
       {
         "name": "label-7",
@@ -941,7 +941,7 @@
       {
         "name": "label-11",
         "type": "text",
-        "description": "Retain child elements and replace the surrounding text “分时客流”."
+        "description": "Replace “分时客流” and keep the unit. Edit the 24 hourly values in H. The two annotated values come from H[10] and H[15]."
       },
       {
         "name": "label-12",
@@ -1028,7 +1028,7 @@
       {
         "name": "subheading",
         "type": "text",
-        "description": "Replace “2 号线 · 端侧智能 → 澄光眼镜 G1 区段” in its existing frame."
+        "description": "Replace “2 号线 · 端侧智能 → 澄光眼镜 G1 区段” in its existing frame. When changing a line or station, also update the adjacent diagram’s data-seg=\"l2|端侧智能|澄光眼镜 G1\"."
       },
       {
         "name": "label-6",
@@ -1108,7 +1108,7 @@
       {
         "name": "subheading-2",
         "type": "text",
-        "description": "Replace “3 号线 · 多区域部署 → 法兰克福区段” in its existing frame."
+        "description": "Replace “3 号线 · 多区域部署 → 法兰克福区段” in its existing frame. When changing a line or station, also update the adjacent diagram’s data-seg=\"l3|多区域部署|法兰克福\"."
       },
       {
         "name": "label-12",
@@ -1188,7 +1188,7 @@
       {
         "name": "subheading-3",
         "type": "text",
-        "description": "Replace “1 号线 ⇄ 4 号线 · 统一数据层换乘通道” in its existing frame."
+        "description": "Replace “1 号线 ⇄ 4 号线 · 统一数据层换乘通道” in its existing frame. When changing a line or station, also update the adjacent diagram’s data-seg=\"l1|数据迁移|统一数据层|l4\"."
       },
       {
         "name": "label-18",

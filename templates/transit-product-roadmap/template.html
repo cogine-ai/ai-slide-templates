@@ -56,7 +56,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;overflow:hidden;background:var(--letterbox,#000)}
 body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
-.stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--s,1))}
+.stage{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--s,1))}
 .slide{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;visibility:hidden;opacity:0;transition:opacity var(--t,.7s) cubic-bezier(.4,0,.2,1),visibility 0s linear var(--t,.7s)}
 .slide.active{visibility:visible;opacity:1;z-index:2;transition:opacity var(--t,.7s) cubic-bezier(.4,0,.2,1),visibility 0s}
 .slide.leaving{visibility:visible;opacity:1;z-index:1;transition:none}
@@ -569,7 +569,7 @@ Third-party content retains its original rights. See SOURCE-NOTICES.md and ASSET
   <div class="top"><span data-slot="label">澄光科技 · 产品路线图 2027—2029</span><span><b data-pg></b> / <b data-total></b></span></div>
   <header class="hd a" style="--d:.05s"><span class="sign"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="21"/><path d="M28 15v14l9 6"/></svg></span>
     <div><h2 data-slot="heading">时刻表 · 发布节奏</h2><p data-slot="en" class="en">Timetable — 每季度末月第三个周四发车</p></div></header>
-  <div class="tt-sum a" style="--a:fade;--d:.15s"><div><p data-slot="copy">首班车</p><b data-slot="emphasis">2027.03.18</b></div><div><p data-slot="copy-2">末班车</p><b data-slot="emphasis-2">2029.12.20</b></div><div><p data-slot="copy-3">行车间隔</p><b data-slot="emphasis-3">13 周</b></div><div><p data-slot="copy-4">小版本</p><b data-slot="emphasis-4">每 4 周</b></div></div>
+  <div class="tt-sum a" style="--a:fade;--d:.15s"><div><p data-slot="copy">首班车</p><b data-slot="emphasis">2027.03.18</b></div><div><p data-slot="copy-2">末班车</p><b data-slot="emphasis-2">2029.12.20</b></div><div><p data-slot="copy-3">行车间隔</p><b data-slot="emphasis-3">12–14 周</b></div><div><p data-slot="copy-4">小版本</p><b data-slot="emphasis-4">每 4 周</b></div></div>
   <div data-slot="timetable" class="tt a" id="tt" style="--a:fade;--d:.2s"></div>
 </section>
 
@@ -911,18 +911,24 @@ route('#m3',3,[[150,420],[720,420],[880,580],[1640,580]],[['G1',240,420],['G2',4
   if(!$('#ch-mau')||!$('#ch-hr'))return;
   const fmt=n=>n.toLocaleString('en-US'),bar=(x,y,w,hh,r=4)=>`M${x},${y+hh} V${y+r} Q${x},${y} ${x+r},${y} H${x+w-r} Q${x+w},${y} ${x+w},${y+r} V${y+hh} Z`;
   // 月活：2026 实际 + 2027–2029 预测（万）
-  const prev=[560,610,680,760],V=[820,905,990,1080,1190,1310,1430,1560,1700,1850,2010,2180,2350,2520,2700,2880];
+  // 两个季度的月活以卡片数字为准，单位保留在 small 元素中。
+  const field=name=>$(`.s-flow .tiles [data-slot="${name}"]`);
+  const mau=name=>Number(field(name).firstChild.textContent.replace(/[\s,，]/g,''));
+  const current=mau('emphasis-2'),target=mau('emphasis-4');
+  const prev=[560,610,680,760],V=[820,905,990,current,1190,1310,1430,1560,1700,1850,2010,2180,2350,2520,2700,target];
+  field('index-2').textContent=current>0?`${(target/current).toFixed(1)} 倍`:'—';
   const box=$('#ch-mau'),g=sv('svg',{width:1104,height:520,viewBox:'0 0 1104 520'},box);
   g.innerHTML='<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#E3E4E7"/><rect width="2.6" height="7" fill="#16181D"/></pattern></defs>';
-  const x0=110,x1=1074,yb=430,yt=110,sy=v=>yb-(v/3000)*(yb-yt),sl=(x1-x0)/16;
-  [0,1000,2000,3000].forEach(v=>{sv('line',{x1:x0-10,x2:x1,y1:sy(v),y2:sy(v),class:v?'grid':'base'},g);const t=sv('text',{x:x0-22,y:sy(v)+5,'text-anchor':'end',class:'ax'},g);t.textContent=fmt(v)});
+  const tick=Math.max(1000,Math.ceil(Math.max(...V)/3/100)*100);
+  const x0=110,x1=1074,yb=430,yt=110,sy=v=>yb-(v/(3*tick))*(yb-yt),sl=(x1-x0)/16;
+  [0,tick,2*tick,3*tick].forEach(v=>{sv('line',{x1:x0-10,x2:x1,y1:sy(v),y2:sy(v),class:v?'grid':'base'},g);const t=sv('text',{x:x0-22,y:sy(v)+5,'text-anchor':'end',class:'ax'},g);t.textContent=fmt(v)});
   const sep=x0+sl*4;sv('line',{x1:sep,x2:sep,y1:yt-14,y2:yb,stroke:'#16181D','stroke-width':1.5,'stroke-dasharray':'5 5'},g);
   const nt=sv('text',{x:sep+12,y:yt-2,class:'ax b'},g);nt.textContent='预测 →';
   V.forEach((v,i)=>{
     const cx=x0+sl*i+sl/2,bw=24,cls=i<3?'bar':i===3?'bar cu':'bar fc',yy=sy(v);
-    const b4=i<4?prev[i]:V[i-4],yo=Math.round((v/b4-1)*100),yr=2026+Math.floor(i/4),q='Q'+(i%4+1);
+    const b4=i<4?prev[i]:V[i-4],yo=b4?Math.round((v/b4-1)*100):null,yr=2026+Math.floor(i/4),q='Q'+(i%4+1);
     const p=sv('path',{d:bar(cx-bw/2,yy,bw,yb-yy),class:cls+' a',style:`--a:grow-y;--d:${.4+i*.04}s;--ad:.7s;transform-origin:${cx}px ${yb}px`},g);
-    p.dataset.tip=`${yr} ${q}|月活 ${fmt(v)} 万|${i<3?'实际':i===3?'本站 · 实际':'预测'} · 同比 +${yo}%`;p.setAttribute('data-noclick','');
+    p.dataset.tip=`${yr} ${q}|月活 ${fmt(v)} 万|${i<3?'实际':i===3?'本站 · 实际':'预测'} · 同比 ${yo===null?'—':(yo>0?'+':'')+yo+'%'}`;p.setAttribute('data-noclick','');
     const t=sv('text',{x:cx,y:yb+26,'text-anchor':'middle',class:'ax'},g);t.textContent=q;
     if(i%4===3){const l=sv('text',{x:i===3?cx+12:cx,y:yy-14,'text-anchor':i===3?'end':'middle',class:'vlab a',style:`--a:fade;--ad:.4s;--d:${.8+i*.02}s`},g);l.textContent=fmt(v)}
   });
@@ -937,9 +943,9 @@ route('#m3',3,[[150,420],[720,420],[880,580],[1640,580]],[['G1',240,420],['G2',4
     const p=sv('path',{d:bar(cx-6,yy,12,hb-yy,3),class:(pk?'bar':'bar lo')+' a',style:`--a:grow-y;--d:${.5+i*.025}s;--ad:.6s;transform-origin:${cx}px ${hb}px`},q);
     p.dataset.tip=`${String(i).padStart(2,'0')}:00 – ${String(i+1).padStart(2,'0')}:00|在线 ${v} 万人|${pk?'高峰时段':'工作日均值'}`;p.setAttribute('data-noclick','')});
   [0,6,12,18,24].forEach(v=>{const t=sv('text',{x:a0+hs*v,y:hb+26,'text-anchor':'middle',class:'ax'},q);t.textContent=v+':00'});
-  [[10,'早高峰 10:00','182 万'],[15,'午后高峰 15:00','171 万']].forEach(([i,a,b],k)=>{const cx=a0+hs*i+hs/2,yy=hy(H[i]);
+  [[10,'早高峰 10:00'],[15,'午后高峰 15:00']].forEach(([i,a],k)=>{const cx=a0+hs*i+hs/2,yy=hy(H[i]);
     const t=sv('text',{x:k?cx+8:cx-8,y:yy-40,'text-anchor':k?'start':'end',class:'ax b a',style:'--a:fade;--ad:.5s;--d:1.05s'},q);t.textContent=a;
-    const t2=sv('text',{x:k?cx+8:cx-8,y:yy-18,'text-anchor':k?'start':'end',class:'ax a',style:'--a:fade;--ad:.5s;--d:1.05s'},q);t2.textContent=b});
+    const t2=sv('text',{x:k?cx+8:cx-8,y:yy-18,'text-anchor':k?'start':'end',class:'ax a',style:'--a:fade;--ad:.5s;--d:1.05s'},q);t2.textContent=H[i]+' 万'});
   const n=sv('text',{x:30,y:478,class:'ax'},q);n.textContent='发布与运维窗口避开高峰：工作日 01:00 – 05:00';
 })();
 
@@ -1104,7 +1110,7 @@ window.deck={go:i=>go(i-1),jump:i=>go(i-1),n:N,next,prev,overview};
 "2 号线是硬件线。墨水屏笔记本 E1 是本站，量产爬坡到七成，首批订单 12.4 万台。往下走，2027 年底在多端同步换乘 1 号线，2028 年三季度在端侧智能换乘 4 号线。【停顿】请注意右下角：端侧智能到澄光眼镜 G1 这一段是施工区间，后面的施工公告会详细说明。",
 "3 号线是国际线，从新加坡出发，一路向西：吉隆坡、雅加达、迪拜，在多区域部署换乘平台线之后进入法兰克福，终点墨西哥城。六座城市、跨越十四个时区、新增五种语言。到 2029 年底，海外月活目标 440 万，大约占全部用户的 15%。",
 "换乘站是这张图里最需要盯紧的地方，因为换乘就意味着依赖。【停顿】每一行从左往右读：上游车站先到站，才能在换乘站完成换乘，再开往下游。五座换乘站里，端侧智能和多区域部署风险最高。底部是关键路径：统一数据层、端侧智能、澄光眼镜，一站晚点，下游就要顺延一到两个季度。",
-"这是三年的发车时刻表。我们坚持每个季度末月的第三个周四发一班大版本列车，行车间隔十三周，中间每四周一个小版本。【停顿】十二班车里，九班正点或按计划，一班需要关注，两班可能晚点，都和硬件芯片、欧洲合规有关。第一班 R27.1，明年 3 月 18 日发车。",
+"这是三年的发车时刻表。我们坚持每个季度末月的第三个周四发一班大版本列车，行车间隔十二至十四周，中间每四周一个小版本。【停顿】十二班车里，九班正点或按计划，一班需要关注，两班可能晚点，都和硬件芯片、欧洲合规有关。第一班 R27.1，明年 3 月 18 日发车。",
 "再看客流，也就是用户增长。目前月活 1,080 万，日均客流 386 万，34% 的用户已经在换乘使用两条以上产品线。左图实心柱是实际值，斜线柱是预测，2029 年底目标 2,880 万。【操作】悬停柱子可以看每个季度的数值。右图是工作日分时客流，发布和运维都要避开上午十点和下午三点两个高峰。",
 "每条地铁都会施工，路线图也一样。顶部是各线路运营状态：2 号线计划施工，3 号线局部延误。下面三张公告分别对应芯片供应、欧洲合规和数据迁移，每张都写清了影响区段、时间和接驳方案，也就是我们的 Plan B。【停顿】原则只有一个：可以晚点，不能停运。",
 "2029 年以后是虚线部分，也就是规划线路。现有五条线会延伸到 2030 愿景站，同时预留两条新线：6 号线空间计算、7 号线行业云。【停顿】我们的愿景是一张网，连接每一块屏、每一种语言、每一个团队，月活四千万。虚线什么时候变成实线，取决于前面每一站是否准点到达。",

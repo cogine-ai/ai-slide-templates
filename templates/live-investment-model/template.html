@@ -100,7 +100,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;overflow:hidden;background:var(--letterbox,#000)}
 body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
-.stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--s,1))}
+.stage{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--s,1))}
 .slide{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;visibility:hidden;opacity:0;transition:opacity var(--t,.7s) cubic-bezier(.4,0,.2,1),visibility 0s linear var(--t,.7s)}
 .slide.active{visibility:visible;opacity:1;z-index:2;transition:opacity var(--t,.7s) cubic-bezier(.4,0,.2,1),visibility 0s}
 .slide.leaving{visibility:visible;opacity:1;z-index:1;transition:none}

@@ -480,7 +480,7 @@
       {
         "name": "copy",
         "type": "text",
-        "description": "Replace “Ines MarlowPlatform lead, Fernhill Labs” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Ines Marlow” inside <strong> and “Platform lead, Fernhill Labs” in the text node after <br>. Keep both tags."
       }
     ],
     "maintainers": [
@@ -497,7 +497,7 @@
       {
         "name": "copy",
         "type": "text",
-        "description": "Replace “Maya LindqvistCore and hashing” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Maya Lindqvist” inside <strong> and “Core and hashing” in the text node after <br>. Keep both tags."
       },
       {
         "name": "heading-3",
@@ -507,7 +507,7 @@
       {
         "name": "copy-2",
         "type": "text",
-        "description": "Replace “Jonah OkoroRemote storage” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Jonah Okoro” inside <strong> and “Remote storage” in the text node after <br>. Keep both tags."
       },
       {
         "name": "heading-4",
@@ -517,7 +517,7 @@
       {
         "name": "copy-3",
         "type": "text",
-        "description": "Replace “Priya SethiCI integrations” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Priya Sethi” inside <strong> and “CI integrations” in the text node after <br>. Keep both tags."
       },
       {
         "name": "heading-5",
@@ -527,7 +527,7 @@
       {
         "name": "copy-4",
         "type": "text",
-        "description": "Replace “Tomás AlvesDocs and community” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Tomás Alves” inside <strong> and “Docs and community” in the text node after <br>. Keep both tags."
       }
     ],
     "terminal-close": [
@@ -539,7 +539,7 @@
       {
         "name": "copy",
         "type": "text",
-        "description": "Replace “kiln.examplehello@kiln.example” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “kiln.example” inside <strong> and “hello@kiln.example” in the text node after <br>. Keep both tags."
       },
       {
         "name": "snippet",
