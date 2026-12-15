@@ -43,6 +43,9 @@ body.awake #progress,.controls:hover + #progress,.controls:focus-within + #progr
 
 .style-1{width:1580px;height:399.031px;font-size:232px;font-weight:700;font-feature-settings:'calt';letter-spacing:-11.6px;line-height:199.52px;text-align:right;text-transform:uppercase;color:#000000;overflow-wrap:break-word;word-break:break-word;white-space-collapse:preserve}
 .style-2{width:1580px;height:399.031px}
+/* The preview replaces both studio paragraphs with one text node.
+   Keep extra lines above the divider, clear of the title below. */
+.style-2[data-preview-subtitle]:not(:has(> p)){position:absolute;bottom:0;height:auto;min-height:100%}
 .style-3{width:1920px;height:1080px;vertical-align:top;overflow:clip;object-fit:cover;overflow-wrap:break-word;word-break:break-word}
 .style-4{width:1819.58px;height:399.031px;font-size:232px;font-weight:700;font-feature-settings:'calt';letter-spacing:-11.6px;line-height:199.52px;text-align:right;text-transform:uppercase;color:#000000;overflow-wrap:break-word;word-break:break-word;white-space-collapse:preserve}
 .style-5{width:1819.58px;height:399.031px}

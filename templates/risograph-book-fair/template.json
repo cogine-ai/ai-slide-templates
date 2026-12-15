@@ -30,8 +30,8 @@
   },
   "typography": {
     "display": "Noto Sans SC",
-    "body": "Noto Serif SC",
-    "style": "Heavy Noto Sans SC poster lettering and Noto Serif SC prose share the paper with Bricolage Grotesque display text and DM Mono labels."
+    "body": "Noto Sans SC",
+    "style": "Noto Sans SC sets the poster lettering and body copy. Noto Serif SC 900 accents pages 2 and 10. Bricolage Grotesque and DM Mono set the Latin display text and labels."
   },
   "best_for": "Printed culture, editorial proposals, floor plans, timetables, ticket types and audience breakdowns.",
   "avoid_for": "Conservative reporting, precise alignment across overprinted colors, and long paragraphs without visual breaks.",
@@ -414,17 +414,17 @@
       {
         "name": "exhibitors",
         "type": "data",
-        "description": "Edit the exhibitor data BAR in the rendering script. Keep the generated markup intact."
+        "description": "Edit the seven BAR rows in the script. Blue is mainland China and pink is overseas. The chart, legend and total use these values. Update the cover, introductory copy, heading and notes to match."
       },
       {
         "name": "copy-8",
         "type": "text",
-        "description": "Replace “200” in its existing frame."
+        "description": "Calculated exhibitor total from BAR. Keep the slot in place."
       },
       {
         "name": "copy-9",
         "type": "text",
-        "description": "Replace “18” in its existing frame."
+        "description": "Whole number of countries and regions including mainland China. The overseas legend subtracts one. Update the cover, heading and notes to match."
       },
       {
         "name": "copy-10",
@@ -705,22 +705,22 @@
       {
         "name": "copy-11",
         "type": "text",
-        "description": "Replace “72%” in its existing frame."
+        "description": "Whole percent aged 18–35. This value sets the number of pink dots."
       },
       {
         "name": "copy-12",
         "type": "text",
-        "description": "Replace “41%” in its existing frame."
+        "description": "Whole percent working in the field. This value sets the number of blue dots."
       },
       {
         "name": "copy-13",
         "type": "text",
-        "description": "Replace “36%” in its existing frame."
+        "description": "Whole percent in both groups. Use at most the smaller group and keep the union within 100%. The chart overprints these dots."
       },
       {
         "name": "copy-14",
         "type": "text",
-        "description": "Replace “23%” in its existing frame."
+        "description": "Calculated share outside both groups. Edit copy-11 through copy-13 and update the presenter notes."
       },
       {
         "name": "copy-15",

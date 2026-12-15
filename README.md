@@ -56,7 +56,7 @@ Browse 93 browser-openable HTML slide templates with 1,424 demo pages across bus
 
 ![December 15 complete templates](docs/assets/readme/template-gallery-13.png)
 
-The [December 15 implementation notes](docs/template-implementation-2026-12-15.md) cover all 90 pages of Transit Map, Oriental, Kiln, Live Model, Risograph and Design Pitch Deck. Each HTML file works offline. The Chinese templates retain their original interactions and include extra glyphs for replacement text. Check the source notices before redistributing any third-party material.
+The [December 15 implementation notes](docs/template-implementation-2026-12-15.md) cover all 90 pages of Transit Map, Oriental, Kiln, Live Model, Risograph and Design Pitch Deck. Each HTML file works offline. The four Chinese templates include a local presenter window, slide-specific interactions and extra glyphs for replacement text. See the [page and font review](docs/template-review-2026-12-15.md) for the checks and limits. Check the source notices before redistributing any third-party material.
 
 The [November 17 implementation notes](docs/template-implementation-2026-11-17.md) cover six complete templates (151 pages): Lattice, Billiard, Andrea Jelić’s Brand Style Guide, Bakken & Bæck’s Case Study, Lumenfield and Plotwise. All source pages and distinct font systems are preserved in standalone HTML, bringing the library to 87 templates and 1,334 demo pages. Fonts, images and original video posters are embedded. Billiard and Case Study link to online video playback; Lattice links to its source page because its video stream requires a current source signature. Source/font provenance records remain separate from clearance manifests.
 

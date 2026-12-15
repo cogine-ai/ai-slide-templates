@@ -91,12 +91,12 @@
       {
         "name": "studio-line",
         "type": "text",
-        "description": "Replace “Olaf” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Olaf” in the existing frame. Keep any nested emphasis. Keep the studio name to two lines of about six capitals each. Check wide letters at 232 px."
       },
       {
         "name": "studio-line-2",
         "type": "text",
-        "description": "Replace “& björn” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “& björn” in the existing frame. Keep any nested emphasis. Keep the studio name to two lines of about six capitals each. Check wide letters at 232 px."
       },
       {
         "name": "photograph",
@@ -106,12 +106,12 @@
       {
         "name": "title-line",
         "type": "text",
-        "description": "Replace “Design” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Design” in the existing frame. Keep any nested emphasis. Use one line of about seven capitals here. Check wide letters at 232 px."
       },
       {
         "name": "title-line-2",
         "type": "text",
-        "description": "Replace “Pitch Deck” in the existing frame. Keep any nested emphasis."
+        "description": "Replace “Pitch Deck” in the existing frame. Keep any nested emphasis. Use one line of about seven capitals here. Check wide letters at 232 px."
       },
       {
         "name": "site",
@@ -1638,8 +1638,8 @@
     ]
   },
   "content_limits": {
-    "max_title_chars": 17,
-    "max_subtitle_chars": 22,
+    "max_title_chars": 14,
+    "max_subtitle_chars": 12,
     "max_body_chars_per_slide": 330,
     "max_bullets": 5,
     "max_cards": 4,

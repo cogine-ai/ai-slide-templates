@@ -31,14 +31,36 @@
         ],
         "printPages": 11,
         "preview": true,
-        "errors": []
+        "errors": [],
+        "presenter": {
+          "notesInSync": 11,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "chartChecksAfterSlideRemoval": 110,
+        "singleSlideRemovalVariants": 11
       },
-      "htmlSha256": "8e2ae90d132340a96694f080071bd1061ef07f41b54cb3755dfe946593c01ffd",
+      "htmlSha256": "b1fb5f1a931fb50ff6d94d5917a6421045ab31583c335cefe04d90f13c537c22",
       "metadataSha256": "e94265ca37b56aec7fec7a86d75fa19857d5261ef9629111e626ceeb41d2b820",
       "registerSha256": "7fc4d71861aeb0fdb7400d0163205ccfc6b906a50b77466788849d863c13cbf2",
       "speakerNotes": 11,
       "originalFacesPreserved": 5,
-      "maxThumbnailChannelMAE": 0.034
+      "maxThumbnailChannelMAE": 0.037,
+      "renderComparison": {
+        "pages": 11,
+        "textNodes": 825,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 459,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 8
+      }
     },
     {
       "slug": "oriental-scroll-exhibition",
@@ -61,14 +83,35 @@
         "vertical": true,
         "printPages": 12,
         "preview": true,
-        "errors": []
+        "errors": [],
+        "presenter": {
+          "notesInSync": 12,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "singleSlideRemovalVariants": 12
       },
-      "htmlSha256": "19f3ad7c3d6c5d54e203400ba3ed9fc827d754db643e2cf03c2be4f396b7ca94",
+      "htmlSha256": "28c01ed07d02bb835757483deb8a53ac8c72894123501b6a15c09cc888656f7c",
       "metadataSha256": "2e50de4d397853db5ff6fe8ecda9bb063a0d4954375e5852bfa424b588de4407",
       "registerSha256": "abb80d75d3967d2a42cf111a2c6e7577c7b96568fc19474db8f08b701b1fee4f",
       "speakerNotes": 12,
       "originalFacesPreserved": 11,
-      "maxThumbnailChannelMAE": 0.078
+      "maxThumbnailChannelMAE": 0.073,
+      "renderComparison": {
+        "pages": 12,
+        "textNodes": 367,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 448,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 2
+      }
     },
     {
       "slug": "kiln-developer-launch",
@@ -90,7 +133,8 @@
         "smallViewport": true,
         "printPages": 14,
         "preview": true,
-        "errors": []
+        "errors": [],
+        "singleSlideRemovalVariants": 14
       },
       "htmlSha256": "3c1f75e71b9137fb076748ec6cd944f712d8ff7aed33bfeb9ff7eb0fe6363f1a",
       "metadataSha256": "08421648644be6f052023a3f5a4c22e14986351b0b081dc58a216b27910b6c1c",
@@ -108,6 +152,16 @@
           "count": 0,
           "maxErrorPx": 0
         }
+      },
+      "renderComparison": {
+        "pages": 14,
+        "textNodes": 150,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0.047,
+        "svgElements": 58,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0
       }
     },
     {
@@ -169,14 +223,45 @@
         },
         "printPages": 11,
         "preview": true,
-        "errors": []
+        "errors": [],
+        "presenter": {
+          "notesInSync": 11,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "overviewModelGuard": {
+          "untouched": [
+            6,
+            3,
+            9
+          ],
+          "cups": 420,
+          "price": 16.5,
+          "activeClick": true
+        },
+        "singleSlideRemovalVariants": 11
       },
-      "htmlSha256": "83ef306cff4a67e4ed03dcf594bdf55e69f1c09092bff26fd7b4e3461c3c8fc7",
+      "htmlSha256": "19b1d8891129dcc066385bda07faae4875fcf7b43d78223762b99fd7dcf108ea",
       "metadataSha256": "5d51a61c9ebbcf6dbc1056f49505090d96c12f7b5ef0b5a5f258ba545eb7bfe1",
       "registerSha256": "70cc5a02842039f53936033259bab05376a3ee573f127d30a698027607b1a48b",
       "speakerNotes": 11,
       "originalFacesPreserved": 10,
-      "maxThumbnailChannelMAE": 0.004
+      "maxThumbnailChannelMAE": 0.004,
+      "renderComparison": {
+        "pages": 11,
+        "textNodes": 933,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 301,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 0
+      }
     },
     {
       "slug": "risograph-book-fair",
@@ -197,19 +282,41 @@
         "pointer": true,
         "smallViewport": true,
         "reprint": [
-          "印次 NO.0383",
-          "印次 NO.0385"
+          "印次 NO.0358",
+          "印次 NO.0360"
         ],
         "printPages": 10,
         "preview": true,
-        "errors": []
+        "errors": [],
+        "presenter": {
+          "notesInSync": 10,
+          "ink": true,
+          "laser": true,
+          "blackAndWhite": true,
+          "jump": true,
+          "help": true,
+          "nextPreview": true
+        },
+        "chartDataVariants": 6,
+        "singleSlideRemovalVariants": 10
       },
-      "htmlSha256": "bf801f94d00a2ad81f7ae1d6ac2e33077e17a54b3e0b846fe6db51cadf0afa71",
-      "metadataSha256": "73d4c4a350068a4d20a3fd24cf8d392341cacf31c0b4159b5e02548b146609c3",
+      "htmlSha256": "2c537c1417e96698edbd171bd08f9ebc14c01928442a920f186fed1f777a3ab1",
+      "metadataSha256": "957f2b83d4a9cc42de2cac7e9cb9b54742c7502039e9607a76e1e3f62ec67d7b",
       "registerSha256": "8f2102a6bdfa12bddef1da237699f59d534a49503bc6526d4fbe7fa92f65b925",
       "speakerNotes": 10,
       "originalFacesPreserved": 8,
-      "maxPixelChangePercentFixedSeed": 0.0011574074074074073
+      "maxPixelChangePercentFixedSeed": 0.0005787037037037037,
+      "renderComparison": {
+        "pages": 10,
+        "textNodes": 328,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0,
+        "svgElements": 761,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0,
+        "mostChangedPixelsOnOnePage": 266
+      }
     },
     {
       "slug": "syne-design-pitch",
@@ -231,10 +338,13 @@
         "smallViewport": true,
         "printPages": 32,
         "preview": true,
-        "errors": []
+        "errors": [],
+        "coverTextVariants": 5,
+        "minGapBetweenCoverTextFramesPx": 12,
+        "singleSlideRemovalVariants": 32
       },
-      "htmlSha256": "0ed631a54a2222181381996a664ae56a471b76071e5cac8a97849d53fd6f6942",
-      "metadataSha256": "2742e87d16f6e6e52b38053313272293bd28a220eb923fb861d607fb7393d4bb",
+      "htmlSha256": "58f7487e1c094256856ec751cd05ed8d1c0aa6c059c522018e071a6c6f8dcb3b",
+      "metadataSha256": "d4324fcdf07fdf584fe389b8d436c6f795ba2d39a43da9cfe4e344d3a8788e84",
       "registerSha256": "da440e9c8b92d70d7364e3b0afb826173ea6eaae0c659492e329a0be179957cb",
       "sourceGeometry": {
         "frame": {
@@ -249,7 +359,18 @@
           "count": 42,
           "maxErrorPx": 0.016
         }
+      },
+      "renderComparison": {
+        "pages": 32,
+        "textNodes": 254,
+        "textMismatches": 0,
+        "renderedFontMismatches": 0,
+        "maxTextBoxDeltaPx": 0.093,
+        "svgElements": 125,
+        "svgPaintMismatches": 0,
+        "maxSvgBoxDeltaPx": 0.004
       }
     }
-  ]
+  ],
+  "renderComparisonMethod": "Chrome on macOS on 2026-12-15. Compare active slides against the original players at 1920 by 1080 canvas coordinates, or 1280 by 720 for Kiln. Text counts include repeated headers and footers. Compare direct text, platform font names and glyph counts, SVG paint and bounds. Pixel counts cover Chinese slides with playback controls hidden, animations settled and randomness fixed."
 }

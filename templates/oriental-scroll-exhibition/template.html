@@ -766,7 +766,13 @@ function go(i){
   history.replaceState(null,'','#'+(i+1));
 }
 function overview(on=!ov){
-  ov=on;slides.forEach((s,k)=>s.inert=!ov&&k!==cur);b.classList.toggle('is-overview',ov);
+  ov=on;
+  slides.forEach((s,k)=>{
+    s.inert=!ov&&k!==cur;
+    // 总览里只让缩略图本身接收点击，避免误操作滑块、图表和情景按钮。
+    for(const child of s.children)child.inert=ov;
+  });
+  b.classList.toggle('is-overview',ov);
   if(!ov){slides.forEach(s=>s.style.transform='');return}
   const g=48;let c=2,k,r;
   for(;c<8;c++){k=(1920-g*(c+1))/c/1920;r=Math.ceil(N/c);if(r*1080*k+(r+1)*g<=1080)break}
@@ -821,6 +827,341 @@ window.deck={go:i=>go(i-1),next,prev,overview};
 "十个月的排期：二〇二六年十月启动借展洽谈，十二月开展学术研究，次年二月空间设计，三月运输布展。四月十五日媒体预览与学术研讨会，四月十八日、谷雨前二日正式开幕。【停顿】开幕首日限流一万人。以上就是方案全貌。",
 "以上就是「千里江山」特展的策展方案，谢谢各位垂阅。期待二〇二七年四月十八日，与大家在一号展厅画中相见。策展团队的联络方式就在屏幕上。现在欢迎各位提问与指正。"
 ]</script>
+<style id="tk-style">
+#tk-ink,#tk-laser{position:fixed;left:0;top:0;z-index:2147483000;pointer-events:none}
+#tk-ink.on{pointer-events:auto;touch-action:none}
+#tk-blank{position:fixed;inset:0;z-index:2147483200;display:none;cursor:none}
+#tk-blank.b{display:block;background:#000}
+#tk-blank.w{display:block;background:#fff}
+.tk-ui{font:500 15px/1.45 system-ui,-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#F2F2F4;-webkit-font-smoothing:antialiased;letter-spacing:0;text-transform:none}
+.tk-ui kbd{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 8px;border-radius:7px;background:#2C2D33;border:1px solid #44454D;border-bottom-width:2px;font:600 14px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#F2F2F4}
+#tk-help .intro{margin:-6px 0 18px;color:#A1A2AB}
+#tk-help .tk-key{display:inline-flex;padding:0;border:0;border-radius:7px;background:none;color:inherit;cursor:pointer}
+#tk-help .tk-key:hover kbd,#tk-help .tk-key:focus-visible kbd{background:#41444D;border-color:#7DD3FC;color:#fff}
+#tk-bar{position:fixed;left:50%;bottom:28px;translate:-50% 0;z-index:2147483100;display:none;align-items:center;gap:6px;padding:8px 10px;border-radius:16px;background:rgba(24,24,28,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 44px rgba(0,0,0,.38),0 0 0 1px rgba(255,255,255,.08)}
+#tk-bar.on{display:flex}
+#tk-bar .sw{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid rgba(255,255,255,.22);cursor:pointer}
+#tk-bar .sw.sel{box-shadow:0 0 0 2px #18181C,0 0 0 4px #F2F2F4}
+#tk-bar i{width:1px;height:24px;margin:0 6px;background:rgba(255,255,255,.16)}
+#tk-bar button.t{height:34px;padding:0 14px;border:0;border-radius:9px;background:transparent;color:#F2F2F4;font:inherit;cursor:pointer}
+#tk-bar button.t:hover{background:rgba(255,255,255,.1)}
+#tk-bar button.t.done{background:#F2F2F4;color:#18181C}
+#tk-jump,#tk-toast{position:fixed;left:50%;top:32px;translate:-50% 0;z-index:2147483250;display:none;padding:12px 20px;border-radius:12px;background:rgba(24,24,28,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 36px rgba(0,0,0,.35);white-space:nowrap}
+#tk-toast{max-width:min(900px,90vw);white-space:normal;text-align:center}
+#tk-jump b{font:700 22px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0 4px}
+#tk-jump span{margin-left:14px;color:#A1A2AB;font-size:14px}
+#tk-help{position:fixed;inset:0;z-index:2147483300;display:none;place-items:center;padding:24px;background:rgba(8,8,10,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+#tk-help.on{display:grid}
+#tk-help .p{width:min(780px,100%);max-height:100%;overflow:auto;padding:28px 34px 24px;border-radius:20px;background:rgba(24,24,28,.95);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
+#tk-help h3{margin:0 0 18px;font-size:20px;font-weight:600}
+#tk-help dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;margin:0;align-items:center}
+#tk-help dt{color:#A1A2AB}
+#tk-help dd{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#tk-help dd em{font-style:normal;color:#A1A2AB;margin-left:4px}
+body.tk-laser,body.tk-laser *{cursor:none!important}
+.is-overview .slide *{pointer-events:none!important}
+@media print{#tk-ink,#tk-laser,#tk-blank,#tk-bar,#tk-jump,#tk-toast,#tk-help,.tk-hk{display:none!important}}
+</style>
+<script>
+(()=>{
+if(new URLSearchParams(location.search).has('presenter-preview'))return;
+const d=document;
+const b=d.body;
+const mk=(tag,id,cls)=>{const e=d.createElement(tag);if(id)e.id=id;if(cls)e.className=cls;b.appendChild(e);return e};
+const swallow=e=>e.stopPropagation();
+const dpr=()=>Math.min(2,devicePixelRatio||1);
+const page=()=>{const n=parseInt(location.hash.slice(1),10);return isNaN(n)?1:n};
+const total=()=>(window.deck&&window.deck.n)||d.querySelectorAll('.slide').length||0;
+const goTo=n=>{if(window.deck&&window.deck.go)window.deck.go(n);else location.hash='#'+n};
+/* 中文输入法可能把字母键报告为 Process；只在非输入区域还原放映快捷键。 */
+const shortcutKey=e=>{
+  if(!['Process','Unidentified','Dead'].includes(e.key))return e.key;
+  if(/^Key[A-Z]$/.test(e.code))return e.code.slice(3).toLowerCase();
+  if(e.code==='Slash'&&e.shiftKey)return '?';
+  return e.key;
+};
+/* 版心：与各套的 1920×1080 舞台一致，批注按版心坐标保存，窗口缩放后仍对得上 */
+const box=()=>{const s=Math.min(innerWidth/1920,innerHeight/1080);return{s,x:(innerWidth-1920*s)/2,y:(innerHeight-1080*s)/2}};
+const overview=()=>b.classList.contains('is-overview');
+/* ── 提示条：在各套原有提示后面补一句 ── */
+const hintEl=d.querySelector('.ui-hint,#hint,.h-hint');
+if(hintEl){const s=d.createElement('span');s.className='tk-hk';s.style.fontFamily='system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif';s.textContent=' · ? 快捷键';hintEl.appendChild(s)}
+/* ── 小提示 ── */
+const toastEl=mk('div','tk-toast','tk-ui');let toastT;
+function toast(msg,ms=1800){toastEl.textContent=msg;toastEl.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>toastEl.style.display='none',ms)}
+
+/* ── 画布 ── */
+const ink=mk('canvas','tk-ink'),ix=ink.getContext('2d');
+const las=mk('canvas','tk-laser'),lx=las.getContext('2d');
+function size(){const r=dpr();for(const c of [ink,las]){c.width=Math.round(innerWidth*r);c.height=Math.round(innerHeight*r);c.style.width=innerWidth+'px';c.style.height=innerHeight+'px'}redraw();drawLaser()}
+
+/* ── 画笔批注：每页各自保存，翻回来还在；刷新页面后清空 ── */
+const COLORS=[['#FF3B30','红'],['#FFCC00','黄'],['#0A84FF','蓝'],['#34C759','绿'],['#FFFFFF','白'],['#111111','黑']];
+const strokes=new Map();
+let drawOn=false,color=COLORS[0][0],cur=null,dirty=0;
+const list=()=>{const k=page();if(!strokes.has(k))strokes.set(k,[]);return strokes.get(k)};
+function path(st){const p=st.pts;ix.strokeStyle=st.c;ix.lineWidth=st.w;ix.beginPath();ix.moveTo(p[0][0],p[0][1]);
+  if(p.length<3)ix.lineTo(p[p.length-1][0]+.01,p[p.length-1][1]);
+  else{for(let i=1;i<p.length-1;i++)ix.quadraticCurveTo(p[i][0],p[i][1],(p[i][0]+p[i+1][0])/2,(p[i][1]+p[i+1][1])/2);ix.lineTo(p[p.length-1][0],p[p.length-1][1])}
+  ix.stroke()}
+function redraw(){dirty=0;const r=dpr(),{s,x,y}=box();ix.setTransform(1,0,0,1,0,0);ix.clearRect(0,0,ink.width,ink.height);
+  if(overview())return;ix.setTransform(r*s,0,0,r*s,r*x,r*y);ix.lineCap=ix.lineJoin='round';
+  for(const st of strokes.get(page())||[])path(st)}
+const later=()=>{if(!dirty)dirty=requestAnimationFrame(redraw)};
+const pos=e=>{const{s,x,y}=box();return[(e.clientX-x)/s,(e.clientY-y)/s]};
+const pen=c=>`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><circle cx='12' cy='12' r='7' fill='rgba(0,0,0,.35)'/><circle cx='12' cy='12' r='5' fill='${c}' stroke='#fff' stroke-width='1.5'/></svg>`)}") 12 12, crosshair`;
+ink.addEventListener('pointerdown',e=>{if(!drawOn||e.button>0)return;e.preventDefault();e.stopPropagation();ink.setPointerCapture(e.pointerId);cur={c:color,w:6,pts:[pos(e)]};list().push(cur);later()});
+ink.addEventListener('pointermove',e=>{if(!cur)return;for(const c of e.getCoalescedEvents?e.getCoalescedEvents():[e])cur.pts.push(pos(c));later()});
+for(const t of ['pointerup','pointercancel'])ink.addEventListener(t,()=>{cur=null});
+for(const t of ['click','dblclick','mousedown','mouseup','touchstart','touchmove','touchend','contextmenu'])ink.addEventListener(t,swallow);
+
+const bar=mk('div','tk-bar','tk-ui');
+bar.innerHTML=COLORS.map(([c,n])=>`<button class="sw" data-c="${c}" style="background:${c}" title="${n}色" aria-label="${n}色"></button>`).join('')+
+  '<i></i><button class="t" data-a="undo">撤销</button><button class="t" data-a="clear">清空本页</button><button class="t done" data-a="done">完成</button>';
+for(const t of ['click','pointerdown','mousedown','touchstart','touchend','dblclick'])bar.addEventListener(t,swallow);
+bar.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.c)setColor(t.dataset.c);else if(t.dataset.a==='undo')undo();else if(t.dataset.a==='clear')clearPage();else setDraw(false)});
+function setColor(c){color=c;bar.querySelectorAll('.sw').forEach(s=>s.classList.toggle('sel',s.dataset.c===c));ink.style.cursor=pen(c)}
+function setDraw(on){if(on===drawOn)return;drawOn=on;if(on)setLaser(false);ink.classList.toggle('on',on);bar.classList.toggle('on',on);
+  if(on){setColor(color);toast('画笔：按住鼠标书写 · C 清除本页 · 再按 D 退出')}else{ink.style.cursor='';cur=null}}
+function undo(){const l=strokes.get(page());if(!l||!l.length)return false;l.pop();later();return true}
+function clearPage(){const l=strokes.get(page());if(!l||!l.length)return false;l.length=0;later();toast('已清除本页批注');return true}
+
+/* ── 激光笔：鼠标 ── */
+let laserOn=false,trail=[],last=null,lraf=0;
+addEventListener('pointermove',e=>{if(!laserOn)return;last=[e.clientX,e.clientY];trail.push([e.clientX,e.clientY,performance.now()]);if(!lraf)lraf=requestAnimationFrame(drawLaser)},{passive:true,capture:true});
+function drawLaser(){lraf=0;const r=dpr(),now=performance.now();lx.setTransform(1,0,0,1,0,0);lx.clearRect(0,0,las.width,las.height);
+  if(!laserOn||!last)return;lx.setTransform(r,0,0,r,0,0);
+  trail=trail.filter(p=>now-p[2]<240);lx.lineCap='round';
+  for(let i=1;i<trail.length;i++){const a=trail[i-1],c=trail[i],k=1-(now-c[2])/240;lx.strokeStyle=`rgba(255,45,45,${(.5*k).toFixed(3)})`;lx.lineWidth=2+9*k;lx.beginPath();lx.moveTo(a[0],a[1]);lx.lineTo(c[0],c[1]);lx.stroke()}
+  const[x,y]=last,g=lx.createRadialGradient(x,y,0,x,y,24);
+  g.addColorStop(0,'rgba(255,70,70,.95)');g.addColorStop(.3,'rgba(255,30,30,.5)');g.addColorStop(1,'rgba(255,0,0,0)');
+  lx.fillStyle=g;lx.beginPath();lx.arc(x,y,24,0,7);lx.fill();
+  lx.fillStyle='#FF2D2D';lx.beginPath();lx.arc(x,y,6,0,7);lx.fill();
+  lx.fillStyle='rgba(255,255,255,.9)';lx.beginPath();lx.arc(x,y,2.4,0,7);lx.fill();
+  if(trail.length)lraf=requestAnimationFrame(drawLaser)}
+function setLaser(on){if(on===laserOn)return;laserOn=on;if(on)setDraw(false);b.classList.toggle('tk-laser',on);if(!on){trail=[];last=null}drawLaser();
+  if(on)toast('激光笔 · 再按 L 关闭')}
+
+/* ── 黑屏 / 白屏 ── */
+const blank=mk('div','tk-blank');let blankMode='';
+const setBlank=m=>{blankMode=m;blank.className=m;b.classList.toggle('tk-blanked',!!m)};
+blank.addEventListener('click',e=>{e.stopPropagation();setBlank('')});
+for(const t of ['pointerdown','mousedown','touchstart','touchend','dblclick','wheel'])blank.addEventListener(t,swallow);
+
+/* ── 输入页码跳转 ── */
+const jumpEl=mk('div','tk-jump','tk-ui');let buf='',jumpT;
+function showJump(){clearTimeout(jumpT);if(!buf){jumpEl.style.display='none';return}
+  const n=total(),over=n&&+buf>n;
+  jumpEl.innerHTML=`跳到第<b>${buf}</b>页<span>${over?'共 '+n+' 页':'Enter 确认 · Esc 取消'}</span>`;jumpEl.style.display='block';
+  jumpT=setTimeout(()=>{buf='';showJump()},4000)}
+/* ── 快捷键面板 ── */
+const help=mk('div','tk-help','tk-ui');let helpOn=false;
+const actions={'←':['ArrowLeft','上一页'],'→':['ArrowRight','下一页'],Home:['Home','第一页'],End:['End','最后一页'],O:['o','总览'],F:['f','全屏'],S:['s','演讲者视图'],B:['b','黑屏'],W:['w','白屏'],L:['l','激光笔'],D:['d','画笔批注'],C:['c','清除批注']};
+const K=(...ks)=>ks.map(k=>actions[k]?`<button type="button" class="tk-key" data-key="${actions[k][0]}" aria-label="${actions[k][1]} ${k}" title="点击${actions[k][1]}"><kbd>${k}</kbd></button>`:`<kbd>${k}</kbd>`).join('');
+const rows=[
+  ['翻页',K('←','→')+'<em>或 空格 · PageUp / PageDown · 翻页笔</em>'],
+  ['跳到某页',K('3')+K('Enter')+'<em>输入页码后回车</em>'],
+  ['第一页 / 最后一页',K('Home')+K('End')],
+  ['总览',K('O')],
+  ['全屏',K('F')+'<em>翻页笔的放映键也可以</em>'],
+  ['演讲者视图',K('S')+'<em>另开窗口：备注 · 下一页 · 计时</em>'],
+  ['黑屏 / 白屏',K('B')+K('W')+'<em>再按一下恢复</em>'],
+  ['激光笔',K('L')],
+  ['画笔批注',K('D')+'<em>开关</em>'+K('C')+'<em>清除本页</em>'+K('Ctrl')+K('Z')+'<em>撤销</em>'],
+  ['导出 PDF',K('⌘ / Ctrl')+K('P')],
+];
+help.innerHTML=`<div class="p"><h3>放映快捷键</h3><p class="intro">点击下面的按键也能操作。文字输入时暂停快捷键。S 首次使用需允许本页弹窗。</p><dl>${rows.map(([a,c])=>`<dt>${a}</dt><dd>${c}</dd>`).join('')}</dl>`+
+  '<p style="margin-top:12px">按任意键或点击空白处关闭</p></div>';
+const setHelp=on=>{helpOn=on;help.classList.toggle('on',on)};
+help.addEventListener('click',e=>{e.stopPropagation();const k=e.target.closest('[data-key]')?.dataset.key;setHelp(false);if(k)d.dispatchEvent(new KeyboardEvent('keydown',{key:k,bubbles:true,cancelable:true}))});
+for(const t of ['pointerdown','mousedown','touchstart','touchend','dblclick','wheel'])help.addEventListener(t,swallow,{passive:true});
+
+/* ── 按键：捕获阶段处理，先于各套自己的翻页逻辑 ── */
+addEventListener('keydown',e=>{
+  const t=e.target,k=shortcutKey(e),stop=()=>{e.preventDefault();e.stopImmediatePropagation()};
+  if(t?.isContentEditable||t?.closest?.('input,textarea,select,[role="slider"]'))return;
+  if((e.ctrlKey||e.metaKey)&&!e.altKey&&(k==='z'||k==='Z')){if(undo())stop();return}
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(k==='F5'){stop();if(!d.fullscreenElement)d.documentElement.requestFullscreen?.()?.catch(()=>{});return}
+  if(blankMode){if(k==='Shift')return;stop();if(e.repeat)return;
+    if(k==='b'||k==='B'||k==='.')setBlank(blankMode==='b'?'':'b');else if(k==='w'||k==='W'||k===',')setBlank(blankMode==='w'?'':'w');else setBlank('');return}
+  if(helpOn){if(k!=='Shift'){stop();setHelp(false)}return}
+  if(buf){
+    if(/^[0-9]$/.test(k)){stop();buf=(buf+k).slice(0,3);showJump();return}
+    if(k==='Enter'){stop();const n=total(),v=n?Math.min(n,+buf):+buf;buf='';showJump();if(v>=1){if(overview())window.deck.overview(false);goTo(v)};return}
+    if(k==='Backspace'){stop();buf=buf.slice(0,-1);showJump();return}
+    if(k==='Escape'){stop();buf='';showJump();return}
+    buf='';showJump();
+  }
+  if(/^[1-9]$/.test(k)){stop();buf=k;showJump();return}
+  if(e.repeat&&/^[bBwW.,lLdD?]$/.test(k)){stop();return}
+  switch(k){
+    case 'b':case 'B':case '.':stop();setBlank('b');return;
+    case 'w':case 'W':case ',':stop();setBlank('w');return;
+    case 'l':case 'L':stop();setLaser(!laserOn);return;
+    case 'd':case 'D':stop();if(!overview())setDraw(!drawOn);return;
+    case 'c':case 'C':if(clearPage())stop();return;
+    case '?':stop();setHelp(true);return;
+    case 'Escape':if(overview())return;if(drawOn){stop();setDraw(false)}else if(laserOn){stop();setLaser(false)}return;
+  }
+},true);
+
+// 批注仅保留在当前页面的内存中。切换页面或进入总览时同步重绘。
+new MutationObserver(()=>{
+  if(drawOn&&overview())setDraw(false);
+  cur=null;later();
+}).observe(b,{attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{cur=null;later()}).observe(d.getElementById('current'),{childList:true});
+addEventListener('resize',size);size();
+window.deckToolkit={laser:setLaser,draw:setDraw,blank:setBlank,help:setHelp,clear:clearPage,key:shortcutKey};
+})();
+</script>
+<!-- ═══════════════ PRESENTER v1 · 演讲者模式（按 S 打开；各套共用）═══════════════ -->
+<script>
+(()=>{
+/* 预览模式：演讲者窗口里的缩略预览，不显示提示条、不响应 S 键 */
+if(/[?&]presenter-preview/.test(location.search)){
+  const st=document.createElement('style');
+  st.textContent='.ui-hint,.ui-count,.ui-bar,.h-hint,#hint{display:none!important}*{cursor:default!important}';
+  document.head.appendChild(st);return;
+}
+let NOTES=[];
+try{const el=document.getElementById('deck-notes');if(el)NOTES=JSON.parse(el.textContent)}catch(e){}
+let win=null;
+function toast(msg){
+  const t=document.createElement('div');t.textContent=msg;
+  t.style.cssText='position:fixed;left:50%;top:24px;translate:-50% 0;z-index:9999;padding:12px 20px;border-radius:10px;background:rgba(20,20,22,.92);color:#fff;font:500 14px/1.4 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3)';
+  document.body.appendChild(t);setTimeout(()=>t.remove(),3600);
+}
+function open(){
+  if(win&&!win.closed){win.focus();return}
+  win=window.open('about:blank','_blank','width=1360,height=820');
+  if(!win){toast('浏览器拦截了弹出窗口：请允许本页弹窗后再按 S');return}
+  win.document.open();win.document.write(PRESENTER_HTML);win.document.close();
+}
+addEventListener('keydown',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;
+  const k=window.deckToolkit?.key(e)||e.key;
+  if(k==='s'||k==='S'){e.preventDefault();e.stopImmediatePropagation();open()}
+},true);
+window.deckPresenter={open,notes:NOTES};
+
+const PRESENTER_HTML=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>演讲者视图</title>
+<style>
+:root{--bg:#121315;--panel:#1B1C1F;--line:#2A2B2F;--fg:#ECECEE;--mute:#9A9BA3;--acc:#7DD3FC}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+body{display:grid;grid-template-rows:auto 1fr auto;height:100vh}
+header,footer{display:flex;align-items:center;gap:18px;padding:12px 18px;border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);border-bottom:0}
+.ttl{flex:1;min-width:0;font-size:15px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg{font:600 22px/1 ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.pg small{color:var(--mute);font-size:16px}
+.tm{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:18px 22px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.tm .tl{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.tm .tl span:last-child{font:500 18px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--fg)}
+.tm b{font:600 clamp(40px,7vw,84px)/1 ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.tm.paused b{color:#FBBF24}
+.tm .pb{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.tm .pb i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+.tm .tb{display:flex;gap:8px}
+button{height:34px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);font:500 14px/1 inherit;cursor:pointer}
+button:hover{border-color:#4A4B52}
+main{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;padding:16px 18px;min-height:0}
+.col{display:flex;flex-direction:column;gap:12px;min-height:0}
+.lab{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.06em;color:var(--mute)}
+.lab b{color:var(--acc);font-weight:600}
+.view{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.view iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.view .end,.view .off{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:15px;background:#0B0B0C}
+.cur{border-color:var(--acc)}
+.notes{flex:1;min-height:0;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.notes .bar{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.notes .bar span{flex:1}
+.notes .bar button{height:28px;padding:0 10px}
+.notes .txt{flex:1;overflow:auto;padding:16px 18px;font-size:var(--nfs,22px);line-height:1.7;white-space:pre-wrap}
+.nav{display:flex;gap:10px}
+.nav button{height:44px;padding:0 22px;font-size:16px}
+.nav .nx{background:#E8F7FF;color:#0B1D2A;border-color:#E8F7FF}
+.hint{flex:1;text-align:right;font-size:13px;color:var(--mute)}
+label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute);cursor:pointer}
+.closed{position:fixed;inset:0;display:none;place-items:center;background:rgba(10,10,12,.92);font-size:18px;color:var(--mute)}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="ttl" id="ttl"></div><div class="pg" id="pg">01 <small>/ 01</small></div></header>
+<main>
+  <div class="col"><div class="lab"><span><b>当前</b> · 观众正在看的画面</span><span id="pgc"></span></div><div class="view cur" id="vc"></div>
+    <div class="notes"><div class="bar"><span>演讲备注</span><button id="fm">A−</button><button id="fp">A+</button></div><div class="txt" id="nt"></div></div></div>
+  <div class="col">
+    <div class="lab"><span>下一页</span><span id="pgn"></span></div><div class="view" id="vn"></div>
+    <div class="tm" id="tm"><div class="tl"><span>用时</span><span id="clk"></span></div><b id="el">00:00</b>
+      <div class="pb"><i id="pbar"></i></div><div class="tb"><button id="tp">暂停</button><button id="tr">重置</button></div></div>
+  </div>
+</main>
+<footer><div class="nav"><button id="bp">‹ 上一页</button><button class="nx" id="bn">下一页 ›</button><button id="bb">黑屏 B</button></div>
+<label><input type="checkbox" id="pv" checked> 实时预览</label>
+<div class="hint">在本窗口按 ← → / 空格 / PageUp / PageDown 同样控制主屏 · 主屏按 F 全屏 · B 黑屏</div></footer>
+<div class="closed" id="cl">主窗口已关闭</div>
+<script>
+const O=window.opener,D=O.document,$=id=>document.getElementById(id);
+const N=(O.deck&&O.deck.n)||D.querySelectorAll('.slide').length||1;
+const NOTES=(O.deckPresenter&&O.deckPresenter.notes)||[];
+const BASE=O.location.href.split('#')[0].split('?')[0];
+const pad=n=>String(n).padStart(2,'0');
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem('presenter-'+k);localStorage.setItem('presenter-'+k,v)}catch(e){}};
+$('ttl').textContent=D.title;
+const curIdx=()=>{const n=parseInt(O.location.hash.slice(1),10);return isNaN(n)?1:Math.min(N,Math.max(1,n))};
+function noteFor(i){
+  if(NOTES[i-1])return NOTES[i-1];
+  const s=D.querySelectorAll('.slide')[i-1],h=s&&s.querySelector('h1,h2,h3');
+  return h?'（本页暂无备注）\\n标题：'+h.innerText.replace(/\\s+/g,' '):'（本页暂无备注）';
+}
+/* 预览：用同一文件的 ?presenter-preview 实例，只改 # 页码（不重新加载） */
+function setView(box,i){
+  if(!$('pv').checked){box.innerHTML='<div class="off">预览已关闭</div>';box.dataset.i='';return}
+  if(i>N){box.innerHTML='<div class="end">— 已是最后一页 —</div>';box.dataset.i='';return}
+  let f=box.querySelector('iframe');
+  if(!f){box.innerHTML='';f=document.createElement('iframe');f.tabIndex=-1;box.appendChild(f);f.src=BASE+'?presenter-preview#'+i}
+  else if(box.dataset.i!=String(i))f.src=BASE+'?presenter-preview#'+i;
+  box.dataset.i=i;
+}
+let cur=0;
+function render(force){
+  const i=curIdx();if(i===cur&&!force)return;cur=i;
+  $('pg').innerHTML=pad(i)+' <small>/ '+pad(N)+'</small>';$('pgc').textContent='第 '+i+' 页';$('pgn').textContent=i<N?'第 '+(i+1)+' 页':'';
+  $('nt').textContent=noteFor(i);$('nt').scrollTop=0;$('pbar').style.width=(i/N*100)+'%';
+  setView($('vc'),i);setView($('vn'),i+1);
+}
+/* 把按键原样转发给主屏，保留各套自身的翻页逻辑（如先补全动画再翻页） */
+function send(key){D.dispatchEvent(new O.KeyboardEvent('keydown',{key,code:key,bubbles:true,cancelable:true}));setTimeout(()=>render(),60)}
+addEventListener('keydown',e=>{
+  const map={ArrowRight:'ArrowRight',ArrowDown:'ArrowRight',PageDown:'PageDown',' ':'ArrowRight',Enter:'ArrowRight',ArrowLeft:'ArrowLeft',ArrowUp:'ArrowLeft',PageUp:'PageUp',Backspace:'ArrowLeft',Home:'Home',End:'End',b:'b',B:'b','.':'b',w:'w',W:'w',',':'w'};
+  if(e.target.tagName==='INPUT')return;
+  if(map[e.key]){e.preventDefault();send(map[e.key])}
+});
+$('bn').onclick=()=>send('ArrowRight');$('bb').onclick=()=>send('b');$('bp').onclick=()=>send('ArrowLeft');
+$('pv').checked=store('preview')!=='off';
+$('pv').onchange=()=>{store('preview',$('pv').checked?'on':'off');$('vc').innerHTML='';$('vn').innerHTML='';render(true)};
+let fs=+(store('nfs')||22);const setFs=()=>document.documentElement.style.setProperty('--nfs',fs+'px');setFs();
+$('fp').onclick=()=>{fs=Math.min(40,fs+2);store('nfs',fs);setFs()};$('fm').onclick=()=>{fs=Math.max(14,fs-2);store('nfs',fs);setFs()};
+/* 计时 */
+let t0=Date.now(),acc=0,run=true;
+const fmt=ms=>{const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s/60)%60;return(h?h+':'+pad(m):pad(m))+':'+pad(s%60)};
+$('tp').onclick=()=>{if(run){acc+=Date.now()-t0;run=false;$('tp').textContent='继续';$('tm').classList.add('paused')}else{t0=Date.now();run=true;$('tp').textContent='暂停';$('tm').classList.remove('paused')}};
+$('tr').onclick=()=>{acc=0;t0=Date.now()};
+setInterval(()=>{
+  if(O.closed){$('cl').style.display='grid';return}
+  $('el').textContent=fmt(acc+(run?Date.now()-t0:0));
+  const d=new Date();$('clk').textContent=pad(d.getHours())+':'+pad(d.getMinutes());
+  render();
+},200);
+render(true);
+<\/script></body></html>`;
+})();
+</script>
+<!-- ═══════════════ END PRESENTER ═══════════════ -->
 <script type="text/plain" id="font-notices">
 Ma Shan Zheng
 https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/OFL.txt
