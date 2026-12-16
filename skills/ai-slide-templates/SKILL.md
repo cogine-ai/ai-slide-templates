@@ -13,7 +13,7 @@ The repository is the source of truth:
 https://github.com/cogine-ai/ai-slide-templates
 ```
 
-Always prefer the repository's current `AGENTS.md` over memory or this skill if they disagree.
+Follow the checkout's `AGENTS.md` if instructions differ. If the user asks for PPT or PPTX, explain that this workflow produces browser-openable HTML before building.
 
 ## Core Workflow
 
@@ -24,7 +24,7 @@ Always prefer the repository's current `AGENTS.md` over memory or this skill if 
 5. Select the best template for the user's content and audience.
 6. Clone the chosen template folder into the user's output workspace.
 7. Replace demo content in `template.html` with the user's real content.
-8. Open the finished HTML deck in a browser and verify basic rendering.
+8. Open the finished HTML deck in a browser and check the edited pages and interactions.
 9. Return the absolute path to the finished `template.html`.
 
 If the agent cannot run shell or browser tools, give the user exact commands and file steps instead of claiming the deck was built.
@@ -91,17 +91,13 @@ Ask clarifying questions only when the answer changes the template or deck struc
 
 ## Deck Assembly
 
-After choosing a template:
+1. Copy the full `templates/<slug>/` folder into the user's output workspace. Use `<output-directory>/templates/<slug>/` by default so the visual validator can target this copy. Keep `template.html`, `template.json`, `SOURCE-NOTICES.md` and `ASSET-LICENSES/` together when present.
+2. Read the chosen HTML and the relevant `layout_slots` descriptions. Match each `data-slot` within its slide, since slot names can repeat on other pages. Replace demo text, names, dates, numbers, charts, tables and media with the user's content. Keep nested emphasis, line breaks, units, image crops and required credits.
+3. For scripted charts and models, follow the slot description to the input that drives the display. Edit the source data and preserve formulas and generated elements. Live Model uses `SCEN` and `PDEF` for scenarios and controls, Risograph uses `BAR` for exhibitor counts, and Transit Map construction diagrams read `data-seg`. Check related labels, totals, tooltips and mentions on other pages.
+4. Remove unneeded slides or duplicate the closest layout to fit `content_limits`. Build missing layouts in the same design system. After a structural edit, update the output copy's `slide_count`, counters and navigation. Give duplicated interactive elements unique IDs and update their script references.
+5. Replace demo speaker notes along with the visible content. If the deck has `#deck-notes`, keep one entry per slide in final order, including after duplication, deletion or reordering. Use an empty string for a slide without notes.
 
-1. Copy the full `templates/<slug>/` folder to the output location.
-2. Keep the folder's `template.html` and `template.json` together.
-3. Read `layout_slots` for the chosen layouts, when available.
-4. Check `content_limits`, when available, and split overlong content across additional slides.
-5. Edit `template.html` slide by slide.
-6. Replace all placeholder titles, body copy, bullets, captions, quotes, names, dates, numbers, charts, stats, tables, and image placeholders.
-7. If the user needs fewer slides, remove unneeded slides and update any visible counters.
-8. If the user needs more slides, duplicate the closest matching layout and replace the content.
-9. If a needed layout is missing, add a new slide that follows the same design system.
+For public distribution, check applicable restrictions in the notices. Preserve required attribution and flag unresolved permissions. Replace or omit explicitly restricted material unless the intended use is authorized. A source register documents provenance and does not grant reuse rights.
 
 Preserve the template's visual identity:
 
@@ -145,18 +141,16 @@ After the user chooses a direction, build the full deck from that template only.
 
 ## Verification
 
-For final decks, open the generated `template.html` in a browser and check:
+Open the finished `template.html` from the output workspace in a browser. Check the whole deck after fonts and images load.
 
-- The deck renders without a blank page.
-- Navigation works if the template declares navigation.
-- Content does not obviously overflow or collide.
-- Counters, progress bars, and copied slides still make sense.
-- The deck uses the chosen template's visual system.
+- Navigate through every slide. Compare the final layout and typography with the template. Check for blank pages, clipping, overlap, unexpected font fallback and leftover demo content. Check counters, progress and overview against the final page order.
+- For interactive content, exercise an edited value or control and verify the resulting chart, tooltip or calculation. Confirm presenter notes follow the active slide when supported.
+- For touch-enabled decks, check portrait and landscape viewports, swipe navigation and access to controls. Distinguish browser emulation from physical device testing.
 
-If the repository's optional visual validator is available and the environment has a compatible browser, use it for higher confidence:
+When the output uses the directory structure above and a compatible browser is available, run this additional check from the library root. Pass the absolute output directory containing `templates/` and the copied folder name.
 
 ```sh
-node scripts/validate-visual.mjs
+node scripts/validate-visual.mjs --root "<absolute-output-directory>" --template "<slug>"
 ```
 
 For repository maintenance, run:
@@ -177,6 +171,6 @@ Keep the response focused:
 
 - State the chosen template and why it matched the user's requested tone.
 - Provide the absolute path to the finished `template.html`.
-- Mention important caveats, such as custom layouts or missing browser verification.
+- Mention material caveats, including custom layouts, checks you could not run or unresolved permissions relevant to the intended use.
 
 Do not narrate every implementation step unless the user asked for a walkthrough.
